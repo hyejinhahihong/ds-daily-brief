@@ -108741,5 +108741,136 @@
     "source_tier": 3,
     "first_seen": "2026-12-14",
     "tags": []
+  },
+  "250fe17bbcbb989ed0b513c933f44b8e52a7300b": {
+    "url": "https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "computer-use"
+    ]
+  },
+  "cfd495e7772f77b1ecef540fe2a360a5452d2285": {
+    "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/",
+    "title": "NeurIPS 2026 Test of Time Paper Award",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "imbalanced"
+    ]
+  },
+  "df560e820d2ee038a298a9cf1f3f5cd0800e54a4": {
+    "url": "https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/",
+    "title": "When Every Check Passes and the Decision Is Still Wrong",
+    "category": "mlops",
+    "source_tier": 2,
+    "first_seen": "2026-12-15",
+    "tags": []
+  },
+  "f3cebef4336eb3847754817c18b0c53d12bc7acd": {
+    "url": "https://arxiv.org/abs/2612.17072",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "skills"
+    ]
+  },
+  "91c5cc399bdf2df0245f49e3a423f9b6bbee3008": {
+    "url": "https://arxiv.org/abs/2612.18226",
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "world-model"
+    ]
+  },
+  "ca3df5909018111899d8560da7737ed8a467a595": {
+    "url": "https://arxiv.org/abs/2612.16318",
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "domain"
+    ]
+  },
+  "bb0ef3103d468f21b9cc26b3d99e666f0c029803": {
+    "url": "https://arxiv.org/abs/2612.18627",
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "robotics"
+    ]
+  },
+  "384f3dd62ae923f0363ad8ac6ef4c5b4225c37f5": {
+    "url": "https://arxiv.org/abs/2612.18943",
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "generative"
+    ]
+  },
+  "8cc4257bbba3c89c26ed56b6dddcfe105babc045": {
+    "url": "https://arxiv.org/abs/2612.17541",
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "robotics",
+      "distribution-shift"
+    ]
+  },
+  "9c6dcac455d4dd972decd9fff81aae64ddf37de6": {
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "category": "practice",
+    "source_tier": 1,
+    "first_seen": "2026-12-15",
+    "tags": [
+      "coding-agent"
+    ]
+  },
+  "8096e814a21fee0cf491c380b1924f63dab1bc43": {
+    "url": "https://www.oreilly.com/radar/the-monday-morning-agent-too-safe-on-fourth-down/",
+    "title": "The Monday Morning Agent: Too Safe on Fourth Down?",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-15",
+    "tags": []
+  },
+  "e49d6a96d978e4121e7ddc02fa3ec4e6d7520635": {
+    "url": "https://arxiv.org/abs/2612.18769",
+    "title": "RSI-Compass",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-15",
+    "tags": []
+  },
+  "49cea4cd3dfb94d265e1a69f62a260743c3cb244": {
+    "url": "https://arxiv.org/abs/2612.18985",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-15",
+    "tags": []
+  },
+  "f3e0aa2d5b484c9550ad1edfdddc576f5b9fdbd7": {
+    "url": "https://arxiv.org/abs/2612.10413",
+    "title": "SuperArt",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-15",
+    "tags": []
   }
 }
