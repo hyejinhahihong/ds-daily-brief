@@ -3,7 +3,8 @@
   data/published/*.json  →  news/YYYY/MM/DD.html (일별, 재렌더)
                             index.html            (최신 일별 복사)
                             archive.html          (연>월>일 계층)
-                            category/*.html × 8   (누적 리스트 + 태그 필터)
+                            category/*.html × 9   (누적 리스트 + 태그 필터)
+  data/weekly/*.json     →  weekly/YYYY-Www.html, weekly/index.html (주간 정리, v6)
 
 NO LLM, NO ranking, NO writing — pure deterministic render from the durable
 published data (SPEC 원칙: 재집필 금지). Cost = $0. Idempotent: safe to re-run.
@@ -30,7 +31,10 @@ import yaml
 from .config import ROOT
 from .models import Item
 from .publish import PUBLISHED_DIR, build_index
-from .render import render_archive, render_category, render_daily
+from .render import (render_archive, render_category, render_daily, render_weekly,
+                     render_weekly_index)
+
+WEEKLY_DIR = ROOT / "data" / "weekly"
 
 CATEGORIES = ROOT / "config" / "categories.yaml"
 
@@ -76,7 +80,7 @@ def build(verbose: bool = True) -> dict:
     (ROOT / "archive.html").write_text(render_archive(day_summaries, prefix=""), encoding="utf-8")
     made.append("archive.html")
 
-    # 4) category/*.html × 8 (누적 리스트, prefix="../")
+    # 4) category/*.html × N (누적 리스트, prefix="../")
     catdir = ROOT / "category"
     catdir.mkdir(exist_ok=True)
     cat_counts: dict[str, int] = {}
@@ -89,7 +93,24 @@ def build(verbose: bool = True) -> dict:
         (catdir / f"{cid}.html").write_text(html, encoding="utf-8")
         made.append(f"category/{cid}.html")
 
-    result = {"days": [rd for rd, _ in days], "cat_counts": cat_counts, "files": made}
+    # 5) weekly/*.html + weekly/index.html (주간 정리, v6). 소스 없으면 빈 목록 페이지만.
+    lookup = {(rd, it.url_hash): it for rd, items in days for it in items}
+    weekdir = ROOT / "weekly"
+    weekdir.mkdir(exist_ok=True)
+    weeks: list[dict] = []
+    if WEEKLY_DIR.exists():
+        for f in sorted(WEEKLY_DIR.glob("*.json")):
+            wk = json.loads(f.read_text(encoding="utf-8"))
+            wk.setdefault("week", f.stem)
+            weeks.append(wk)
+            (weekdir / f"{wk['week']}.html").write_text(
+                render_weekly(wk, lookup, categories, prefix="../"), encoding="utf-8")
+            made.append(f"weekly/{wk['week']}.html")
+    (weekdir / "index.html").write_text(render_weekly_index(weeks, prefix="../"), encoding="utf-8")
+    made.append("weekly/index.html")
+
+    result = {"days": [rd for rd, _ in days], "cat_counts": cat_counts,
+              "weeks": [w["week"] for w in weeks], "files": made}
     if verbose:
         print(f"[build_site] published {len(days)}일: {', '.join(rd for rd, _ in days) or '(없음)'}")
         print(f"[build_site] 카테고리 누적 건수:")

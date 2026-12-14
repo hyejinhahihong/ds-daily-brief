@@ -30,7 +30,8 @@ _CAT_DESC = {
     "ai-agent": "AI 에이전트 — 자율 실행·툴 사용·멀티에이전트 협업",
     "llm-foundation-model": "LLM·파운데이션 모델 — 사전학습·정렬·추론",
     "deep-learning": "딥러닝 — 아키텍처·학습기법 자체",
-    "predictive-modeling": "예측 모델링 — 정형데이터, tabular·이상탐지·시계열·XAI",
+    "predictive-modeling": "예측 모델링 — 정형데이터, tabular·이상탐지·불균형·XAI",
+    "time-series-forecasting": "시계열 예측 — 수요·지표 예측, 시계열 파운데이션 모델, 확률적 예측·평가",
     "causal-inference": "인과추론 — 인과추론 기법, causal ML, 인과관계 기반 의사결정",
     "mlops": "MLOps — ML 운영·엔지니어링, 평가·서빙·파이프라인",
     "practice": "실무자의 작업 방식·회고·팁 — FDE 사례, 현장 구축, 시행착오",
@@ -38,6 +39,9 @@ _CAT_DESC = {
 }
 
 _WEEKDAY_KO = ["월", "화", "수", "목", "금", "토", "일"]
+
+# 난이도 태그 (v6). 입문=개념·뉴스, 실무=바로 써볼 도구·사례, 심화=새 방법론·수식 위주 논문.
+_LEVEL_CLS = {"입문": "lv-intro", "실무": "lv-prac", "심화": "lv-adv"}
 
 _CSS = """
 :root{
@@ -149,6 +153,19 @@ strong{font-weight:600;color:var(--text)}
 .src-cta{display:inline-block;margin-top:12px;font-size:14px;font-weight:500;color:var(--accent)}
 .weak{color:var(--accent);font-size:12px;border:1px solid var(--accent);border-radius:5px;
   padding:0 6px;margin-left:6px}
+/* 난이도 태그 (v6) */
+.lv{font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin-right:6px;
+  border:1px solid var(--border);color:var(--text-2);background:var(--bg-subtle);vertical-align:1px}
+.lv-prac{color:var(--accent);border-color:var(--accent)}
+.lv-adv{color:#fff;background:var(--accent);border-color:var(--accent)}
+/* 심화 — 쉽게 풀면 박스 */
+.easy{background:var(--accent-weak);border-radius:8px;padding:10px 14px;margin:14px 0 4px}
+.easy .slot-l{margin-top:0;color:var(--accent)}
+.easy ol{margin:4px 0 0;padding-left:18px} .easy li{margin:2px 0;color:var(--text)}
+.kc{margin-top:8px;font-size:13px;color:var(--text-2)}
+.kc b{font-weight:600;color:var(--text);margin-right:4px}
+.kc span{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:12px;
+  padding:0 9px;margin:0 5px 4px 0;font-size:12px}
 
 /* --- "다루는 주제" 푸터 --- */
 .topics{margin-top:36px;padding-top:22px;border-top:2px solid var(--text)}
@@ -284,6 +301,8 @@ def _item_html(it: Item, num: int) -> str:
     anchor = it.url_hash[:12]
     # 메타 라인: 배지(메타데이터) · 출처 · venue — 전부 --text-2 같은 급 (DESIGN §3 v4)
     meta = f"{emoji} {label} · {_esc(it.source_domain)}"
+    if it.level in _LEVEL_CLS:
+        meta = f'<span class="lv {_LEVEL_CLS[it.level]}">{it.level}</span>' + meta
     if it.venue:
         meta += f" · {_esc(it.venue)}"
     if is_grounding_weak(it):
@@ -312,6 +331,8 @@ def _item_html(it: Item, num: int) -> str:
         p.append(f'<div class="slot-l">WHY IT MATTERS</div><p>{_emph(it.why_it_matters)}</p>')
     if it.whats_different:  # None → 슬롯 생략 (SPEC 원칙 6)
         p.append(f'<div class="slot-l">WHAT\'S DIFFERENT</div><p>{_emph(it.whats_different)}</p>')
+    if it.level == "심화" and (it.easy_explainer or it.key_concepts):
+        p.append(_easy_html(it))
     if it.related_prev:
         p.append(f'<div class="prev">↳ 연결된 이전 기사: {_esc(it.related_prev)}</div>')
     if it.tags:
@@ -320,6 +341,21 @@ def _item_html(it: Item, num: int) -> str:
     p.append(f'<a class="src-cta" href="{_esc(it.url)}" target="_blank" rel="noopener">원문 보기 →</a>')
     p.append("</div></details>")
     return "".join(p)
+
+
+def _easy_html(it: Item) -> str:
+    """심화 항목 전용 '쉽게 풀면' 박스 — 3줄 쉬운 설명 + 핵심 개념 칩 (v6)."""
+    lines = [ln.strip(" -•·\t") for ln in (it.easy_explainer or "").splitlines()]
+    lines = [ln for ln in lines if ln][:3]
+    out = ['<div class="easy">']
+    if lines:
+        lis = "".join(f"<li>{_emph(ln)}</li>" for ln in lines)
+        out.append(f'<div class="slot-l">쉽게 풀면</div><ol>{lis}</ol>')
+    if it.key_concepts:
+        chips = "".join(f"<span>{_esc(k)}</span>" for k in it.key_concepts[:2])
+        out.append(f'<div class="kc"><b>핵심 개념</b>{chips}</div>')
+    out.append("</div>")
+    return "".join(out)
 
 
 def render_daily(items: list[Item], categories: list[dict], run_date: str,
@@ -423,6 +459,7 @@ def render_daily(items: list[Item], categories: list[dict], run_date: str,
       <h1 class="mast-title">AI &amp; ML News Letter</h1>
       <div class="mast-date">{date_line}</div>
       <nav class="topnav"><a href="{prefix}archive.html">📅 지난 브리핑</a>
+        <a href="{prefix}weekly/index.html">🗓 주간 정리</a>
         <a href="#topics">🗂 주제별 보기</a></nav>
     </div>
     <button id="tbtn" class="themebtn" type="button">🌓 테마</button>
@@ -504,7 +541,8 @@ def render_archive(days: list[dict], prefix: str = "") -> str:
 
     return (_page_head("아카이브 · AI & ML News Letter", _CSS_LIST) +
             f'<body>\n<div class="page">\n'
-            f'<div class="crumb"><a href="{prefix}index.html">홈</a> · 아카이브</div>\n'
+            f'<div class="crumb"><a href="{prefix}index.html">홈</a> · 아카이브 · '
+            f'<a href="{prefix}weekly/index.html">주간 정리 ↗</a></div>\n'
             f'{_mast("ARCHIVE", "아카이브")}\n'
             f'<main class="main">{body}</main>\n'
             f'</div>\n<script>{_JS_THEME}</script>\n</body>\n</html>\n')
@@ -541,11 +579,14 @@ def render_category(cid: str, name: str, entries: list[tuple[str, Item]],
         lede = _first_sentence(it.summary or "")[0]
         daily = f'{prefix}news/{rd[:4]}/{rd[5:7]}/{rd[8:10]}.html#{it.url_hash[:12]}'
         tagattr = " ".join(it.tags)
+        lvtag = (f'<span class="lv {_LEVEL_CLS[it.level]}">{it.level}</span>'
+                 if it.level in _LEVEL_CLS else "")
         tagchips = "".join(f'<span class="ctag">#{_esc(t)}</span>' for t in it.tags)
         rows.append(
             f'<li class="crow" data-tags="{_esc(tagattr)}">'
             f'<span class="cdate">{rd[5:7]}/{rd[8:10]}</span>'
             f'<span class="cbadge">{emoji} {label}</span>'
+            f'{lvtag}'
             f'<span class="ctitle">{_esc(primary)}</span>{tagchips}'
             f'<span class="clede">{_esc(lede)}</span>'
             f'<span class="clinks">'
@@ -564,3 +605,92 @@ def render_category(cid: str, name: str, entries: list[tuple[str, Item]],
             f'{other_html}\n{filt}\n'
             f'<main class="main">{body}</main>\n'
             f'</div>\n<script>{_JS_THEME}{_JS_TAGFILTER}</script>\n</body>\n</html>\n')
+
+
+# --------------------------------------------------------------------------
+# 주간 정리 (v6, 2026-12-14) — 매주 월요일, 지난 7일을 주제별로 묶은 페이지.
+# 소스 = data/weekly/YYYY-Www.json (루틴이 작성) + published/*.json (항목 제목·링크).
+# --------------------------------------------------------------------------
+_CSS_WEEKLY = """
+.wk-head{font-size:17px;line-height:1.55;margin:0 0 22px;padding:14px 16px;border-radius:8px;
+  background:var(--accent-weak);color:var(--text)}
+.wk-stats{font-size:13px;color:var(--text-2);margin:0 0 24px;line-height:1.9}
+.wk-stats span{display:inline-block;margin-right:6px;padding:1px 9px;border:1px solid var(--border);
+  border-radius:12px}
+.wk-theme{margin:0 0 26px}
+.wk-theme h2{font-size:19px;font-weight:600;margin:0 0 6px}
+.wk-theme p{margin:0 0 8px;color:var(--text)}
+.wk-items{list-style:none;margin:0;padding:0}
+.wk-items li{padding:7px 0;border-top:1px solid var(--border);font-size:14px}
+.wk-items li:first-child{border-top:none}
+.wk-items .wd{font-size:12px;color:var(--text-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.wk-items .wc{font-size:12px;color:var(--text-3);margin-left:6px}
+"""
+
+
+def render_weekly(week: dict, lookup: dict[tuple[str, str], Item], categories: list[dict],
+                  prefix: str = "../") -> str:
+    """주간 정리 페이지. week = data/weekly/*.json, lookup = {(run_date, url_hash): Item}."""
+    cat_name = {c["id"]: c["name"] for c in categories}
+    ws, we = week.get("week_start", ""), week.get("week_end", "")
+    title = f"주간 정리 · {ws[5:].replace('-', '/')} ~ {we[5:].replace('-', '/')}"
+
+    # 주간 카테고리별 건수 (해당 기간 published 전체 기준)
+    counts: dict[str, int] = {}
+    for (rd, _), it in lookup.items():
+        if ws <= rd <= we and it.category:
+            counts[it.category] = counts.get(it.category, 0) + 1
+    stats = "".join(f"<span>{_esc(cat_name.get(c['id'], c['id']))} {counts[c['id']]}</span>"
+                    for c in categories if counts.get(c["id"]))
+    total = sum(counts.values())
+
+    blocks = []
+    for th in week.get("themes", []):
+        rows = []
+        for ref in th.get("items", []):
+            it = lookup.get((ref.get("run_date", ""), ref.get("url_hash", "")))
+            if not it:
+                continue
+            rd = ref["run_date"]
+            href = f'{prefix}news/{rd[:4]}/{rd[5:7]}/{rd[8:10]}.html#{it.url_hash[:12]}'
+            lv = (f'<span class="lv {_LEVEL_CLS[it.level]}">{it.level}</span>'
+                  if it.level in _LEVEL_CLS else "")
+            rows.append(f'<li><span class="wd">{rd[5:7]}/{rd[8:10]}</span>{lv}'
+                        f'<a href="{href}">{_esc(it.title_ko or it.title)}</a>'
+                        f'<span class="wc">{_esc(cat_name.get(it.category, ""))}</span></li>')
+        blocks.append(f'<section class="wk-theme"><h2>{_esc(th.get("title", ""))}</h2>'
+                      f'<p>{_emph(th.get("summary", ""))}</p>'
+                      f'<ul class="wk-items">{"".join(rows)}</ul></section>')
+    body = "".join(blocks) or '<div class="empty">이번 주 정리가 비어 있습니다.</div>'
+
+    return (_page_head(f"{title} · AI & ML News Letter", _CSS_LIST + _CSS_WEEKLY) +
+            f'<body>\n<div class="page">\n'
+            f'<div class="crumb"><a href="{prefix}index.html">홈</a> · '
+            f'<a href="{prefix}weekly/index.html">주간 정리</a> · {_esc(week.get("week", ""))}</div>\n'
+            f'{_mast("WEEKLY · 이번 주 무엇이 움직였나", title)}\n'
+            f'<div class="wk-head">{_emph(week.get("headline", ""))}</div>\n'
+            f'<div class="wk-stats">이번 주 {total}건 · {stats}</div>\n'
+            f'<main class="main">{body}</main>\n'
+            f'</div>\n<script>{_JS_THEME}</script>\n</body>\n</html>\n')
+
+
+def render_weekly_index(weeks: list[dict], prefix: str = "../") -> str:
+    """주간 정리 목록 — 최신순."""
+    weeks = sorted(weeks, key=lambda w: w.get("week_start", ""), reverse=True)
+    rows = []
+    for w in weeks:
+        ws, we = w.get("week_start", ""), w.get("week_end", "")
+        rows.append(f'<li class="crow"><span class="cdate">{ws[5:].replace("-", "/")} ~ '
+                    f'{we[5:].replace("-", "/")}</span>'
+                    f'<a class="ctitle" href="{prefix}weekly/{_esc(w["week"])}.html">'
+                    f'{_esc(w["week"])}</a>'
+                    f'<span class="clede">{_emph(w.get("headline", ""))}</span></li>')
+    body = (f'<ul class="clist">{"".join(rows)}</ul>' if rows
+            else '<div class="empty">첫 주간 정리는 다음 월요일 아침에 올라옵니다.</div>')
+    return (_page_head("주간 정리 · AI & ML News Letter", _CSS_LIST) +
+            f'<body>\n<div class="page">\n'
+            f'<div class="crumb"><a href="{prefix}index.html">홈</a> · '
+            f'<a href="{prefix}archive.html">아카이브</a> · 주간 정리</div>\n'
+            f'{_mast("WEEKLY", "주간 정리")}\n'
+            f'<main class="main">{body}</main>\n'
+            f'</div>\n<script>{_JS_THEME}</script>\n</body>\n</html>\n')

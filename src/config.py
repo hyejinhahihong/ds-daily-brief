@@ -69,7 +69,8 @@ BATCH_SIZE = 15  # items per Haiku call — keeps output under MAX_TOKENS_PER_CA
 # 발행 아이템(data/published/*.json)에 박아 두는 스키마 버전. 필드를 추가/변경할 때
 # 올린다. 과거 발행분을 마이그레이션할 때 이 값으로 판별 → 데이터 유실 방지.
 # v5: title_ko(§8) 추가 + practice 카테고리(§2.1/§2.3).
-SCHEMA_VERSION = "5"
+# v6: level / easy_explainer / key_concepts 추가 + time-series-forecasting 카테고리 (2026-12-14).
+SCHEMA_VERSION = "6"
 
 
 # --- delivery / hosting (Phase 3) ---

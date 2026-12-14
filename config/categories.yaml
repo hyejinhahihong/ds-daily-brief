@@ -1,4 +1,4 @@
-# 8개 카테고리 쿼터 — SPEC §2.1 그대로.
+# 9개 카테고리 쿼터 — SPEC §2.1 + 시계열 예측(2026-12-14 추가).
 # tier: 1=T1(매일 2 고정) 2=T2(1~3 가변) 3=T3(0~2, 없으면 비움)
 # 후보 없으면 하한을 억지로 채우지 않는다 (SPEC 원칙 3).
 
@@ -10,6 +10,7 @@ categories:
   - { id: llm-foundation-model,   name: "LLM / Foundation Model",   tier: 1, min: 2, max: 2 }
   - { id: deep-learning,          name: "Deep Learning",            tier: 2, min: 1, max: 3 }
   - { id: predictive-modeling,    name: "예측 모델링",              tier: 2, min: 1, max: 3 }
+  - { id: time-series-forecasting, name: "시계열 예측",             tier: 2, min: 1, max: 3 }
   - { id: causal-inference,       name: "인과추론",                 tier: 2, min: 1, max: 3 }
   - { id: mlops,                  name: "MLOps / ML Engineering",   tier: 1, min: 2, max: 2 }
   - { id: practice,               name: "실무 사례 · 노하우",        tier: 2, min: 1, max: 3 }
@@ -19,3 +20,5 @@ categories:
 subtags:
   predictive-modeling: [tabular, XAI, anomaly, timeseries, imbalanced, clustering, feature-selection]
   causal-inference:    [did, psm-ipw, uplift, double-ml, causal-forest, causal-discovery, causal-llm]
+  # 2026-12-14 신설. 미래값 예측이 주제일 때만. 시계열 이상탐지는 predictive-modeling(#anomaly).
+  time-series-forecasting: [foundation-model, probabilistic, multivariate, hierarchical, demand, evaluation]

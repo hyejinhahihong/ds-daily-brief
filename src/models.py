@@ -56,3 +56,10 @@ class Item(BaseModel):
     whats_different: Optional[str] = None
     related_prev: Optional[str] = None
     is_top3: bool = False
+
+    # --- v6 (2026-12-14, Claude Duet 이관) — 전부 선택 필드라 v5 이전 발행분도 그대로 읽힌다 ---
+    # 난이도: 입문(개념 소개·뉴스) / 실무(바로 써볼 수 있는 도구·사례) / 심화(수식·새 방법론 논문).
+    level: Optional[Literal["입문", "실무", "심화"]] = None
+    # 심화 항목만: 비전공 동료에게 설명하듯 쉬운 말 3줄(줄바꿈 구분)과 핵심 개념 1~2개.
+    easy_explainer: Optional[str] = None
+    key_concepts: list[str] = Field(default_factory=list)

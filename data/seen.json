@@ -108702,7 +108702,7 @@
   "799f9a077099d5619fb885bd41fc226cdb1c5fcc": {
     "url": "https://arxiv.org/abs/2612.16959",
     "title": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
-    "category": "predictive-modeling",
+    "category": "time-series-forecasting",
     "source_tier": 1,
     "first_seen": "2026-12-14",
     "tags": [

@@ -1,0 +1,16 @@
+{
+  "processed": [],
+  "events": [],
+  "weights": {
+    "ai-agent": 1.0,
+    "llm-foundation-model": 1.0,
+    "deep-learning": 1.0,
+    "predictive-modeling": 1.0,
+    "time-series-forecasting": 1.0,
+    "causal-inference": 1.0,
+    "mlops": 1.0,
+    "practice": 1.0,
+    "industry-application": 1.0
+  },
+  "updated_at": "2026-12-14T20:37:54.845592+09:00"
+}
