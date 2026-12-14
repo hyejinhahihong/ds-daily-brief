@@ -108631,5 +108631,115 @@
       "streaming",
       "speaker-extraction"
     ]
+  },
+  "a0beaac744c1327e27b2e9149ce11e6fe3f5764e": {
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT-6.3 Astra",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "947d6f92b604fde9fec0f420545e0652b81db110": {
+    "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "943cb21e642c292e36285b0a1774e2961da3546c": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "title": "Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1",
+    "category": "llm-foundation-model",
+    "source_tier": 4,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "dd771960aa9cfc8918e6387ae2efed4563f3a0b5": {
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "CANOS-PST and CANOS-Switch: easing power grid congestion",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "4763bfe7d1fae1297e72ce72a550d0c964517ea4": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "e9e709dd7903baffc97296bfc97292ec790ab5e7": {
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "title": "Mozilla Firefox security with GPT-6 Cyber",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "51f2b3cffcab07e4486df932d91b07cafdba0363": {
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "title": "Training Swarms, Part 2",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "4a0d86df6a741780477c73279d85882202c79a2b": {
+    "url": "https://arxiv.org/abs/2612.16283",
+    "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": [
+      "anomaly",
+      "timeseries"
+    ]
+  },
+  "799f9a077099d5619fb885bd41fc226cdb1c5fcc": {
+    "url": "https://arxiv.org/abs/2612.16959",
+    "title": "Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": [
+      "timeseries",
+      "tabular"
+    ]
+  },
+  "27a5bed1b4905c9b561a811a794ce413db843c82": {
+    "url": "https://arxiv.org/abs/2612.14777",
+    "title": "Object Anchor: Scaling Instance-Centric Generative Video Rendering",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "c8ae31b4f4d1db5118e6a722766c0f3ffb46a5a0": {
+    "url": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/",
+    "title": "DuckDB scales vs Athena v3 on 316 GB of TPC-DS Parquet",
+    "category": "mlops",
+    "source_tier": 3,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "6c231292c6e14dc4c36de2cf285026b2bae47603": {
+    "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
+    "title": "A one-day calendar shift flipped the best forecast rule for 3 of 5 products",
+    "category": "predictive-modeling",
+    "source_tier": 3,
+    "first_seen": "2026-12-14",
+    "tags": []
+  },
+  "c77808b254c351d4ba2d0d3f0ee0ce78d3823014": {
+    "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+    "title": "Can AI pass a data science interview but fail the actual job",
+    "category": "practice",
+    "source_tier": 3,
+    "first_seen": "2026-12-14",
+    "tags": []
   }
 }
