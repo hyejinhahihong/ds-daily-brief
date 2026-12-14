@@ -12,5 +12,24 @@
     "practice": 1.0,
     "industry-application": 1.0
   },
-  "updated_at": "2026-12-14T20:37:54.845592+09:00"
+  "updated_at": "2026-12-14T20:53:20.152672+09:00",
+  "messages": {
+    "2026-12-14": {
+      "main_ts": "1797249187.725629",
+      "categories": [
+        "ai-agent",
+        "deep-learning",
+        "industry-application",
+        "llm-foundation-model",
+        "mlops",
+        "predictive-modeling",
+        "time-series-forecasting"
+      ],
+      "items": {
+        "1797249193.066449": "llm-foundation-model",
+        "1797249194.579349": "mlops",
+        "1797249195.837629": "llm-foundation-model"
+      }
+    }
+  }
 }
