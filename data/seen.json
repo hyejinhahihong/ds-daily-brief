@@ -108872,5 +108872,478 @@
     "source_tier": null,
     "first_seen": "2026-12-15",
     "tags": []
+  },
+  "bd57ed44ec1202ed502ba57f26db2ad64f874331": {
+    "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+    "title": "Personalizing Seller Forum discussions for over a million sellers across five stores",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "recommendation",
+      "tabular"
+    ]
+  },
+  "4069a3dc00dab7513e07237d0d674c4b1d54540b": {
+    "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+    "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "optimization"
+    ]
+  },
+  "bd229a4ee06aefe54b4b4b9398e8b38c3239dc33": {
+    "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
+    "title": "Isolating, observing and controlling AI agents",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "security",
+      "governance"
+    ]
+  },
+  "309f5c099e05e36d42f0c24ad6fabbcda7d248b9": {
+    "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+    "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "migration",
+      "validation"
+    ]
+  },
+  "1337d9e9ba8019141927b1e0d5f074489b5f8d23": {
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "safety"
+    ]
+  },
+  "175c6ba53705d9e344df13edab2c18e4b16c6e7c": {
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "science"
+    ]
+  },
+  "ae32fbd774cb5e7f6b64c37aa98b54d1301a0677": {
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "generative",
+      "audio"
+    ]
+  },
+  "954ecee635b31637beb03230e4a457ef4bc225e3": {
+    "url": "https://arxiv.org/abs/2612.15411",
+    "title": "From Predicting to Deciding: A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "causal-llm"
+    ]
+  },
+  "715e70014b3eb114f2c3246fe90d74be3fb3654f": {
+    "url": "https://arxiv.org/abs/2612.16098",
+    "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "uplift",
+      "double-ml"
+    ]
+  },
+  "4804c044a141c21b16b69165160b27e795edf6ff": {
+    "url": "https://arxiv.org/abs/2612.19235",
+    "title": "Survival Meta-Learning for Time-to-Event Treatment Effect: A Theory-to-Practice Blueprint",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "survival",
+      "meta-learner"
+    ]
+  },
+  "35acc4bc47775e963099ce7a948474e089b778df": {
+    "url": "https://arxiv.org/abs/2612.15806",
+    "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "probabilistic",
+      "evaluation"
+    ]
+  },
+  "faa64fecb1384db0087b9be88f6f60ab13c21f3f": {
+    "url": "https://arxiv.org/abs/2612.14237",
+    "title": "Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "foundation-model"
+    ]
+  },
+  "396da6fbce246f4310f57c90dad7efa9bb0cced2": {
+    "url": "https://arxiv.org/abs/2612.18035",
+    "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "multivariate"
+    ]
+  },
+  "c1eb65e780f783265df9e70840a7638a8ca31f2f": {
+    "url": "https://arxiv.org/abs/2612.14985",
+    "title": "TreeSweeper: Expected Permutation Feature Importance for Decision Tree Ensembles",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "XAI",
+      "tabular"
+    ]
+  },
+  "2c13de20b64d620bb84dbbe0b92bc12ae7ef3f9a": {
+    "url": "https://arxiv.org/abs/2612.17083",
+    "title": "Hierarchical Calibration via Graph Regularization",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "imbalanced"
+    ]
+  },
+  "4ff4e0cefcf33994c8653e94b71994e90ecc338a": {
+    "url": "https://arxiv.org/abs/2612.20787",
+    "title": "Normal Is Relative: Time-Series Anomaly Detection as In-Context Comparison",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-16",
+    "tags": [
+      "anomaly",
+      "timeseries"
+    ]
+  },
+  "7e61d860a00525183904234effb78ae9d5b2f710": {
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/?utm_source=tldrai",
+    "title": "Inkling 2 Mini Base",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "a155ec39cbe9ab5eecdd021167ed4e816018fead": {
+    "url": "https://research.meta.ai/blog/psival?utm_source=tldrai",
+    "title": "PSIVal",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "64e46a19a8e090cf6a40a799f97415026e19f61a": {
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai",
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "64db738bd3c517c74a2a9457c971cf0b46a8bfdb": {
+    "url": "https://www.oreilly.com/radar/your-ai-policy-isnt-governance-yet/",
+    "title": "Your AI Policy Isn't Governance (Yet)",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "106686c9e081d135b24138daae102054a283354c": {
+    "url": "https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/",
+    "title": "Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "af5cf9c1e4c15b7ce579fa7f2bd1d22492a4e63d": {
+    "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+    "title": "I Built 20+ Pipelines in 3 Months With LLMs",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "52bd6f61cb4706661c45d1a2351b34e99fceb6c3": {
+    "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+    "title": "5-Level Expertise Layer",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "05d8df10861dbb50afc5e4566d01a33073881376": {
+    "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "886889efae632426440948b2f2c25d52ed614543": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+    "title": "re:Invent 2026 recap",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "69939fd402dfe365deff5283adc600c2ef49f3b9": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+    "title": "From pilot to production: AWS Quick",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "d8e479657f7e46b5808c2480efc10fb9971a7c9c": {
+    "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+    "title": "Proving the robustness of AWS Aurora's data distribution protocol in Lean 4",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "165670d1e59170ffb41594546640eb3ab3d1691c": {
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+    "title": "TensorRT LLM MLPerf v6.1 RL",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "4810c2a108166db23b5651072bb3250bdfbaf0d1": {
+    "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "549da4be32cb0ef5b0e11b8a917422ec09b9b4d1": {
+    "url": "https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/",
+    "title": "Introducing ICML submission fees",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "596894ac2d3e333ef035786dd430fd736d57ebfb": {
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "title": "NORAD Tracks Santa",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "b0c6fbfa4926ddf6d34ae8587cd2cb64814ba7e0": {
+    "url": "https://arxiv.org/abs/2612.18501",
+    "title": "OpenPhysics-Bench",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "f788f686fdf0ed2d0abc53e09cedeaf6f6dd4e5e": {
+    "url": "https://arxiv.org/abs/2612.19038",
+    "title": "ArcheOne-3D",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "fb2eb68f2dcd623b96ee502cfbea569b70d3da18": {
+    "url": "https://arxiv.org/abs/2612.21728",
+    "title": "AuxGeoWAM",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "f00a61d1be6053c4f5a4a8a7339730c89f38457b": {
+    "url": "https://arxiv.org/abs/2612.19433",
+    "title": "OpenOCRv2",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "b95e6ed4999cb077be2336c774f3fe9f74924922": {
+    "url": "https://arxiv.org/abs/2612.18082",
+    "title": "CAMEL Framework",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "7eeea3425cf0653026b7428cccecb570133804fa": {
+    "url": "https://arxiv.org/abs/2612.20313",
+    "title": "NexTron",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "4c594982b476c40d9f131fcb3ab1f72bd061a14f": {
+    "url": "https://arxiv.org/abs/2612.20551",
+    "title": "SENS",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "415067569b67bc42f26f29f724d71433af1ded51": {
+    "url": "https://arxiv.org/abs/2612.22396",
+    "title": "HiDream Video",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "f2e1baaa832404f07453d62455db170c926364f8": {
+    "url": "https://arxiv.org/abs/2612.18119",
+    "title": "TANI",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "68079579a0c3e8b73319837795d61cf8bf24a254": {
+    "url": "https://arxiv.org/abs/2612.17586",
+    "title": "Mallorn",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "aad2061afc6230d0b2e698fe58422fab55367e13": {
+    "url": "https://arxiv.org/abs/2612.15032",
+    "title": "Blockwise dose-response",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "88060eed80d69c3dd658b61a2aaa51af6c7cf4f7": {
+    "url": "https://arxiv.org/abs/2612.16834",
+    "title": "Dose-response benchmark agriculture",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "9270ea508ddf0f9902e8ea8e65eebe8b15de2304": {
+    "url": "https://arxiv.org/abs/2612.17677",
+    "title": "Can Machines Learn Weak Signals?",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "5aa4603816977198001611f497de1a58386155f2": {
+    "url": "https://arxiv.org/abs/2612.17774",
+    "title": "Distilling Tabular Outlier Foundation Models into Logic Circuits",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "89e59cde6486a684d027bfb6cc22cad27b6765f2": {
+    "url": "https://arxiv.org/abs/2612.19173",
+    "title": "HardMonotonicRiskNet",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "56c5c95937eee8cc20416ee090ef0df03021f9e6": {
+    "url": "https://arxiv.org/abs/2612.18552",
+    "title": "PoSE",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "49397ca5820c746311e3c58ec6cf592982d6cd2b": {
+    "url": "https://arxiv.org/abs/2612.18093",
+    "title": "FATES",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "e6f097cdcfcbf65e6e5c5ee388cf6448887b4f03": {
+    "url": "https://arxiv.org/abs/2612.18168",
+    "title": "DRPAD",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "c7345ca549b26c52909bbad088b7bc02413df2c6": {
+    "url": "https://arxiv.org/abs/2612.15422",
+    "title": "Twenty Balanced Labels per Class",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "e31bc4d9364d38d1f649c379b904ecc6bed528c8": {
+    "url": "https://arxiv.org/abs/2612.16219",
+    "title": "LTD3",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "a1e5afc83ea8bee700b100dc317416c9b5ae1ce4": {
+    "url": "https://arxiv.org/abs/2612.16370",
+    "title": "Gender-Aware XAI Parkinson's speech",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "5c2509226204692480b46519206dbb2be5154cd1": {
+    "url": "https://arxiv.org/abs/2612.15844",
+    "title": "Protocol-Based XAI 5G IDS",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
+  },
+  "0edfb9ac5fd4c60f88d878b12ad1e21690758e77": {
+    "url": "https://arxiv.org/abs/2612.16101",
+    "title": "ReTRY",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-16",
+    "tags": []
   }
 }
