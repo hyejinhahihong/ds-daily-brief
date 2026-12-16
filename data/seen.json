@@ -109345,5 +109345,629 @@
     "source_tier": null,
     "first_seen": "2026-12-16",
     "tags": []
+  },
+  "5bd7598fafbdec31dda675cb78266c5336867e88": {
+    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "decision-model",
+      "classification"
+    ]
+  },
+  "5d98f51fd5afd420ca4e843876c022cf9a7dfd35": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+    "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "monitoring",
+      "llm-eval"
+    ]
+  },
+  "b998739adf02806ac2449f65d3e61013f36ff7e1": {
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "code-review"
+    ]
+  },
+  "547eb3e54a832c108f7de01eb7743e6369c614b7": {
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "decision-model",
+      "classification"
+    ]
+  },
+  "6276ecf02783ca15b81a14020947d0dc3b700445": {
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "adoption"
+    ]
+  },
+  "0eed3d618a97cbf63b27744b391364af30148f05": {
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "tabular-fm",
+      "in-context-learning"
+    ]
+  },
+  "e3004590bc180c22fe30e33242c8daec1082b869": {
+    "url": "https://arxiv.org/abs/2612.22012",
+    "title": "Predict and Intervene: What Interventional Training Adds to a Tabular Foundation Model",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "tabular-fm",
+      "cate"
+    ]
+  },
+  "7b1a45eb0a6a905caa8a82d4c71390602156f15f": {
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "tabular-fm",
+      "robustness"
+    ]
+  },
+  "82bc4c923f53136f02e163472a404578c8bf567c": {
+    "url": "https://arxiv.org/abs/2612.23922",
+    "title": "From LLM Simulations to Targeting Decisions: Cross-Group Calibration",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "targeting",
+      "llm-simulation"
+    ]
+  },
+  "d9691a7cd33ff92d30387991c3dbcc7330fe2d16": {
+    "url": "https://arxiv.org/abs/2612.22554",
+    "title": "Preference Alignment for Probabilistic Forecasts: The Decision Rule Matters More Than the Objective",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "probabilistic",
+      "decision-focused"
+    ]
+  },
+  "ee3cde53a09e871ec74afdff2d62678962ebee83": {
+    "url": "https://arxiv.org/abs/2612.16805",
+    "title": "Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes",
+    "category": "practice",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "analysis-agent",
+      "reproducibility"
+    ]
+  },
+  "1582491230605a21d2ce891e08410ab09f1608f8": {
+    "url": "https://arxiv.org/abs/2612.18315",
+    "title": "TAILOR: Tailoring Tree Ensembles with LLM-Elicited Tail Priors",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "gbdt",
+      "extrapolation"
+    ]
+  },
+  "75734feb34e97e7434703d0cb8765ce34e07babc": {
+    "url": "https://arxiv.org/abs/2612.23208",
+    "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "fraud",
+      "model-compression",
+      "evaluation"
+    ]
+  },
+  "911ff4eb0b101e597150ee44ce9a2f922c66f531": {
+    "url": "https://arxiv.org/abs/2612.21061",
+    "title": "Before the Fall: Large-Scale Prediction of Bankruptcy and Default from Heterogeneous Data",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "imbalanced",
+      "credit-risk",
+      "shap"
+    ]
+  },
+  "435be09b90a9a35065a952b6a8ce47cc04ac1735": {
+    "url": "https://arxiv.org/abs/2612.16007",
+    "title": "DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "loss-function",
+      "frequency"
+    ]
+  },
+  "125c95655ad005984dea4271c6741984dfcb5e7e": {
+    "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+    "title": "Collaboration beats routing",
+    "category": "ai-agent",
+    "source_tier": 2,
+    "first_seen": "2026-12-17",
+    "tags": [
+      "multi-agent",
+      "routing"
+    ]
+  },
+  "5bdd54ba688651ec083564c63601a94d33f8d378": {
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "title": "Google Research 2026 year in review",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "057414f2b5dcbfa76a9113a6cf1eb526e75fd583": {
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "23695ecd0b830734f6ab9a0c3f2b76ddc7fbea3a": {
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "title": "Gemini Titanium",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "73c23ddeead2361424e8dc4d5435e28e732cd2a8": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+    "title": "AgentCore Guardrails effects",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "37677f219d8a8b3da8192aad00793157559a5287": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+    "title": "Churchill Downs Paddock PRO",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "4474ad40f1555cd46d463ce5cf5e86f73deb8f60": {
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "3234257a61f6ade9537f02e07bc2c8cece293070": {
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "title": "The judgement bubble",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "6e6412323390077b411549316014379e4c02f899": {
+    "url": "https://blog.neurips.cc/2026/12/15/our-continued-support-for-openreview/",
+    "title": "Our Continued Support for OpenReview",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "b787bb1601ee9ebc0cd7979ef8e2dac7379b6b5b": {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "title": "The New Gemini Agent",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "63c34682e95eb4ae3442fb45816bfe1abcd30c0d": {
+    "url": "https://sakana.ai/sakana-code-release/",
+    "title": "Sakana Code and Fugu Max v2",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "6dd2adaed7878f54f141b68e1c1a85a1ce2c88cc": {
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "title": "DeepSeek-V4.1-Flash-1214",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "859ebce41179b0334d2ac2ac742600d01a7aadc0": {
+    "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+    "title": "Code Proof For Everybody",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "1c1029e3ac6adc66ec516994c85efffd15dd1c2d": {
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "title": "Diffusers.js",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "a914997cff1f97cb39f4b4609f871caffb8ca9cc": {
+    "url": "https://huggingface.co/blog/phonon-small",
+    "title": "Phonon small TTS",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "ba2aeecae33d96a721b36a98e20bd36c1f3a907b": {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "title": "Ash robot arm",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "012ad33867d849d82600fcf8d290ae6254119544": {
+    "url": "https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/",
+    "title": "Weight-Space Programming",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "fd88bec41848b1c78e4c4ef73be5f13c23317c10": {
+    "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+    "title": "Data Science Has Split in Two",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "22a982904b9314553d548ece3ff7ace4c0318294": {
+    "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+    "title": "5 Practices to Build an AI-Native Team",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "a5cb5e940bbc2d0c95043bc50305677f3799dafd": {
+    "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+    "title": "DirectX Shader Model 6.10",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "ea34b44f2f4d18ad115530b56c02eb083825a58e": {
+    "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
+    "title": "Power BI Matrix Totals",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "a13e6d92b186dd94278f32200cee5cd89b4f658f": {
+    "url": "https://arxiv.org/abs/2612.22573",
+    "title": "360-JEPA",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "479a1530dd93b4ccab9cacb5cd14640a89033356": {
+    "url": "https://arxiv.org/abs/2612.22951",
+    "title": "Just-in-Time Worlds",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "3b269b2988bacff172d04e2f236b0d787085161c": {
+    "url": "https://arxiv.org/abs/2612.11004",
+    "title": "AV-DuplexBench",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "587e8dc08b0d5f74388e0b3cbb8e9d779ee961c9": {
+    "url": "https://arxiv.org/abs/2612.21257",
+    "title": "InnovatorVL-v2",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "d9c8ba3a97e151e69e710ce8564d118fd006bcf7": {
+    "url": "https://arxiv.org/abs/2612.24800",
+    "title": "Sage Evolve",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "34df6729c4e1974336712fbd3ba3224242daa7e9": {
+    "url": "https://arxiv.org/abs/2612.13532",
+    "title": "Touch in the Loop",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "0dbbfb125ab774f19c7db8a9193894005ae34947": {
+    "url": "https://arxiv.org/abs/2612.23625",
+    "title": "Finding scientific opportunities for AI",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "a332dc06d19aff61805589a1771185c940ceab5d": {
+    "url": "https://arxiv.org/abs/2612.15996",
+    "title": "Edge-Expert VLA",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "9c0a6abc93516f21bb83aef2246978b90f697360": {
+    "url": "https://arxiv.org/abs/2612.20221",
+    "title": "ssiv",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "3c5671a6ac9dacf47d76086692629977c225ca1b": {
+    "url": "https://arxiv.org/abs/2612.23766",
+    "title": "Bounding Causal Effects tutorial",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "91ec0be75977a0df71e00e258bfa0cb881e63660": {
+    "url": "https://arxiv.org/abs/2612.22164",
+    "title": "InvDIV",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "941f18b94c528ea2cc8f7759586a9c80e548faab": {
+    "url": "https://arxiv.org/abs/2612.23466",
+    "title": "Cluster-wide treatment rules",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "f293fd3558ec61af0398d87e245f301333add865": {
+    "url": "https://arxiv.org/abs/2612.20424",
+    "title": "Randomization inference with prediction models",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "d9579d311c5347c3e9a3457149739dac9b654c30": {
+    "url": "https://arxiv.org/abs/2612.22219",
+    "title": "Virtual control arms",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "5a522dec60c01287384da20bea8d1ee5aa70bba9": {
+    "url": "https://arxiv.org/abs/2612.15087",
+    "title": "Approximately Parallel Trends",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "94e032888376709902b6bab5cddeac57c874455c": {
+    "url": "https://arxiv.org/abs/2612.19704",
+    "title": "Design-Robust Panel Estimators",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "5d8a53b6152995212979faf49a1b12d57a7bb352": {
+    "url": "https://arxiv.org/abs/2612.18850",
+    "title": "GReDI",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "46b0d192f900c8254fe06d45d5462df0c5020099": {
+    "url": "https://arxiv.org/abs/2612.21724",
+    "title": "TabPFN small-area estimation",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "8981e9e439e396f623c37f019f3a0ec66ebecfa7": {
+    "url": "https://arxiv.org/abs/2612.19355",
+    "title": "Transformed gradient boosting",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "49df47235e2d2e1d1d9b3894ea32b2d8cf5a3f0f": {
+    "url": "https://arxiv.org/abs/2612.19729",
+    "title": "PAAR fraud retraining",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "6b2c6b2db2c751d2b80419ce9d2a7632e9868d44": {
+    "url": "https://arxiv.org/abs/2612.23418",
+    "title": "Phycocyanin forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "6c514087a847f56ebabdab87e4e3ca9380bbadcf": {
+    "url": "https://arxiv.org/abs/2612.15332",
+    "title": "Data-center power forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "07d8306f19c10334357496941aa42fb9620a1f25": {
+    "url": "https://arxiv.org/abs/2612.21699",
+    "title": "PhaseFormer+",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "27b85f52f1fb68facaa9333ee4a2bfd3d040dda8": {
+    "url": "https://arxiv.org/abs/2612.21397",
+    "title": "PWM Koopman",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "0d36df6f73de3301a034de8ae4df243921b72811": {
+    "url": "https://arxiv.org/abs/2612.22889",
+    "title": "Medical supply procurement quantile constraints",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "05c5cb188323b83abc9c0b15bfa38824ea8bc56d": {
+    "url": "https://arxiv.org/abs/2612.21861",
+    "title": "DTEC",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "f7d2e95337151c81d8bf33455ec3ab8eb77e21f6": {
+    "url": "https://arxiv.org/abs/2612.20180",
+    "title": "PRISMA",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "83fcf00a068f192693b3e55292f376780f0c5f24": {
+    "url": "https://arxiv.org/abs/2612.18867",
+    "title": "CyPRESS",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "874cc9690f0135734f7050839e376199364410ee": {
+    "url": "https://arxiv.org/abs/2612.16847",
+    "title": "Resilient one-class SVM/kNN",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "a6d313283614ca3a4ef8104497d06b2176bc1bcc": {
+    "url": "https://arxiv.org/abs/2612.20135",
+    "title": "Survival PFN SDE prior",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "2afeeadb63dc21bdd63b218d4f327a2ba66c7f31": {
+    "url": "https://arxiv.org/abs/2612.18958",
+    "title": "Targeted Neuron Editing",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "426604a5f03acd4821c958bf4331f81ef82a0484": {
+    "url": "https://arxiv.org/abs/2612.12443",
+    "title": "ProbTraj",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "db83d06973711ea1a9c34c77cd5c2888979f094b": {
+    "url": "https://arxiv.org/abs/2612.17612",
+    "title": "Population Gradient Equilibrium",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "6404c7e2a2aa3f2bf32240fb80ef1c19d04ffc96": {
+    "url": "https://arxiv.org/abs/2612.16329",
+    "title": "Prompt search final selection rule",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "d4097cc32ee48c28352e25ff99c708a6a48a48c5": {
+    "url": "https://arxiv.org/abs/2612.21883",
+    "title": "Importance is not influence (CIU)",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
+  },
+  "eaf473e928daf798b2310a8a31219ebe15fad698": {
+    "url": "https://arxiv.org/abs/2612.15941",
+    "title": "Who explains the explanations",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-17",
+    "tags": []
   }
 }
