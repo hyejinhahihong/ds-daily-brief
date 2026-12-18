@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI &amp; ML News Letter · 12/19</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --accent:#5DB8A6; --accent-hover:#479B8B; --accent-weak:#E8F4F1;
+  --focus-ring:rgba(93,184,166,.5);
+  --bg:#FAF9F5; --bg-subtle:#F0EEE6; --border:#E7E3D9;
+  --text:#1F1E1D; --text-2:#6B6862; --text-3:#A39E94;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}}
+:root[data-theme="dark"]{
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+strong{font-weight:600;color:var(--text)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;border-radius:3px}
+
+/* 모바일 우선 단일 컬럼 (<1200px). 덩어리 중앙 정렬은 margin:0 auto. */
+.page{max-width:760px;margin:0 auto;padding:20px 18px 40px}
+
+/* --- 마스트헤드 (뉴스레터 제호) --- */
+.mast{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding-bottom:14px;border-bottom:2px solid var(--text);margin-bottom:24px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 6px}
+.mast-title{font-size:26px;font-weight:600;margin:0;letter-spacing:-.01em;line-height:1.15}
+.mast-date{font-size:14px;color:var(--text-2);margin-top:8px}
+.themebtn{flex:none;background:var(--bg-subtle);border:1px solid var(--border);color:var(--text-2);
+  border-radius:20px;padding:5px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.topnav{margin-top:11px;display:flex;gap:16px;font-size:13px}
+.topnav a{color:var(--text-2);font-weight:500} .topnav a:hover{color:var(--accent)}
+@media (min-width:640px){.mast-title{font-size:31px}}
+
+/* --- TODAY'S TOP 3 --- */
+.top3{background:var(--accent-weak);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+.top3 h2{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--accent);margin:0 0 8px}
+.top3 ol{margin:0;padding:0;list-style:none}
+.top3 li{padding:4px 0 4px 22px;position:relative;font-size:15px;color:var(--text)}
+.top3 li::before{content:"\2605";position:absolute;left:0;color:var(--accent);font-size:12px;top:7px}
+.top3 .t3cat{color:var(--text-2);font-size:12px;margin-right:5px}
+.top3 a{color:var(--text)} .top3 a:hover{color:var(--accent-hover)}
+
+/* --- 목차 (TOC) --- */
+.toc{margin-bottom:26px}
+.toc h2{font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--text-2);margin:0 0 8px}
+.toc ul{margin:0;padding:0;list-style:none}
+.toc li{padding:6px 0;border-top:1px solid var(--border)}
+.toc li:first-child{border-top:none}
+.toc .r{display:flex;gap:6px;align-items:baseline;font-size:14px}
+.toc .nm{font-weight:500;color:var(--text)} .toc a:hover .nm{color:var(--accent)}
+.toc .cnt{color:var(--text-3);font-size:12px}
+.toc .lead{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:12px;color:var(--text-2);margin-top:2px;line-height:1.4}
+.toc li.active .nm{color:var(--accent)}
+.toc li.active{border-left:2px solid var(--accent);padding-left:8px;margin-left:-10px}
+
+/* --- 섹션 --- */
+.sec{margin:0 0 34px;scroll-margin-top:14px}
+.sec-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 2px;padding-top:6px}
+.sec-h .nm{font-size:20px;font-weight:600}
+.sec-h .cnt{font-size:13px;color:var(--text-3)}
+.sec-h .all{font-size:12px;color:var(--text-3);margin-left:auto}
+.sec-h .all span{color:var(--text-2)}
+.sec-h .exp{font-size:12px;background:none;border:1px solid var(--border);color:var(--text-2);
+  border-radius:14px;padding:2px 10px;cursor:pointer;font-family:inherit}
+.sec-desc{font-size:13px;color:var(--text-2);margin:0 0 8px}
+.sec-empty{font-size:14px;color:var(--text-3);padding:4px 0 6px}
+.backtop{display:inline-block;font-size:12px;color:var(--text-3);margin-top:6px}
+
+/* --- 아이템 (아코디언) — 거터(번호) + 단일 콘텐츠 컬럼 (DESIGN §3 v4). 좌측 정렬선 1개. --- */
+.item{border-bottom:1px solid var(--border);--gutter:28px}
+.item>summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;position:relative;
+  display:grid;grid-template-columns:var(--gutter) 1fr;align-items:start}
+.item>summary::-webkit-details-marker{display:none}
+.item>summary::after{content:"\25B8";position:absolute;right:2px;top:16px;color:var(--text-3);
+  font-size:13px;transition:transform .15s;display:inline-block}
+.item[open]>summary::after{transform:rotate(90deg)}
+.num{font-size:13px;color:var(--text-3);font-variant-numeric:tabular-nums;font-weight:500;padding-top:3px}
+.t3star{color:var(--accent);font-size:11px;margin-right:2px}
+.body-col{min-width:0}
+.it-title{display:block;font-size:18px;font-weight:600;color:var(--text);line-height:1.4}
+.item>summary:hover .it-title{color:var(--accent)}
+.it-sub{display:block;font-size:13px;color:var(--text-2);margin-top:3px;line-height:1.35}
+.it-meta{display:block;font-size:13px;color:var(--text-2);margin-top:6px}
+.it-lede{display:block;font-size:15px;color:var(--text-2);margin-top:7px;line-height:1.5}
+.item[open] .it-lede{color:var(--text)}
+/* 접힘 본문도 콘텐츠 컬럼에 정렬 (거터만큼 들여씀) */
+.it-body{padding:0 0 20px var(--gutter)}
+.it-body p{margin:0 0 10px}
+@media (min-width:900px){.item{--gutter:40px}}
+.slot-l{font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--text-2);margin:14px 0 2px}
+.tags{margin-top:10px}
+.tag{display:inline-block;font-size:12px;color:var(--text-2);background:var(--bg-subtle);
+  border:1px solid var(--border);border-radius:12px;padding:1px 9px;margin:0 5px 5px 0}
+.prev{font-size:13px;color:var(--text-3);margin-top:8px}
+.src-cta{display:inline-block;margin-top:12px;font-size:14px;font-weight:500;color:var(--accent)}
+.weak{color:var(--accent);font-size:12px;border:1px solid var(--accent);border-radius:5px;
+  padding:0 6px;margin-left:6px}
+/* 난이도 태그 (v6) */
+.lv{font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin-right:6px;
+  border:1px solid var(--border);color:var(--text-2);background:var(--bg-subtle);vertical-align:1px}
+.lv-prac{color:var(--accent);border-color:var(--accent)}
+.lv-adv{color:#fff;background:var(--accent);border-color:var(--accent)}
+/* 심화 — 쉽게 풀면 박스 */
+.easy{background:var(--accent-weak);border-radius:8px;padding:10px 14px;margin:14px 0 4px}
+.easy .slot-l{margin-top:0;color:var(--accent)}
+.easy ol{margin:4px 0 0;padding-left:18px} .easy li{margin:2px 0;color:var(--text)}
+.kc{margin-top:8px;font-size:13px;color:var(--text-2)}
+.kc b{font-weight:600;color:var(--text);margin-right:4px}
+.kc span{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:12px;
+  padding:0 9px;margin:0 5px 4px 0;font-size:12px}
+
+/* --- "다루는 주제" 푸터 --- */
+.topics{margin-top:36px;padding-top:22px;border-top:2px solid var(--text)}
+.topics h2{font-size:15px;font-weight:600;margin:0 0 12px}
+.topics ul{margin:0;padding:0;list-style:none}
+.topics li{padding:7px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text-2)}
+.topics li:first-child{border-top:none}
+.topics .tnm{font-weight:600;color:var(--accent);margin-right:6px}
+
+/* --- 데스크톱 (≥1200px): 좌측 sticky TOC(260) + 본문(720), 덩어리 중앙 정렬 --- */
+@media (min-width:1200px){
+  /* max-width = 260+44+720 그리드(1024) + 좌우 padding(18*2). box-sizing:border-box
+     라 padding 을 포함해야 본문 720 이 찌그러지지 않는다. */
+  .page{max-width:1060px;display:grid;grid-template-columns:260px minmax(0,720px);
+    column-gap:44px;justify-content:center;align-items:start;padding-top:28px}
+  .mast{grid-column:1/3}
+  .toc{grid-column:1;grid-row:2/999;position:sticky;top:24px;margin:0;align-self:start}
+  .top3,.main{grid-column:2}
+  .topics{grid-column:1/3}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <div class="mast-l">
+      <div class="eyebrow">DAILY BRIEFING</div>
+      <h1 class="mast-title">AI &amp; ML News Letter</h1>
+      <div class="mast-date">2026 / 12 / 19 (토) · 16건</div>
+      <nav class="topnav"><a href="../../../archive.html">📅 지난 브리핑</a>
+        <a href="../../../weekly/index.html">🗓 주간 정리</a>
+        <a href="#topics">🗂 주제별 보기</a></nav>
+    </div>
+    <button id="tbtn" class="themebtn" type="button">🌓 테마</button>
+  </header>
+  <section class="top3"><h2>TODAY'S TOP 3</h2><ol><li><a href="#f9d7feb4f49c"><span class="t3cat">[MLOps / ML Engineering]</span>GS칼텍스의 에이전트 기반 MLOps: 신규 모델 온보딩 약 1주 → 중앙값 4.3시간</a></li><li><a href="#bb6f3f5d4777"><span class="t3cat">[LLM / Foundation Model]</span>결정 모델 Nemotron 3.5 Decision 미세조정 레시피: 1에폭 만에 정확도 55%→92%, 보정 오차 40%→0.6%</a></li><li><a href="#beb6613493e0"><span class="t3cat">[AI Agent]</span>분석 에이전트에게 &#x27;매출&#x27;이 어느 테이블인지 알려주기: NVIDIA Auto-Ontology</a></li></ol></section>
+  <nav class="toc" id="toc"><h2>오늘의 목차</h2><ul><li data-cat="ai-agent"><a href="#ai-agent"><span class="r"><span class="nm">AI Agent</span><span class="cnt">2</span></span><span class="lead">분석 에이전트에게 &#x27;매출&#x27;이 어느 테이블인지 알려주기: NVIDIA Auto-Ontology</span></a></li><li data-cat="llm-foundation-model"><a href="#llm-foundation-model"><span class="r"><span class="nm">LLM / Foundation Model</span><span class="cnt">2</span></span><span class="lead">결정 모델 Nemotron 3.5 Decision 미세조정 레시피: 1에폭 만에 정확도 55%→92%, 보정 오차 40%→0.6%</span></a></li><li data-cat="predictive-modeling"><a href="#predictive-modeling"><span class="r"><span class="nm">예측 모델링</span><span class="cnt">3</span></span><span class="lead">보정 데이터가 학습에 섞이면 컨포멀 예측 보장이 깨진다: 목표 90% → 실제 59%</span></a></li><li data-cat="time-series-forecasting"><a href="#time-series-forecasting"><span class="r"><span class="nm">시계열 예측</span><span class="cnt">2</span></span><span class="lead">MAE는 1.4% 차이인데 80% 구간 포함률은 2%~80%: 확률 예측은 점 오차로 평가하면 안 된다</span></a></li><li data-cat="causal-inference"><a href="#causal-inference"><span class="r"><span class="nm">인과추론</span><span class="cnt">3</span></span><span class="lead">실험 데이터에 관측 데이터를 더하면 검정력이 오를까: 결합 설계의 표본 크기 계산법</span></a></li><li data-cat="mlops"><a href="#mlops"><span class="r"><span class="nm">MLOps / ML Engineering</span><span class="cnt">2</span></span><span class="lead">GS칼텍스의 에이전트 기반 MLOps: 신규 모델 온보딩 약 1주 → 중앙값 4.3시간</span></a></li><li data-cat="industry-application"><a href="#industry-application"><span class="r"><span class="nm">산업 적용 사례</span><span class="cnt">2</span></span><span class="lead">대화로 대시보드 만들기: AWS Quick, 그래도 &#x27;평균의 평균&#x27; 같은 집계 검증은 사람 몫</span></a></li></ul></nav>
+  <main class="main"><section class="sec" id="ai-agent"><div class="sec-h"><span class="nm">AI Agent</span><span class="cnt">2건</span><span class="all"><a href="../../../category/ai-agent.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="ai-agent">전체 펼치기</button></div><div class="sec-desc">AI 에이전트 — 자율 실행·툴 사용·멀티에이전트 협업</div><details class="item" id="beb6613493e0" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>01</span><span class="body-col"><span class="it-title">분석 에이전트에게 &#x27;매출&#x27;이 어느 테이블인지 알려주기: NVIDIA Auto-Ontology</span><span class="it-sub">Ground Agents in Business Context with NVIDIA Auto-Ontology</span><span class="it-meta"><span class="lv lv-prac">실무</span>✍️ 블로그 · developer.nvidia.com</span><span class="it-lede">데이터베이스 메타데이터로부터 &#x27;매출&#x27; 같은 업무 개념을 실제 테이블·컬럼에 연결한 업무 온톨로지 초안을 자동으로 만들고, 전문가가 검토·인증하는 도구입니다.</span></span></summary><div class="it-body"><p>분석 에이전트는 이 온톨로지를 MCP나 REST로 받아 쓰고, 답과 함께 실행한 SQL과 단계를 돌려줍니다. 스키마만 준 경우와 비교하는 평가 도구도 함께 있습니다. 기업 데이터 벤치마크 BEAVER에서 실행 정확도 14.1%로 1위, BIRD-Interact에서 성공률 24.9%로 2위였습니다. 도구와 코드가 공개됐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>Text-to-SQL 에이전트의 성능을 가르는 것은 모델보다 <strong>&#x27;업무 용어 ↔ 테이블&#x27; 정의를 사람이 인증해 넣는 것</strong>이라는 점을 보여줍니다. 다만 절대 정확도는 아직 낮습니다. 내 업무에 쓰면: 데이터 마트 위에 분석 에이전트를 붙일 때, 주요 지표 정의와 테이블 매핑을 먼저 문서화하고 에이전트가 이를 참조하게 하는 순서로 설계할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>벤치마크 점수가 1위여도 실행 정확도 14.1%로, 실무 적용은 사람 검토가 전제돼야 합니다.</p><div class="tags"><span class="tag">#text-to-sql</span><span class="tag">#semantic-layer</span></div><a class="src-cta" href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="59f1bf3e6f68"><summary><span class="num">02</span><span class="body-col"><span class="it-title">작업 도중 &#x27;이제 싼 모델로 넘겨도 되나&#x27;를 판단하는 모델: 코딩 에이전트 비용 약 40% 절감</span><span class="it-sub">Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</span><span class="it-meta"><span class="lv lv-prac">실무</span>✍️ 블로그 · huggingface.co</span><span class="it-lede">NVIDIA가 결정 모델을 미세조정해, 코딩 에이전트가 비싼 모델로 일하다가 언제부터 더 싼 모델에 넘겨도 되는지를 판단하게 했습니다.</span></span></summary><div class="it-body"><p>더 큰 모델이 코딩 작업 기록 1,727개에 &#x27;작은 모델이 이어받을 수 있는 가장 이른 시점&#x27;을 라벨링해 5만 2천여 개 학습 예시를 만들었습니다. 검증 정확도는 76.00%에서 86.95%로 올랐고, 실제 라우팅 시스템에 넣자 한 벤치마크에서 비슷한 해결률로 API 비용이 44.2%, 다른 벤치마크에서는 해결률 2.95%p 하락에 비용 39.0%가 줄었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>모델 선택을 작업 시작 때 한 번이 아니라 <strong>작업 중간 시점마다 판단</strong>하게 한 점이 지난 12/17 소개한 협업형 라우팅과 이어집니다. 내 업무에 쓰면: LLM 파이프라인 비용을 줄일 때, 처음 몇 단계만 큰 모델을 쓰고 이후를 작은 모델로 넘기는 기준을 분류 문제로 학습시키는 방법으로 참고할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>학습 데이터와 벤치마크용 어댑터는 공개되지 않았습니다.</p><div class="tags"><span class="tag">#routing</span><span class="tag">#cost</span></div><a class="src-cta" href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="llm-foundation-model"><div class="sec-h"><span class="nm">LLM / Foundation Model</span><span class="cnt">2건</span><span class="all"><a href="../../../category/llm-foundation-model.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="llm-foundation-model">전체 펼치기</button></div><div class="sec-desc">LLM·파운데이션 모델 — 사전학습·정렬·추론</div><details class="item" id="bb6f3f5d4777" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>01</span><span class="body-col"><span class="it-title">결정 모델 Nemotron 3.5 Decision 미세조정 레시피: 1에폭 만에 정확도 55%→92%, 보정 오차 40%→0.6%</span><span class="it-sub">Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch</span><span class="it-meta"><span class="lv lv-prac">실무</span>✍️ 블로그 · developer.nvidia.com</span><span class="it-lede">지난 17일 소개한 확률 출력형 8B 결정 모델을 PyTorch로 미세조정하는 레시피입니다.</span></span></summary><div class="it-body"><p>금융 뉴스 헤드라인을 35개 사건 유형으로 분류하는 과제에서, 1에폭 학습만으로 정확도가 54.90%에서 91.80%(LoRA) / 91.63%(전체 미세조정)로, macro F1은 약 55%에서 81%로 올랐습니다. 예측 확률이 실제 정답률과 얼마나 맞는지 보는 기대 보정 오차(ECE)는 39.91%에서 0.6% 미만으로 떨어졌습니다. 학습 레시피와 모델이 공개됐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>LLM 분류를 <strong>확률로 받고, 그 확률이 실제로 믿을 만하게(보정되게) 만드는 데까지</strong> 한 번에 보여준 실습 자료입니다. 내 업무에 쓰면: 상담·문의 텍스트 다중 분류에서 소량 라벨로 LoRA 미세조정 후, 정확도와 함께 ECE를 확인해 임계값 운영에 바로 쓰는 흐름을 시험해 볼 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>LoRA와 전체 미세조정의 성능 차이가 거의 없어, 적은 자원으로도 충분하다는 점을 보여줍니다.</p><div class="tags"><span class="tag">#decision-model</span><span class="tag">#fine-tuning</span><span class="tag">#calibration</span></div><a class="src-cta" href="https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="a99963f10735"><summary><span class="num">02</span><span class="body-col"><span class="it-title">추론 예산을 늘리면 어디까지 풀리나: Epoch AI, 450만 달러 실험으로 미해결 수학 문제 6개 해결</span><span class="it-sub">Testing the Limits of Inference Scaling for Mathematics</span><span class="it-meta"><span class="lv lv-intro">입문</span>📰 뉴스 · epoch.ai</span><span class="it-lede">TLDR AI에 따르면, Epoch AI가 약 450만 달러를 들여 어려운 미해결 수학 문제에 추론(답을 생성하는 단계) 예산을 늘려 본 실험 결과를 발표했습니다.</span></span></summary><div class="it-body"><p>예산을 늘릴수록 성과가 계속 나왔고, 실행을 길게 하거나 여러 에이전트가 협업할 때도 그 효과가 유지됐습니다. 모델들은 기존에 출판된 풀이가 없던 문제 6개를 풀었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>모델을 키우는 대신 <strong>&#x27;답할 때 더 많이 생각하게 하는&#x27; 투자의 한계가 아직 보이지 않는다</strong>는 실험 근거입니다. 내 업무에 쓰면: 어려운 분석·추론 과제에서 모델 교체보다 샘플 수·검토 단계를 늘리는 쪽의 비용 대비 효과를 따져볼 근거로 쓸 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>뉴스레터 요약을 거친 내용이라 세부 조건은 원문 확인이 필요합니다.</p><div class="tags"><span class="tag">#inference-scaling</span></div><a class="src-cta" href="https://epoch.ai/publications/inference-scaling-research-mathematics" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="deep-learning"><div class="sec-h"><span class="nm">Deep Learning</span></div><div class="sec-desc">딥러닝 — 아키텍처·학습기법 자체</div><div class="sec-empty">금일 신규 없음</div></section><section class="sec" id="predictive-modeling"><div class="sec-h"><span class="nm">예측 모델링</span><span class="cnt">3건</span><span class="all"><a href="../../../category/predictive-modeling.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="predictive-modeling">전체 펼치기</button></div><div class="sec-desc">예측 모델링 — 정형데이터, tabular·이상탐지·불균형·XAI</div><details class="item" id="0667830990c4"><summary><span class="num">01</span><span class="body-col"><span class="it-title">Conformal Prediction Under Calibration Data Leakage in Language Models</span><span class="it-sub">보정 데이터가 학습에 섞이면 컨포멀 예측 보장이 깨진다: 목표 90% → 실제 59%</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">컨포멀 예측은 &#x27;이 구간 안에 정답이 90% 확률로 들어간다&#x27; 같은 보장을 주지만, 보정(calibration)용 데이터가 학습에 쓰이지 않았다는 전제가 필요합니다.</span></span></summary><div class="it-body"><p>연구진은 모델과 테스트셋은 고정하고 보정 데이터만 바꿔 48개 체크포인트에서 시험했습니다. 보정 데이터를 2에폭 학습에 노출시키자 목표 90%였던 실제 포함률이 59.1%로 떨어졌고, 절반만 노출돼도 평균 81.1%였습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>컨포멀 예측의 보장은 <strong>데이터 분리가 지켜질 때만 유효</strong>하다는 당연하지만 자주 어기는 원칙을 수치로 확인시켜 줍니다. 내 업무에 쓰면: 예측 구간이나 분류 신뢰도 보정을 할 때, 보정용 데이터가 학습·튜닝에 한 번도 쓰이지 않았는지 파이프라인에서 강제로 분리하는 근거가 됩니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="tags"><span class="tag">#conformal</span><span class="tag">#leakage</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.27189" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="322a8531a9d3"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data</span><span class="it-sub">LLM의 표 데이터 예측은 암기일까 지식일까: 학습 이후 데이터로 검증, 하지만 &#x27;규칙+로지스틱&#x27;이 더 싸고 비슷</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">LLM이 경사하강 없이 작은 신경망 가중치를 직접 써주는 기법(WSP)이 표 데이터에서 잘 된다는 기존 결과는, LLM이 공개 벤치마크를 외웠을 가능성이 있었습니다.</span></span></summary><div class="it-body"><p>저자들은 모델 학습 시점 이후에 기록된 데이터로 이진 분류 9개를 만들고, 컬럼 이름을 보여준 버전·가린 버전·섞은 버전과 대조군을 비교했습니다. 학습 행 32개만으로 컬럼 이름을 보여준 경우가 9개 중 8개에서 나았고 대조군은 무작위 수준이어서, 실제 도메인 지식을 쓰고 있었습니다. 다만 LLM이 쓴 간단한 규칙을 로지스틱 회귀에 넣거나 LLM이 행마다 바로 예측하는 쪽이 더 싸면서 비슷하거나 나았습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>데이터가 아주 적을 때 <strong>LLM의 도메인 지식은 진짜 쓸모가 있지만, 복잡한 방법보다 &#x27;규칙 생성 + 단순 모델&#x27;이 효율적</strong>이라는 실무적 결론입니다. 내 업무에 쓰면: 라벨이 수십 건뿐인 신규 과제에서 LLM에게 변수 기반 규칙을 제안받아 로지스틱 회귀 피처로 쓰는 기준선을 먼저 만들어 볼 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드와 에이전트 대화 기록이 모두 공개됐습니다.</p><div class="tags"><span class="tag">#llm-tabular</span><span class="tag">#small-data</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.26234" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="1802880794e0"><summary><span class="num">03</span><span class="body-col"><span class="it-title">Selective Shapley Interaction Quantification via Decomposition</span><span class="it-sub">궁금한 변수 쌍의 상호작용만 정확히: 선택적 Shapley 상호작용 계산, 변수 수에 선형으로 확장</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">Shapley 상호작용은 변수 두세 개가 함께 작용하는 효과를 보여주지만, 계산량이 기하급수적으로 늘고 기존 근사법은 모든 쌍(또는 모든 3개 조합)을 한꺼번에 추정합니다.</span></span></summary><div class="it-body"><p>실무에서는 &#x27;가격과 할인율&#x27; 처럼 특정 몇 쌍만 정확히 알고 싶은 경우가 많습니다. 저자들은 이를 &#x27;선택적 상호작용&#x27; 문제로 정의하고, 기존 어떤 Shapley 값 추정기든 그대로 쓸 수 있도록 문제를 분해했습니다. 선택한 쌍 수가 일정하면 계산량이 변수 수에 제곱이 아니라 선형으로 늘어나, 변수가 많은 모델에도 쓸 수 있습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>SHAP 상호작용을 <strong>&#x27;전수 계산&#x27;에서 &#x27;궁금한 것만 정밀하게&#x27;</strong>로 바꿔, 변수가 많은 실무 모델에서도 상호작용 해석을 현실적으로 만듭니다. 내 업무에 쓰면: 사업팀이 특정 두 변수의 결합 효과를 물을 때, 전체 상호작용 행렬 대신 해당 쌍만 정밀하게 계산해 답하는 데 쓸 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>SHAP은 각 변수가 예측에 얼마나 기여했는지 나눠 보여주는 방법입니다.</li><li>그런데 &#x27;할인율은 가격이 높을 때만 효과가 있다&#x27;처럼 두 변수가 함께 작용하는 효과는 계산이 매우 비쌉니다.</li><li>이 연구는 궁금한 변수 쌍 몇 개만 골라 정확히 계산해, 변수가 많아도 해석할 수 있게 했습니다.</li></ol><div class="kc"><b>핵심 개념</b><span>Shapley 상호작용</span><span>SHAP</span></div></div><div class="tags"><span class="tag">#shap</span><span class="tag">#interaction</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.21709" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="time-series-forecasting"><div class="sec-h"><span class="nm">시계열 예측</span><span class="cnt">2건</span><span class="all"><a href="../../../category/time-series-forecasting.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="time-series-forecasting">전체 펼치기</button></div><div class="sec-desc">시계열 예측 — 수요·지표 예측, 시계열 파운데이션 모델, 확률적 예측·평가</div><details class="item" id="e186702f7347"><summary><span class="num">01</span><span class="body-col"><span class="it-title">GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises</span><span class="it-sub">MAE는 1.4% 차이인데 80% 구간 포함률은 2%~80%: 확률 예측은 점 오차로 평가하면 안 된다</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">주가 경로를 생성하는 모델들을 위기 상황에서 평가하는 벤치마크입니다.</span></span></summary><div class="it-body"><p>2000~2026년 미국 주식 3,015개에 대해 학습 데이터만으로 스케일링하는 등 누수를 막은 공통 기간 분할을 쓰고, 2008년 위기는 학습에서 가린 뒤 2020·2022년을 미래 시험 구간으로 뒀습니다. 다섯 모델의 MAE 차이는 최대 1.4%였지만, 80% 예측 구간의 실제 포함률은 1.7%에서 80.0%까지 극단적으로 달랐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>점 예측 오차가 비슷해도 <strong>불확실성 표현은 완전히 다를 수 있다</strong>는 것을 극적으로 보여줍니다. 내 업무에 쓰면: 수요·물량의 분위수 예측 모델을 비교할 때 MAE뿐 아니라 구간 포함률과 꼬리 위험 지표를 필수 평가 항목으로 두는 근거가 됩니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="tags"><span class="tag">#probabilistic</span><span class="tag">#evaluation</span><span class="tag">#leakage</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.21195" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="2c5975ac0f19"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Context as Action: Composable Language Interventions for Time-Series World Models</span><span class="it-sub">정전·가격 상한 같은 이벤트는 입력 피처가 아니라 &#x27;개입&#x27;으로: 텍스트 이벤트를 시점에 맞춰 넣는 시계열 예측</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">정전, 가격 상한, 정책 변화 같은 텍스트 이벤트 정보를 시계열 예측에 넣을 때, 입력 피처로 섞지 말고 잠재 &#x27;세계 모델&#x27;에 가하는 개입(action)으로 다뤄야 한다는 연구입니다.</span></span></summary><div class="it-body"><p>각 이벤트는 발생 시점부터만 예측에 영향을 주도록 시간 정보와 함께 예측기에 들어갑니다. 같은 파라미터·데이터 조건에서 기존 결합 방식보다 나았고, 이벤트가 하나일 땐 차이가 작지만 여러 이벤트가 겹칠수록 격차가 커졌습니다. 시점 정보 없이 요약만 넣으면 오차가 누적됐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>외부 이벤트를 <strong>&#x27;언제부터 영향을 주는가&#x27;까지 명시해 넣는 것</strong>이 여러 이벤트가 겹칠 때 결정적이라는 점이 실무적입니다. 내 업무에 쓰면: 프로모션·장애·정책 변경이 겹치는 기간의 수요 예측에서, 이벤트 더미 변수 대신 시작 시점이 있는 개입으로 모델링하는 설계를 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>수요 예측에는 &#x27;그날 정전이 있었다&#x27; &#x27;가격 상한이 생겼다&#x27; 같은 사건 정보가 중요합니다.</li><li>보통은 이런 정보를 숫자 피처 하나로 붙이지만, 언제부터 효과가 시작되는지는 잘 반영되지 않습니다.</li><li>이 연구는 사건을 &#x27;이 시점부터 상황을 바꾸는 조작&#x27;으로 넣어, 여러 사건이 겹쳐도 예측이 덜 틀리게 했습니다.</li></ol><div class="kc"><b>핵심 개념</b><span>외생 변수</span><span>개입(action)</span></div></div><div class="tags"><span class="tag">#exogenous-events</span><span class="tag">#world-model</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.26681" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="causal-inference"><div class="sec-h"><span class="nm">인과추론</span><span class="cnt">3건</span><span class="all"><a href="../../../category/causal-inference.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="causal-inference">전체 펼치기</button></div><div class="sec-desc">인과추론 — 인과추론 기법, causal ML, 인과관계 기반 의사결정</div><details class="item" id="16fed1a5baaf"><summary><span class="num">01</span><span class="body-col"><span class="it-title">When Does Observational Data Help? Power and Sample Size Calculation for Combining Randomized Trials and Observational Studies</span><span class="it-sub">실험 데이터에 관측 데이터를 더하면 검정력이 오를까: 결합 설계의 표본 크기 계산법</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">무작위 실험(RCT)에 관측 데이터를 더해 평균 처치효과를 검정할 때의 검정력과 필요 표본 수를 계산하는 방법입니다.</span></span></summary><div class="it-body"><p>관측 데이터의 효과가 실험 효과와 미리 정한 범위 안에서 다를 수 있다고 허용하고, 그 범위 전체에서 1종 오류를 지키면서 최소 검정력을 최대화하는 검정을 만들었습니다. 관측 데이터가 언제 실험만 쓸 때보다 검정력을 높이는지, 반대로 관측 데이터를 아무리 늘려도 목표 검정력에 닿지 못하는 경우가 언제인지를 밝혔습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>A/B 테스트에 과거 관측 데이터를 섞어 쓰고 싶을 때 <strong>&#x27;얼마나 도움이 되는지, 언제는 소용없는지&#x27;를 사전에 계산</strong>할 수 있게 해 줍니다. 내 업무에 쓰면: 소규모 캠페인 실험을 설계할 때 과거 로그를 보조로 쓰는 경우, 필요한 실험 표본 수와 관측 데이터 편향 허용 범위를 함께 정하는 근거로 쓸 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>A/B 테스트는 믿을 만하지만 인원이 적어 결론이 흐릿할 때가 많습니다.</li><li>그래서 과거 기록 같은 관측 데이터를 더하고 싶지만, 관측 데이터에는 숨은 편향이 섞여 있을 수 있습니다.</li><li>이 연구는 &#x27;편향이 이 정도까지라면&#x27; 관측 데이터를 더해 몇 명의 실험이면 충분한지 미리 계산하는 방법을 줍니다.</li></ol><div class="kc"><b>핵심 개념</b><span>검정력·표본 크기</span><span>RCT와 관측 데이터 결합</span></div></div><div class="tags"><span class="tag">#rct</span><span class="tag">#observational</span><span class="tag">#power</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.25961" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="74a2c7a6f32e"><summary><span class="num">02</span><span class="body-col"><span class="it-title">TrialCopilot: An agentic AI system for target trial emulation using real-world data</span><span class="it-sub">관측 데이터로 &#x27;가상 임상시험&#x27;을 설계·실행하는 에이전트 7개: TrialCopilot, 기존 연구 결과 재현</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">실제 진료 데이터로 무작위 시험을 흉내 내는 &#x27;목표 시험 모사(target trial emulation)&#x27;의 설계와 실행을 7개의 전문 에이전트가 자동화하고, 연구자는 모든 결정을 검토·수정할 수 있게 한 시스템입니다.</span></span></summary><div class="it-body"><p>환자 단위 계산은 모두 로컬에서 돌려 개인정보를 지킵니다. 8만 1천여 명 암 등록 데이터에서 기존 골육종 연구를 재현했고(수술 전 항암 시 5년 생존 4.53%p 높음), 새로 설계한 폐암 분석도 기존 문헌과 대체로 일치했습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>인과 분석의 <strong>&#x27;설계 단계(대상·처치·시점 정의)&#x27;를 에이전트가 제안하고 사람이 검토하는</strong> 분업 구조가 핵심입니다. 내 업무에 쓰면: 관측 데이터로 정책·캠페인 효과를 분석할 때 대상 기준, 처치 시점, 추적 기간을 체크리스트처럼 명시하는 목표 시험 틀을 에이전트 보조와 함께 도입해 볼 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="tags"><span class="tag">#target-trial</span><span class="tag">#agent</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.27064" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="06fa37153b90"><summary><span class="num">03</span><span class="body-col"><span class="it-title">Predictive Thompson Sampling: Asymptotically Valid Inference via Principled Regularisation</span><span class="it-sub">적응형 A/B 테스트 후에도 통계 검정이 유효하도록: 예측형 톰슨 샘플링 PTS(h)</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">톰슨 샘플링은 좋은 쪽에 트래픽을 더 몰아줘 손실이 적지만, 실제로 차이가 없을 때도 배분이 한쪽으로 쏠려 실험 후 통계 검정이 틀어지고 1종 오류가 커지는 문제가 있습니다.</span></span></summary><div class="it-body"><p>PTS(h)는 각 안을 비교할 때 사후 예측분포에서 뽑은 미래 결과 h개를 써서, h=1이면 균등 배분, h가 무한대면 기존 톰슨 샘플링이 되도록 중간을 조절합니다. 유한한 h에서는 배분 비율이 0과 1 사이 값으로 수렴해, 실험 후 추정치의 일관성과 정규성이 회복됩니다.</p><div class="slot-l">WHY IT MATTERS</div><p><strong>&#x27;좋은 쪽에 더 많이 보내기&#x27;와 &#x27;실험 후 결론의 통계적 유효성&#x27;을 h 하나로 조절</strong>할 수 있게 한 점이 실무적입니다. 내 업무에 쓰면: 캠페인 안을 적응형으로 배분하면서도 실험 종료 후 효과 크기를 보고해야 할 때, 배분 공격성을 조절하는 방법으로 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>톰슨 샘플링은 실험 중에 더 좋아 보이는 안에 사람을 더 많이 보내는 방법입니다.</li><li>그런데 이렇게 하면 실험이 끝난 뒤 &#x27;정말 차이가 있었나&#x27;를 검정할 때 결과가 왜곡될 수 있습니다.</li><li>PTS는 얼마나 한쪽으로 몰아줄지를 조절해, 이득도 챙기고 실험 후 결론도 믿을 수 있게 합니다.</li></ol><div class="kc"><b>핵심 개념</b><span>톰슨 샘플링</span><span>적응형 실험</span></div></div><div class="tags"><span class="tag">#bandit</span><span class="tag">#ab-test</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.26596" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="mlops"><div class="sec-h"><span class="nm">MLOps / ML Engineering</span><span class="cnt">2건</span><span class="all"><a href="../../../category/mlops.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="mlops">전체 펼치기</button></div><div class="sec-desc">MLOps — ML 운영·엔지니어링, 평가·서빙·파이프라인</div><details class="item" id="f9d7feb4f49c" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>01</span><span class="body-col"><span class="it-title">GS칼텍스의 에이전트 기반 MLOps: 신규 모델 온보딩 약 1주 → 중앙값 4.3시간</span><span class="it-sub">Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</span><span class="it-meta"><span class="lv lv-prac">실무</span>✍️ 블로그 · aws.amazon.com</span><span class="it-lede">GS칼텍스와 GS네오텍이 흩어져 있던 SageMaker 모델들을 표준 템플릿과 하나의 14단계 Jenkins 파이프라인으로 통일한 뒤, 여러 모델 저장소를 공용 이슈 보드에서 처리하는 코딩 에이전트를 붙인 사례입니다.</span></span></summary><div class="it-body"><p>에이전트는 IAM·훅·도구 설정으로 범위를 좁힌 읽기 전용 MCP 서버로만 AWS 자원에 접근하고, 운영 배포와 자원 생성은 사람이 승인합니다. 11개 프로젝트에서 신규 모델 온보딩이 약 1주에서 중앙값 4.3시간으로 줄었고, 에이전트가 올린 이슈는 중앙값 약 7분에 해결됐습니다(표본 7건).</p><div class="slot-l">WHY IT MATTERS</div><p>에이전트 도입 전에 <strong>파이프라인을 먼저 표준화하고, 에이전트 권한은 읽기 전용 + 사람 승인</strong>으로 묶은 순서가 핵심입니다. 내 업무에 쓰면: 여러 예측 모델을 운영하는 팀에서 배포 절차를 템플릿으로 통일한 뒤, 반복 작업만 에이전트에 넘기는 단계적 도입 계획의 참고 사례가 됩니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>팀의 코드는 공개되지 않았고, AWS용 MCP 프록시 오픈소스를 사용했습니다.</p><div class="tags"><span class="tag">#agent</span><span class="tag">#pipeline</span></div><a class="src-cta" href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="c994269d5651"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation</span><span class="it-sub">테스트셋 속 비슷한 샘플이 성능을 부풀린다: 유사도 가중 F1로 부풀린 이득 53~78% 제거</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">일반 F1은 테스트 샘플을 하나씩 독립적으로 세기 때문에, 거의 같은 샘플이 여러 개 있으면 결과가 부풀고 모델 순위까지 바뀔 수 있습니다.</span></span></summary><div class="it-body"><p>유사도 가중 F1(SW-F1)은 비슷한 이웃이 많은 샘플일수록 가중치를 낮춰, 거의 같은 샘플 묶음이 대략 한 표만 갖게 합니다. 합성·표·이미지 데이터 26개 실험에서, 한 모델이 잘 맞히는 샘플의 복사본을 테스트셋에 넣으면 그 모델 순위가 올라갔는데 SW-F1은 이 부풀린 이득의 53~78%를 걷어냈습니다. 중복이 없으면 기존 지표와 순위가 거의 같았습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>고객 데이터처럼 <strong>비슷한 행이 많은 데이터에서는 평가 지표 자체가 특정 모델에 유리하게 기울 수 있다</strong>는 점을 보여줍니다. 내 업무에 쓰면: 모델 비교 시 테스트셋의 근접 중복 비율을 먼저 확인하고, 중복 묶음 단위로 가중하거나 그룹 단위로 분할하는 점검 항목에 넣을 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="tags"><span class="tag">#evaluation</span><span class="tag">#duplicates</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.26974" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="practice"><div class="sec-h"><span class="nm">실무 사례 · 노하우</span></div><div class="sec-desc">실무자의 작업 방식·회고·팁 — FDE 사례, 현장 구축, 시행착오</div><div class="sec-empty">금일 신규 없음</div></section><section class="sec" id="industry-application"><div class="sec-h"><span class="nm">산업 적용 사례</span><span class="cnt">2건</span><span class="all"><a href="../../../category/industry-application.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="industry-application">전체 펼치기</button></div><div class="sec-desc">산업 적용 사례 — 산업 현장의 AI/ML 적용</div><details class="item" id="f17cd330eb80"><summary><span class="num">01</span><span class="body-col"><span class="it-title">대화로 대시보드 만들기: AWS Quick, 그래도 &#x27;평균의 평균&#x27; 같은 집계 검증은 사람 몫</span><span class="it-sub">Build and refine dashboards through conversation in AWS Quick</span><span class="it-meta"><span class="lv lv-intro">입문</span>✍️ 블로그 · aws.amazon.com</span><span class="it-lede">AWS Quick에서 채팅만으로 여러 시트짜리 분석을 만들고 다듬어 대시보드로 발행할 수 있게 됐습니다.</span></span></summary><div class="it-body"><p>계획 제안부터 시각화 변경, 필터·파라미터·계산 필드·새 시트 추가까지 대화로 하며, 모호하면 어느 차트인지 되묻고, 직접 쓴 수식을 보여주며, 변경으로 데이터가 가려지면 경고합니다. 다만 글은 집계 방식 선택(행 평균 마진 36.5% vs 합계 비율 37.4%), 매출 0인 항목 표시 등은 여전히 작성자가 확인해야 한다고 짚습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>대화형 BI의 핵심 위험이 <strong>&#x27;그럴듯하지만 집계 기준이 다른 숫자&#x27;</strong>라는 점을 공식 문서가 직접 예시로 보여준 점이 유용합니다. 내 업무에 쓰면: 사업팀이 대화형 BI로 지표를 만들 때 비율 지표의 집계 기준(평균의 평균 vs 합계의 비율)을 점검 항목으로 공유할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>Enterprise 에디션의 Author Pro 사용자에게 제공됩니다.</p><div class="tags"><span class="tag">#bi</span><span class="tag">#conversational-analytics</span></div><a class="src-cta" href="https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="6e6dd7d735c0"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs</span><span class="it-sub">클릭 대신 LLM 심판으로 검색 관련도 라벨링: Etsy, 전문가에 맞춘 LLM → 경량 모델 증류로 전환율 개선</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">클릭·구매는 드물고 늦게 들어오며 편향된 관련도 신호라서, Etsy는 멀티모달 LLM을 관련도 판정자로 썼습니다.</span></span></summary><div class="it-body"><p>엄선한 예시, 근거를 쓰게 하는 프롬프트, 여러 번 답하게 해 일치하는 답을 고르는 방식으로 LLM 판정을 전문가 판정에 맞췄습니다. 이 라벨로 오프라인 교사 모델을 학습하고, 이를 지연이 낮은 3-타워 학생 모델로 증류해 검색 초기 단계 필터에 넣었습니다. 판정 근거까지 학습시키면 &#x27;일부만 관련&#x27; &#x27;무관&#x27; 판정이 특히 좋아졌고, 온라인 A/B에서 무관한 후보가 줄고 전환율이 올랐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p><strong>LLM 라벨링 → 교사 모델 → 경량 학생 모델 증류</strong>로 이어지는 실서비스 구조를 A/B 결과까지 보여준 사례입니다. 내 업무에 쓰면: 사람 라벨이 부족한 텍스트 분류 과제에서 LLM을 전문가 기준에 맞춘 라벨러로 쓰고, 운영은 작은 모델로 하는 구조의 근거로 쓸 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 언급은 없습니다.</p><div class="tags"><span class="tag">#llm-labeling</span><span class="tag">#distillation</span><span class="tag">#search</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.22527" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section></main>
+  <footer class="topics" id="topics"><h2>다루는 주제</h2><ul><li><a class="tnm" href="../../../category/ai-agent.html">AI Agent</a>AI 에이전트 — 자율 실행·툴 사용·멀티에이전트 협업</li><li><a class="tnm" href="../../../category/llm-foundation-model.html">LLM / Foundation Model</a>LLM·파운데이션 모델 — 사전학습·정렬·추론</li><li><a class="tnm" href="../../../category/deep-learning.html">Deep Learning</a>딥러닝 — 아키텍처·학습기법 자체</li><li><a class="tnm" href="../../../category/predictive-modeling.html">예측 모델링</a>예측 모델링 — 정형데이터, tabular·이상탐지·불균형·XAI</li><li><a class="tnm" href="../../../category/time-series-forecasting.html">시계열 예측</a>시계열 예측 — 수요·지표 예측, 시계열 파운데이션 모델, 확률적 예측·평가</li><li><a class="tnm" href="../../../category/causal-inference.html">인과추론</a>인과추론 — 인과추론 기법, causal ML, 인과관계 기반 의사결정</li><li><a class="tnm" href="../../../category/mlops.html">MLOps / ML Engineering</a>MLOps — ML 운영·엔지니어링, 평가·서빙·파이프라인</li><li><a class="tnm" href="../../../category/practice.html">실무 사례 · 노하우</a>실무자의 작업 방식·회고·팁 — FDE 사례, 현장 구축, 시행착오</li><li><a class="tnm" href="../../../category/industry-application.html">산업 적용 사례</a>산업 적용 사례 — 산업 현장의 AI/ML 적용</li></ul></footer>
+</div>
+<script>
+(function(){
+var r=document.documentElement,k="dsb-theme",s=localStorage.getItem(k);
+if(s)r.dataset.theme=s;
+document.getElementById('tbtn').addEventListener('click',function(){
+  var cur=r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+  var n=cur==='dark'?'light':'dark';r.dataset.theme=n;localStorage.setItem(k,n);});
+// 섹션 전체 펼치기/접기
+document.querySelectorAll('.exp').forEach(function(b){b.addEventListener('click',function(){
+  var sec=document.getElementById(b.dataset.sec);
+  var ds=sec.querySelectorAll('details.item'),open=b.dataset.state!=='open';
+  ds.forEach(function(d){d.open=open;});
+  b.dataset.state=open?'open':'closed';b.textContent=open?'전체 접기':'전체 펼치기';});});
+// 스크롤 위치 카테고리 TOC 활성 (데스크톱 사이드 TOC)
+var links={};document.querySelectorAll('.toc li[data-cat]').forEach(function(li){links[li.dataset.cat]=li;});
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){Object.values(links).forEach(function(l){l.classList.remove('active');});
+    if(links[e.target.id])links[e.target.id].classList.add('active');}});},
+  {rootMargin:'-10% 0px -80% 0px'});
+document.querySelectorAll('section.sec').forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
