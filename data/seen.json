@@ -111173,5 +111173,461 @@
     "source_tier": null,
     "first_seen": "2026-12-19",
     "tags": []
+  },
+  "8f6c1dc47e7fdc26807130812990c4053b17700c": {
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "auto-ml",
+      "evaluation"
+    ]
+  },
+  "7937d54a3be5daec3de13cfff543576a1791928e": {
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "category": "practice",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "oversight",
+      "agent"
+    ]
+  },
+  "3cf545d2f49966af32bc586a81f7d46bb5c5fc92": {
+    "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+    "title": "Finding communities in a token graph speeds up long-context LLM inference",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "long-context",
+      "efficiency"
+    ]
+  },
+  "31f53144efefb1cc94b996eb08d3e865ba53f29f": {
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "title": "Mathematical proof discovery with Gemini",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "math",
+      "multi-agent"
+    ]
+  },
+  "56066939adce5603fa27250f2b800500b3dbeda2": {
+    "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+    "title": "What happens after an agent pull request merges",
+    "category": "ai-agent",
+    "source_tier": 2,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "code-agent",
+      "quality"
+    ]
+  },
+  "892b550766625b013a924981f0c1985761a30a76": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "cost",
+      "observability"
+    ]
+  },
+  "f297deb1ca68aec8d528dc721e91c392692f5ee6": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "inference",
+      "capacity-planning"
+    ]
+  },
+  "4ee2d7a9edcc12cacda7bbf7e2c956945f46bb7a": {
+    "url": "https://arxiv.org/abs/2612.20909",
+    "title": "TopoSID: Topological Pairwise Alignment for Semantic ID in Generative Recommendation",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "recommendation",
+      "generative-retrieval"
+    ]
+  },
+  "d78bbcf7d262fa9ba6386d3cea9805078437c5a5": {
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "title": "Why Europe's search data sharing mandate puts users' privacy at risk",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "privacy",
+      "anonymization"
+    ]
+  },
+  "169ee59c52b5a7859056019b78961a51915331ec": {
+    "url": "https://arxiv.org/abs/2612.27505",
+    "title": "Training-Free Label Ranking with Tabular Foundation Models",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "tabular-fm",
+      "label-ranking"
+    ]
+  },
+  "75ccba16bae636a38d7f6fda3144288eeae0a9dc": {
+    "url": "https://arxiv.org/abs/2612.28547",
+    "title": "Domain Adaptation in Intraoperative Hypoxemia Prediction Across Institutions and Populations",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "domain-adaptation",
+      "calibration"
+    ]
+  },
+  "db9ed73382ce6b8ed07644c05a3c8ac4d7e055e7": {
+    "url": "https://arxiv.org/abs/2612.28204",
+    "title": "Localized Probabilistic Conformal Prediction in the Space of Shapley Profiles",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "conformal",
+      "shap"
+    ]
+  },
+  "f20bf0126d216fe7d9c6682da311a01b9eac2a92": {
+    "url": "https://arxiv.org/abs/2612.27545",
+    "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "tabular-fm",
+      "counterfactual"
+    ]
+  },
+  "48f86449be3a25a8be910a85588e1d906db0d678": {
+    "url": "https://arxiv.org/abs/2612.28545",
+    "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "dml",
+      "debiasing"
+    ]
+  },
+  "b64cd7e8a3ba5e7ea0fdf2d356a8db3c885391d1": {
+    "url": "https://arxiv.org/abs/2612.28937",
+    "title": "Complementary Retrieval Geometries for Enhancing Multivariate Time Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "retrieval",
+      "multivariate"
+    ]
+  },
+  "8cfba39df636ac9e017c37e413f25a6bd711509d": {
+    "url": "https://arxiv.org/abs/2612.28439",
+    "title": "Data centres on the distribution grid underuse their connection capacity",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-20",
+    "tags": [
+      "energy",
+      "demand"
+    ]
+  },
+  "e8a3a402c6ac52f20fec2f5c531faa364b4e94db": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+    "title": "GLM 5.4 on Bedrock",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "d956c71f85e932c74ef4ff2550b8828fcea75001": {
+    "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+    "title": "Modular Dynamo",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "d89c0cd582d77935a1811798049babc5e338cea2": {
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "title": "Faster inference with Etched",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "e86c773126ef292af9428f79143c171dee444f14": {
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Nemotron Transcribe Arabic",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "2bce7c1a02278a90fd0955c267243b63dea956f9": {
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "Qwen4 harness adapters",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "cf2230678b49a24357b839fb451279b5559ba8ed": {
+    "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+    "title": "Protecting Your AI Crown Jewels",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "329aa057841bfb6447c5b65e57e687355584254f": {
+    "url": "https://mistral.ai/news/mistral-5/",
+    "title": "Mistral 5 Nano and Flash",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "2681d5c6d9d8356baea4d7345ccbedd29006c0e3": {
+    "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+    "title": "Inkling Interaction",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "6c91f7592eaf5a1927816ccb541ea6ed14402030": {
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "title": "Neon vs Opus",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "50a40c75ee0d86bc9c77c83b0bbe9c8d8fdb36e1": {
+    "url": "https://www.anthropic.com/conjectures",
+    "title": "Claude Conjectures",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "82e2ef08ecd121b59057ba02ba7c8e9b22abe595": {
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "title": "Abundance wealth counselors",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "d0c14dbf5a76a8492ecc510751bdeb6f4e9c8967": {
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "title": "Qodo",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "d7ca280d4634785489d4ed41ff9882cb2656ab73": {
+    "url": "https://arxiv.org/abs/2612.28817",
+    "title": "ARC-AGI-3D",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "74508508946e87882be23299b3518631473ad842": {
+    "url": "https://arxiv.org/abs/2612.23279",
+    "title": "AASIST4",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "9a3a7634c66588b6a2d163a9557bbe54f56965e4": {
+    "url": "https://arxiv.org/abs/2612.29160",
+    "title": "ESPA",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "79e4d099ebaa956a67492fb0ecc93280198dfd1e": {
+    "url": "https://arxiv.org/abs/2612.25628",
+    "title": "FEAL",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "63971af433a6b89710cba1540d873cbcca5eb7f7": {
+    "url": "https://arxiv.org/abs/2612.29408",
+    "title": "AutoCV-Bench",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "4ac6178f51598a3cae50cf971352cf85b1c7684c": {
+    "url": "https://arxiv.org/abs/2612.28590",
+    "title": "RoboForcing",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "d11018ccbe807823d63dac7b74646d138abd51ef": {
+    "url": "https://arxiv.org/abs/2612.29130",
+    "title": "StereoGraft",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "dba52e726d060ab8b23d7b6aabb3c66bfd4ca110": {
+    "url": "https://arxiv.org/abs/2612.21677",
+    "title": "ActAlign",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "5da46fec6662303cbda2efa7ad2c2fe6c97380d0": {
+    "url": "https://arxiv.org/abs/2612.24733",
+    "title": "Extremal QTE general tails",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "86828d78a8bd76b41d7838b40e4954dfc374b116": {
+    "url": "https://arxiv.org/abs/2612.28523",
+    "title": "Higher-Order Deep Debiasing",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "072d71a7192d222c22724c2f9490799879bfdad1": {
+    "url": "https://arxiv.org/abs/2612.21758",
+    "title": "TFM as Policy",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "296abd581822e398e3254b33f9a70f44ff464fec": {
+    "url": "https://arxiv.org/abs/2612.28196",
+    "title": "QSDiff",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "20bcbdd600032e951c35bb6e37db9e7d5215f469": {
+    "url": "https://arxiv.org/abs/2612.27960",
+    "title": "Spectral Energy Allocation SFDA",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "8ee0e0ca0d22fd93df0ad0ae1fb3a99df72c3587": {
+    "url": "https://arxiv.org/abs/2612.26736",
+    "title": "DMDFormer",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "b09191d44a1fe8cb5d6721c361c695c686a49591": {
+    "url": "https://arxiv.org/abs/2612.22068",
+    "title": "QuantModelBench",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "940d720cb22ca8f270113e9b6a25460c5a204dbf": {
+    "url": "https://arxiv.org/abs/2612.23676",
+    "title": "LSTM-AE fraud screening",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "18ed9dba1b7e4407fe862e5b27e3e8c8baafee6e": {
+    "url": "https://arxiv.org/abs/2612.29385",
+    "title": "Deep one-class training dynamics",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "efa219f4200220e6ff4cf2391dfd815236eb604b": {
+    "url": "https://arxiv.org/abs/2612.21442",
+    "title": "Shield-Jev 1.0",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "f680078c8d9b8e38699cc0d3e5c5a632ff1f795d": {
+    "url": "https://arxiv.org/abs/2612.26242",
+    "title": "Apple Music relevance-gated (arXiv)",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "5ffb543e91d949dfae83f36a007462fee444336d": {
+    "url": "https://arxiv.org/abs/2612.25988",
+    "title": "Best Arm via Winner Probability",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "f05963d2f1e5309b424403cb94aea7412af698e5": {
+    "url": "https://arxiv.org/abs/2612.21080",
+    "title": "Onus",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "3ba7a5440a2f51e9e372a023f807a92b3fed520f": {
+    "url": "https://arxiv.org/abs/2612.23593",
+    "title": "Two-sample hidden pairing",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
+  },
+  "b012dc0744d92950e2cd3ebc282d67d618823230": {
+    "url": "https://arxiv.org/abs/2612.24862",
+    "title": "Kernel Attraction Distance",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-20",
+    "tags": []
   }
 }
