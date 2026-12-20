@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주간 정리 · 12/14 ~ 12/20 · AI &amp; ML News Letter</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --accent:#5DB8A6; --accent-hover:#479B8B; --accent-weak:#E8F4F1;
+  --focus-ring:rgba(93,184,166,.5);
+  --bg:#FAF9F5; --bg-subtle:#F0EEE6; --border:#E7E3D9;
+  --text:#1F1E1D; --text-2:#6B6862; --text-3:#A39E94;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}}
+:root[data-theme="dark"]{
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+strong{font-weight:600;color:var(--text)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;border-radius:3px}
+
+/* 모바일 우선 단일 컬럼 (<1200px). 덩어리 중앙 정렬은 margin:0 auto. */
+.page{max-width:760px;margin:0 auto;padding:20px 18px 40px}
+
+/* --- 마스트헤드 (뉴스레터 제호) --- */
+.mast{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding-bottom:14px;border-bottom:2px solid var(--text);margin-bottom:24px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 6px}
+.mast-title{font-size:26px;font-weight:600;margin:0;letter-spacing:-.01em;line-height:1.15}
+.mast-date{font-size:14px;color:var(--text-2);margin-top:8px}
+.themebtn{flex:none;background:var(--bg-subtle);border:1px solid var(--border);color:var(--text-2);
+  border-radius:20px;padding:5px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.topnav{margin-top:11px;display:flex;gap:16px;font-size:13px}
+.topnav a{color:var(--text-2);font-weight:500} .topnav a:hover{color:var(--accent)}
+@media (min-width:640px){.mast-title{font-size:31px}}
+
+/* --- TODAY'S TOP 3 --- */
+.top3{background:var(--accent-weak);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+.top3 h2{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--accent);margin:0 0 8px}
+.top3 ol{margin:0;padding:0;list-style:none}
+.top3 li{padding:4px 0 4px 22px;position:relative;font-size:15px;color:var(--text)}
+.top3 li::before{content:"\2605";position:absolute;left:0;color:var(--accent);font-size:12px;top:7px}
+.top3 .t3cat{color:var(--text-2);font-size:12px;margin-right:5px}
+.top3 a{color:var(--text)} .top3 a:hover{color:var(--accent-hover)}
+
+/* --- 목차 (TOC) --- */
+.toc{margin-bottom:26px}
+.toc h2{font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--text-2);margin:0 0 8px}
+.toc ul{margin:0;padding:0;list-style:none}
+.toc li{padding:6px 0;border-top:1px solid var(--border)}
+.toc li:first-child{border-top:none}
+.toc .r{display:flex;gap:6px;align-items:baseline;font-size:14px}
+.toc .nm{font-weight:500;color:var(--text)} .toc a:hover .nm{color:var(--accent)}
+.toc .cnt{color:var(--text-3);font-size:12px}
+.toc .lead{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:12px;color:var(--text-2);margin-top:2px;line-height:1.4}
+.toc li.active .nm{color:var(--accent)}
+.toc li.active{border-left:2px solid var(--accent);padding-left:8px;margin-left:-10px}
+
+/* --- 섹션 --- */
+.sec{margin:0 0 34px;scroll-margin-top:14px}
+.sec-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 2px;padding-top:6px}
+.sec-h .nm{font-size:20px;font-weight:600}
+.sec-h .cnt{font-size:13px;color:var(--text-3)}
+.sec-h .all{font-size:12px;color:var(--text-3);margin-left:auto}
+.sec-h .all span{color:var(--text-2)}
+.sec-h .exp{font-size:12px;background:none;border:1px solid var(--border);color:var(--text-2);
+  border-radius:14px;padding:2px 10px;cursor:pointer;font-family:inherit}
+.sec-desc{font-size:13px;color:var(--text-2);margin:0 0 8px}
+.sec-empty{font-size:14px;color:var(--text-3);padding:4px 0 6px}
+.backtop{display:inline-block;font-size:12px;color:var(--text-3);margin-top:6px}
+
+/* --- 아이템 (아코디언) — 거터(번호) + 단일 콘텐츠 컬럼 (DESIGN §3 v4). 좌측 정렬선 1개. --- */
+.item{border-bottom:1px solid var(--border);--gutter:28px}
+.item>summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;position:relative;
+  display:grid;grid-template-columns:var(--gutter) 1fr;align-items:start}
+.item>summary::-webkit-details-marker{display:none}
+.item>summary::after{content:"\25B8";position:absolute;right:2px;top:16px;color:var(--text-3);
+  font-size:13px;transition:transform .15s;display:inline-block}
+.item[open]>summary::after{transform:rotate(90deg)}
+.num{font-size:13px;color:var(--text-3);font-variant-numeric:tabular-nums;font-weight:500;padding-top:3px}
+.t3star{color:var(--accent);font-size:11px;margin-right:2px}
+.body-col{min-width:0}
+.it-title{display:block;font-size:18px;font-weight:600;color:var(--text);line-height:1.4}
+.item>summary:hover .it-title{color:var(--accent)}
+.it-sub{display:block;font-size:13px;color:var(--text-2);margin-top:3px;line-height:1.35}
+.it-meta{display:block;font-size:13px;color:var(--text-2);margin-top:6px}
+.it-lede{display:block;font-size:15px;color:var(--text-2);margin-top:7px;line-height:1.5}
+.item[open] .it-lede{color:var(--text)}
+/* 접힘 본문도 콘텐츠 컬럼에 정렬 (거터만큼 들여씀) */
+.it-body{padding:0 0 20px var(--gutter)}
+.it-body p{margin:0 0 10px}
+@media (min-width:900px){.item{--gutter:40px}}
+.slot-l{font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--text-2);margin:14px 0 2px}
+.tags{margin-top:10px}
+.tag{display:inline-block;font-size:12px;color:var(--text-2);background:var(--bg-subtle);
+  border:1px solid var(--border);border-radius:12px;padding:1px 9px;margin:0 5px 5px 0}
+.prev{font-size:13px;color:var(--text-3);margin-top:8px}
+.src-cta{display:inline-block;margin-top:12px;font-size:14px;font-weight:500;color:var(--accent)}
+.weak{color:var(--accent);font-size:12px;border:1px solid var(--accent);border-radius:5px;
+  padding:0 6px;margin-left:6px}
+/* 난이도 태그 (v6) */
+.lv{font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin-right:6px;
+  border:1px solid var(--border);color:var(--text-2);background:var(--bg-subtle);vertical-align:1px}
+.lv-prac{color:var(--accent);border-color:var(--accent)}
+.lv-adv{color:#fff;background:var(--accent);border-color:var(--accent)}
+/* 심화 — 쉽게 풀면 박스 */
+.easy{background:var(--accent-weak);border-radius:8px;padding:10px 14px;margin:14px 0 4px}
+.easy .slot-l{margin-top:0;color:var(--accent)}
+.easy ol{margin:4px 0 0;padding-left:18px} .easy li{margin:2px 0;color:var(--text)}
+.kc{margin-top:8px;font-size:13px;color:var(--text-2)}
+.kc b{font-weight:600;color:var(--text);margin-right:4px}
+.kc span{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:12px;
+  padding:0 9px;margin:0 5px 4px 0;font-size:12px}
+
+/* --- "다루는 주제" 푸터 --- */
+.topics{margin-top:36px;padding-top:22px;border-top:2px solid var(--text)}
+.topics h2{font-size:15px;font-weight:600;margin:0 0 12px}
+.topics ul{margin:0;padding:0;list-style:none}
+.topics li{padding:7px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text-2)}
+.topics li:first-child{border-top:none}
+.topics .tnm{font-weight:600;color:var(--accent);margin-right:6px}
+
+/* --- 데스크톱 (≥1200px): 좌측 sticky TOC(260) + 본문(720), 덩어리 중앙 정렬 --- */
+@media (min-width:1200px){
+  /* max-width = 260+44+720 그리드(1024) + 좌우 padding(18*2). box-sizing:border-box
+     라 padding 을 포함해야 본문 720 이 찌그러지지 않는다. */
+  .page{max-width:1060px;display:grid;grid-template-columns:260px minmax(0,720px);
+    column-gap:44px;justify-content:center;align-items:start;padding-top:28px}
+  .mast{grid-column:1/3}
+  .toc{grid-column:1;grid-row:2/999;position:sticky;top:24px;margin:0;align-self:start}
+  .top3,.main{grid-column:2}
+  .topics{grid-column:1/3}
+}
+
+.crumb{font-size:13px;color:var(--text-2);margin:0 0 14px}
+.crumb a{color:var(--text-2)} .crumb a:hover{color:var(--accent)}
+.otherk{font-size:13px;color:var(--text-2);margin:0 0 20px;line-height:1.9}
+.otherk a{display:inline-block;margin-right:4px;padding:2px 9px;border:1px solid var(--border);
+  border-radius:13px;color:var(--text-2)}
+.otherk a:hover{color:var(--accent);text-decoration:none;border-color:var(--accent)}
+.catdesc{font-size:14px;color:var(--text-2);margin:0 0 18px}
+/* 태그 필터 */
+.tfilter{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.tfilter button{font-size:12px;font-family:inherit;cursor:pointer;padding:3px 11px;border-radius:14px;
+  border:1px solid var(--border);background:var(--bg-subtle);color:var(--text-2)}
+.tfilter button.on{background:var(--accent-weak);border-color:var(--accent);color:var(--accent)}
+/* 리스트 행 */
+.clist{list-style:none;margin:0;padding:0}
+.crow{padding:13px 0;border-top:1px solid var(--border)}
+.crow:first-child{border-top:none}
+.crow .cdate{font-size:12px;color:var(--text-3);font-variant-numeric:tabular-nums;margin-right:7px}
+.crow .cbadge{font-size:12px;color:var(--text-2);margin-right:6px}
+.crow .ctitle{font-size:16px;font-weight:600;color:var(--text);line-height:1.4}
+.crow .clede{display:block;font-size:14px;color:var(--text-2);margin-top:4px;line-height:1.5}
+.crow .clinks{margin-top:5px;font-size:13px}
+.crow .clinks a{margin-right:12px}
+.crow .ctag{font-size:11px;color:var(--text-3);margin-left:6px}
+.empty{color:var(--text-3);font-size:14px;padding:10px 0}
+/* 아카이브 계층 */
+.arcyear{font-size:22px;font-weight:600;margin:26px 0 4px}
+.arcmonth{font-size:15px;font-weight:600;color:var(--text-2);margin:16px 0 6px}
+.arclist{list-style:none;margin:0;padding:0}
+.arcrow{padding:9px 0;border-top:1px solid var(--border);display:flex;gap:10px;align-items:baseline}
+.arcrow:first-child{border-top:none}
+.arcrow .ad{font-weight:500} .arcrow .ac{font-size:13px;color:var(--text-3);margin-left:auto}
+
+.wk-head{font-size:17px;line-height:1.55;margin:0 0 22px;padding:14px 16px;border-radius:8px;
+  background:var(--accent-weak);color:var(--text)}
+.wk-stats{font-size:13px;color:var(--text-2);margin:0 0 24px;line-height:1.9}
+.wk-stats span{display:inline-block;margin-right:6px;padding:1px 9px;border:1px solid var(--border);
+  border-radius:12px}
+.wk-theme{margin:0 0 26px}
+.wk-theme h2{font-size:19px;font-weight:600;margin:0 0 6px}
+.wk-theme p{margin:0 0 8px;color:var(--text)}
+.wk-items{list-style:none;margin:0;padding:0}
+.wk-items li{padding:7px 0;border-top:1px solid var(--border);font-size:14px}
+.wk-items li:first-child{border-top:none}
+.wk-items .wd{font-size:12px;color:var(--text-3);margin-right:7px;font-variant-numeric:tabular-nums}
+.wk-items .wc{font-size:12px;color:var(--text-3);margin-left:6px}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="crumb"><a href="../index.html">홈</a> · <a href="../weekly/index.html">주간 정리</a> · 2026-W51</div>
+<header class="mast"><div class="mast-l"><div class="eyebrow">WEEKLY · 이번 주 무엇이 움직였나</div><h1 class="mast-title">주간 정리 · 12/14 ~ 12/20</h1></div><button id="tbtn" class="themebtn" type="button">🌓 테마</button></header>
+<div class="wk-head">이번 주는 LLM을 &#x27;확률을 내는 분류기&#x27;로 쓰는 결정 모델, 인과 질문까지 넓어진 표 파운데이션 모델, 그리고 에이전트와 평가 지표를 어떻게 믿을 것인가가 중심이었어요.</div>
+<div class="wk-stats">이번 주 100건 · <span>AI Agent 14</span><span>LLM / Foundation Model 14</span><span>Deep Learning 5</span><span>예측 모델링 17</span><span>시계열 예측 13</span><span>인과추론 12</span><span>MLOps / ML Engineering 11</span><span>실무 사례 · 노하우 3</span><span>산업 적용 사례 11</span></div>
+<main class="main"><section class="wk-theme"><h2>확률로 답하는 LLM 결정 모델</h2><p>NVIDIA와 Google이 같은 주에 글 대신 선택지별 확률을 내는 &#x27;결정 모델&#x27;을 내놨어요. 금요일에는 소량 라벨 미세조정으로 정확도 55%→92%, 보정 오차 40%→0.6%를 보인 레시피와, 에이전트 작업 중 싼 모델로 넘길 시점을 판단해 비용을 40% 줄인 사례가 이어졌어요. 텍스트 분류를 기존 분류 모델처럼 임계값·보정으로 운영할 수 있게 된다는 점이 핵심이에요.</p><ul class="wk-items"><li><span class="wd">12/17</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/17.html#5bd7598fafbd">NVIDIA Nemotron 3.5 Decision: 글 대신 선택지별 확률을 내는 8B &#x27;결정 모델&#x27; 공개</a><span class="wc">LLM / Foundation Model</span></li><li><span class="wd">12/17</span><span class="lv lv-intro">입문</span><a href="../news/2026/12/17.html#547eb3e54a83">Google Gemini Decision 2: 한 입력에 수백 개 질문을 확률로 답하는 결정 모델</a><span class="wc">LLM / Foundation Model</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#bb6f3f5d4777">결정 모델 Nemotron 3.5 Decision 미세조정 레시피: 1에폭 만에 정확도 55%→92%, 보정 오차 40%→0.6%</a><span class="wc">LLM / Foundation Model</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#59f1bf3e6f68">작업 도중 &#x27;이제 싼 모델로 넘겨도 되나&#x27;를 판단하는 모델: 코딩 에이전트 비용 약 40% 절감</a><span class="wc">AI Agent</span></li><li><span class="wd">12/17</span><span class="lv lv-intro">입문</span><a href="../news/2026/12/17.html#125c95655ad0">일을 통째로 한 모델에 보내기보다 나눠 맡기기: Perplexity &#x27;협업이 라우팅을 이긴다&#x27;</a><span class="wc">AI Agent</span></li></ul></section><section class="wk-theme"><h2>표 파운데이션 모델: 예측에서 인과까지</h2><p>TabPFN 계열 모델이 개입(do 연산) 학습, 인과 사다리 전체(ULoC), LLM과의 결합(TLP)으로 넓어졌어요. 한편 데이터가 늘수록 기존 GBDT 대비 우위가 약 75% 줄고, LLM이 쓴 규칙+로지스틱 회귀가 더 싸게 비슷한 성능을 낸다는 냉정한 비교도 나왔어요. 라벨이 적은 신규 과제에서 강한 기준선으로 먼저 시험해 볼 만해요.</p><ul class="wk-items"><li><span class="wd">12/17</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/17.html#e3004590bc18">TabPFN에 &#x27;개입&#x27; 학습을 더하면: 예측과 인과효과 추정을 한 모델로</a><span class="wc">인과추론</span></li><li><span class="wd">12/20</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/20.html#f20bf0126d21">예측·개입·반사실을 한 모델로: 표 데이터용 인과 파운데이션 모델 ULoC, 가중치 공개(Apache-2.0)</a><span class="wc">인과추론</span></li><li><span class="wd">12/17</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/17.html#0eed3d618a97">표를 LLM의 새 입력 형식으로: NVIDIA·Kumo의 표 데이터 예측 모델 TLP 공개</a><span class="wc">예측 모델링</span></li><li><span class="wd">12/17</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/17.html#7b1a45eb0a6a">표 파운데이션 모델의 약점을 골라 학습: IBM RAD-TFM, TabPFN AUC 최대 10.8%p 향상</a><span class="wc">예측 모델링</span></li><li><span class="wd">12/18</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/18.html#c34710bd19d5">TabPFN은 언제 이기나: 데이터가 늘수록 기존 모델 대비 우위가 약 75% 줄어든다</a><span class="wc">예측 모델링</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#322a8531a9d3">LLM의 표 데이터 예측은 암기일까 지식일까: 학습 이후 데이터로 검증, 하지만 &#x27;규칙+로지스틱&#x27;이 더 싸고 비슷</a><span class="wc">예측 모델링</span></li><li><span class="wd">12/20</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/20.html#169ee59c52b5">학습 없이 TabPFN으로 &#x27;선호 순위&#x27; 예측: 21개 데이터셋 1위, 라벨이 적을수록 GBDT보다 유리</a><span class="wc">예측 모델링</span></li></ul></section><section class="wk-theme"><h2>에이전트를 믿는 법: 격리·규칙·감독</h2><p>Netflix의 에이전트 격리, AWS의 4층 신뢰 모델, &#x27;판단은 AI·허용은 결정적 코드&#x27; 원칙이 같은 방향을 가리켰어요. 실제 데이터로 보면 에이전트가 정한 실험 설계의 절반만 최종 답에 드러나고, 에이전트 코드 변경은 병합 후 수정이 사람의 약 2배였어요. 권한은 좁게, 결과는 실행 기록과 대조해 검증하는 구조가 필요해요.</p><ul class="wk-items"><li><span class="wd">12/16</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/16.html#bd229a4ee06a">Netflix의 AI 에이전트 격리·관찰·통제: 원본 자격증명 대신 프록시로 신원 부여</a><span class="wc">AI Agent</span></li><li><span class="wd">12/18</span><span class="lv lv-intro">입문</span><a href="../news/2026/12/18.html#dab79a89e42d">되돌리기 어려운 일을 에이전트에 맡기는 법: AWS의 4층 신뢰 모델과 에이전트 전용 권한</a><span class="wc">AI Agent</span></li><li><span class="wd">12/18</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/18.html#96984ddaef06">AI는 정리만, 허용 여부는 결정적 코드가: &#x27;불변 조건 엔지니어링&#x27;으로 에이전트 경계 긋기</a><span class="wc">AI Agent</span></li><li><span class="wd">12/20</span><span class="lv lv-intro">입문</span><a href="../news/2026/12/20.html#7937d54a3be5">에이전트가 실험 설계를 대신 정할 때 사람은 알고 있을까: OpenAI, 중요한 결정의 절반만 최종 답에 드러나</a><span class="wc">실무 사례 · 노하우</span></li><li><span class="wd">12/20</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/20.html#8f6c1dc47e7f">현업 전문가가 직접 LLM을 자기 데이터에 맞추게: Google Model Specializer와 &#x27;감사 에이전트&#x27;</a><span class="wc">AI Agent</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#f9d7feb4f49c">GS칼텍스의 에이전트 기반 MLOps: 신규 모델 온보딩 약 1주 → 중앙값 4.3시간</a><span class="wc">MLOps / ML Engineering</span></li><li><span class="wd">12/17</span><span class="lv lv-intro">입문</span><a href="../news/2026/12/17.html#ee3cde53a09e">AI 에이전트에게 같은 분석을 시키면 같은 답이 나올까: 동일 조건 두 번 실행 시 일치율 1%</a><span class="wc">실무 사례 · 노하우</span></li></ul></section><section class="wk-theme"><h2>평가 지표의 함정: 보정·누수·중복</h2><p>LLM 심판 점수 보정(34%→27%), 상위 목록만 보는 모델의 &#x27;큐 충실도&#x27;, 테스트셋 근접 중복 보정 F1, 보정 데이터 누수로 컨포멀 포함률 90%→59%, MAE는 비슷한데 구간 포함률은 2~80%로 갈린 시장 모델 벤치마크까지, &#x27;지표가 좋아 보이는 이유&#x27;를 따지는 연구가 많았어요. 불균형 분류에서 ROC-AUC 0.92인데 PR-AUC는 0.18이었던 부도 예측도 같은 교훈이에요.</p><ul class="wk-items"><li><span class="wd">12/18</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/18.html#1058483e1c91">LLM 심판 점수는 그대로 쓰면 안 된다: 판정 오류를 보정하면 34%가 27%로, 신뢰구간은 6배</a><span class="wc">MLOps / ML Engineering</span></li><li><span class="wd">12/17</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/17.html#75734feb34e9">전체 일치율 98.7%인데 검토 대상은 52% 바뀐다: 사기 탐지 모델 경량화의 숨은 함정</a><span class="wc">MLOps / ML Engineering</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#c994269d5651">테스트셋 속 비슷한 샘플이 성능을 부풀린다: 유사도 가중 F1로 부풀린 이득 53~78% 제거</a><span class="wc">MLOps / ML Engineering</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#0667830990c4">보정 데이터가 학습에 섞이면 컨포멀 예측 보장이 깨진다: 목표 90% → 실제 59%</a><span class="wc">예측 모델링</span></li><li><span class="wd">12/19</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/19.html#e186702f7347">MAE는 1.4% 차이인데 80% 구간 포함률은 2%~80%: 확률 예측은 점 오차로 평가하면 안 된다</a><span class="wc">시계열 예측</span></li><li><span class="wd">12/17</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/17.html#911ff4eb0b10">기업 부도·연체 1년 전 예측, 530만 건: ROC-AUC 0.92인데 PR-AUC는 0.18</a><span class="wc">산업 적용 사례</span></li><li><span class="wd">12/17</span><span class="lv lv-prac">실무</span><a href="../news/2026/12/17.html#d9691a7cd33f">확률 예측에서 중요한 건 학습 목표보다 &#x27;예측을 어떻게 쓰느냐&#x27;: 중앙값만 쓰면 비용 최대 51% 증가</a><span class="wc">시계열 예측</span></li></ul></section><section class="wk-theme"><h2>업리프트·인과 실무: 표본이 적을 때</h2><p>LLM 반사실 프로필(CUPA), LLM 시뮬레이션 교차 그룹 보정(CGC), 인과 가치를 더한 전환 랭킹(CaVE)처럼 실험 데이터가 부족한 업리프트 문제를 LLM과 보정으로 메우는 시도가 이어졌어요. RCT+관측 데이터 결합의 표본 크기 계산, 적응형 실험 후에도 유효한 검정(PTS), 고차 DML 가이드도 실험 설계와 민감도 점검에 바로 쓸 수 있어요.</p><ul class="wk-items"><li><span class="wd">12/16</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/16.html#715e70014b3e">CUPA: LLM이 만든 반사실 프로필로 업리프트 모델 학습, 107만 건 실데이터에서 우선순위 개선</a><span class="wc">인과추론</span></li><li><span class="wd">12/17</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/17.html#82bc4c923f53">실험 데이터가 적은 고객군에 LLM 시뮬레이션을 보정해 쓰기: 교차 그룹 보정(CGC)</a><span class="wc">인과추론</span></li><li><span class="wd">12/18</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/18.html#88551bb65f7c">가입·횟수·금액처럼 단위가 다른 전환을 한 줄로 세우기: 인과 가치를 더한 CaVE, 30일 고객 생애 매출 +0.48%</a><span class="wc">인과추론</span></li><li><span class="wd">12/19</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/19.html#16fed1a5baaf">실험 데이터에 관측 데이터를 더하면 검정력이 오를까: 결합 설계의 표본 크기 계산법</a><span class="wc">인과추론</span></li><li><span class="wd">12/19</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/19.html#06fa37153b90">적응형 A/B 테스트 후에도 통계 검정이 유효하도록: 예측형 톰슨 샘플링 PTS(h)</a><span class="wc">인과추론</span></li><li><span class="wd">12/20</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/20.html#48f86449be3a">DML을 한 단계 더: 고차 편향 보정으로 401(k) 효과 추정 2.11%p→5.85%p, 실전 가이드</a><span class="wc">인과추론</span></li><li><span class="wd">12/18</span><span class="lv lv-adv">심화</span><a href="../news/2026/12/18.html#419a714e212b">평행 추세 가정이 얼마나 깨져도 결론이 유지되나: 시간·집단 두 축으로 넓힌 &#x27;정직한 DiD&#x27;</a><span class="wc">인과추론</span></li></ul></section></main>
+</div>
+<script>
+(function(){var r=document.documentElement,k="dsb-theme",s=localStorage.getItem(k);
+if(s)r.dataset.theme=s;var b=document.getElementById('tbtn');if(b)b.addEventListener('click',function(){
+var cur=r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+var n=cur==='dark'?'light':'dark';r.dataset.theme=n;localStorage.setItem(k,n);});})();
+</script>
+</body>
+</html>

@@ -111629,5 +111629,396 @@
     "source_tier": null,
     "first_seen": "2026-12-20",
     "tags": []
+  },
+  "553b4a6b40319daca5a3f58be0f903fd2febd640": {
+    "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4",
+    "title": "Generative Recommendation at Netflix with Semantic IDs",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "recommendation",
+      "cold-start",
+      "generative-retrieval"
+    ]
+  },
+  "6060b708c5b390c7faef31eff2465bdbe9e2405f": {
+    "url": "https://arxiv.org/abs/2612.26972",
+    "title": "StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "analysis-agent",
+      "statistics"
+    ]
+  },
+  "cc267b5be60b695001a1b4a76ad680778bab3568": {
+    "url": "https://arxiv.org/abs/2612.27149",
+    "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "llm-labeling",
+      "ppi",
+      "uncertainty"
+    ]
+  },
+  "a34bb17f27f7cd2500ba277a422ecfd94a3d55a6": {
+    "url": "https://arxiv.org/abs/2612.25928",
+    "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "analysis-agent",
+      "reproducibility"
+    ]
+  },
+  "852276bec6a850ff76425ae9f70f4b0257ef6aa7": {
+    "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
+    "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+    "category": "llm-foundation-model",
+    "source_tier": 3,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "hallucination",
+      "evaluation"
+    ]
+  },
+  "2c0895affed9b139cbcc364ed738b75058515b54": {
+    "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+    "category": "llm-foundation-model",
+    "source_tier": 3,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "open-weight",
+      "architecture"
+    ]
+  },
+  "c177c91750799d48fd128602ad92d0bba8591405": {
+    "url": "https://arxiv.org/abs/2612.22030",
+    "title": "Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "evaluation",
+      "leakage",
+      "anomaly-detection"
+    ]
+  },
+  "e480d1de2e40db7091c13301115292434b629139": {
+    "url": "https://arxiv.org/abs/2612.26106",
+    "title": "RecFormer: Unified Feature Interaction and Sequence Modeling from Co-Scaling to Industrial Serving",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "ranking",
+      "scaling",
+      "distillation"
+    ]
+  },
+  "5c3ce70c3faffa3d487672eb5c2dd74b9a4b795a": {
+    "url": "https://arxiv.org/abs/2612.26375",
+    "title": "Looking One Row Ahead: Posterior Uncertainty within Tabular Foundation Models",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "tabular-fm",
+      "uncertainty"
+    ]
+  },
+  "20218aaf580ccbf8536ba4168403d21a39c056e3": {
+    "url": "https://arxiv.org/abs/2612.28489",
+    "title": "Multivariate ScoringBench: Benchmarking Multivariate Joint Distributional Regression",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "multi-target",
+      "probabilistic",
+      "evaluation"
+    ]
+  },
+  "5750be68655ded89dfe86a3dea51c2286d7d7d11": {
+    "url": "https://arxiv.org/abs/2612.27788",
+    "title": "Diagnosing Included Variable Bias from Mismeasured Confounders",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "confounding",
+      "measurement-error"
+    ]
+  },
+  "e45de7333eb44f9b39bd05d2696c1025e045b943": {
+    "url": "https://arxiv.org/abs/2612.27973",
+    "title": "Designing Encouragement Experiments under Partial Identification",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "experiment-design",
+      "incentive"
+    ]
+  },
+  "47d843dee1c9758f3a67e4e25e47ac2fa3157c66": {
+    "url": "https://arxiv.org/abs/2612.26479",
+    "title": "Stochastic Generalised Second-Price Auctions",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "off-policy-evaluation",
+      "ranking"
+    ]
+  },
+  "98fe80cd9e623d635949f0c97ca0dde5d16c9f6d": {
+    "url": "https://arxiv.org/abs/2612.23306",
+    "title": "Ask Twice: Turning a Frozen Quantile Forecaster into a Path Generator",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "tsfm",
+      "probabilistic",
+      "scenario"
+    ]
+  },
+  "949d587e2fd8f21415144b93a81477b70a774c77": {
+    "url": "https://arxiv.org/abs/2612.27313",
+    "title": "Miro: Predicted Covariates as an Internal Reference for Forecast Revision in Time Series World Models",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "covariates",
+      "robustness"
+    ]
+  },
+  "6fc1a2034318d8ba5671ad54c8e844c9b84ca1da": {
+    "url": "https://arxiv.org/abs/2612.28912",
+    "title": "Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-21",
+    "tags": [
+      "tsfm",
+      "extreme-events",
+      "evaluation"
+    ]
+  },
+  "2d9ee2ef80be590f3fe29775023f3396cc790297": {
+    "url": "https://arxiv.org/abs/2612.26210",
+    "title": "SceneCompiler",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "54d3a5cbbb0e5a05b519c452e08dbdd697e3c2d2": {
+    "url": "https://arxiv.org/abs/2612.29142",
+    "title": "EMCoP",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "fa91333262942671c8207bcbbeb18cbead30bd85": {
+    "url": "https://arxiv.org/abs/2612.21694",
+    "title": "UE-Edit",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "1731595f4e0b18e52529a8658c5f60284cba795b": {
+    "url": "https://arxiv.org/abs/2612.28290",
+    "title": "Cirrus-Search",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "55459963f8483756872f22118285309575718432": {
+    "url": "https://arxiv.org/abs/2612.27713",
+    "title": "REINFORCE-K",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "3af834264d333fee0241d906ed62a1b5c89b31c3": {
+    "url": "https://arxiv.org/abs/2612.24235",
+    "title": "ARISE",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "dafeb131a46d85f8c27c484a1ac84947913bd86e": {
+    "url": "https://arxiv.org/abs/2612.29393",
+    "title": "Flint embodied fluid intelligence",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "d37fd2d912891e5065d5cb1e0fb0147b903f6e3c": {
+    "url": "https://arxiv.org/abs/2612.29138",
+    "title": "MirageBench",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "8c90cf477f6e6e4094aa85697fcad9567eb91d29": {
+    "url": "https://arxiv.org/abs/2612.26285",
+    "title": "RAG regime causal modeling",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "d99408cdc42ccde5e2038899588927353683d15b": {
+    "url": "https://arxiv.org/abs/2612.22900",
+    "title": "Pitcher injury causal",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "6eb71ddb931cf8cba0b818763e9bd01285ba37b8": {
+    "url": "https://arxiv.org/abs/2612.25527",
+    "title": "LACE continuous IV",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "cdd66b984d63216ea06ef3ce87f1b4252e6f816d": {
+    "url": "https://arxiv.org/abs/2612.27481",
+    "title": "Permutation tests for compatibility",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "7c9dc05b13772bce2cf82a19aa250b3bb84914e4": {
+    "url": "https://arxiv.org/abs/2612.26783",
+    "title": "N-of-1 surrogacy",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "2f0687cf42fc3fc3a7dc3995932f54269e0e939c": {
+    "url": "https://arxiv.org/abs/2612.28585",
+    "title": "Nonparametric Mundlak",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "8ec5900269bf704c0d662273a1398b6759f1989d": {
+    "url": "https://arxiv.org/abs/2612.27533",
+    "title": "Freezing logging policy",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "015892df8cd6ef6fd6d2c5b93755ae5cf02ab506": {
+    "url": "https://arxiv.org/abs/2612.28081",
+    "title": "Supervision Ladder TFM",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "37310f396b877c4f111b100d63b8f309c2dc5107": {
+    "url": "https://arxiv.org/abs/2612.28137",
+    "title": "Rock drill fault diagnosis",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "4dbac75fd9dad921617e1f3077dd3bd7da743704": {
+    "url": "https://arxiv.org/abs/2612.26795",
+    "title": "PhaseOT",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "7e35a9fd3cb7eab11d48c33dacb06e242b86fd63": {
+    "url": "https://arxiv.org/abs/2612.28446",
+    "title": "Multiproduct newsvendor",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "5317f1ec21d843de911435a0672e9191defd94c3": {
+    "url": "https://arxiv.org/abs/2612.29133",
+    "title": "Iditarod",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "0de7fa4c95c7c9245e1110cac16cb1b68e531e72": {
+    "url": "https://arxiv.org/abs/2612.27806",
+    "title": "Loghub-3.0",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "1e99a29d2cbf5f96e718e5af25ca5f6574e7667b": {
+    "url": "https://arxiv.org/abs/2612.26869",
+    "title": "Sequential calibration exponent",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "4f34c877f4f8831d876c2b2d47a992b4fecfa195": {
+    "url": "https://arxiv.org/abs/2612.25866",
+    "title": "U-calibration regret",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "8679c6414c671590166b8a16fc76deaa99eb40a8": {
+    "url": "https://arxiv.org/abs/2612.26192",
+    "title": "Safe but Not Certified",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "4278ee598373b18878c9ed36c51550fe6cca7f1f": {
+    "url": "https://arxiv.org/abs/2612.28628",
+    "title": "TRACE clinical attribution",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
+  },
+  "bbdf0c1f86fe7d1ebdb713f869b3586008c5a95e": {
+    "url": "https://arxiv.org/abs/2612.29115",
+    "title": "Yuanbao Search",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-21",
+    "tags": []
   }
 }
