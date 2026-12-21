@@ -112020,5 +112020,396 @@
     "source_tier": null,
     "first_seen": "2026-12-21",
     "tags": []
+  },
+  "cd2f1f675c52e4ce2747d7f4d7d3c5d12b473f50": {
+    "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+    "title": "Extremely sparse supervision in LLM post-training",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "distillation",
+      "post-training"
+    ]
+  },
+  "d996e1944b4c3949f38784df181ccb3d9c739f2f": {
+    "url": "https://arxiv.org/abs/2612.25933",
+    "title": "Cost-aware selection of large language models: when can a calibration winner be trusted?",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "model-selection",
+      "cost"
+    ]
+  },
+  "fe08e7203a767379aed40145adfdd844a658f4f0": {
+    "url": "https://arxiv.org/abs/2612.23804",
+    "title": "Semiparametric Regression with Synthetic Data: When Does Distributional Accuracy Suffice?",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "synthetic-data",
+      "inference"
+    ]
+  },
+  "6d9c3a6f839b533ccc10bc40a487e7889b6a7503": {
+    "url": "https://arxiv.org/abs/2612.28044",
+    "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "evaluation",
+      "long-running"
+    ]
+  },
+  "1d154f8c830c36fd1cc894648ff0741d8448a62c": {
+    "url": "https://arxiv.org/abs/2612.29253",
+    "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "code-agent",
+      "verifier"
+    ]
+  },
+  "8905de4c3a082a82064c8ddfceb69a2a7e488943": {
+    "url": "https://arxiv.org/abs/2612.23535",
+    "title": "What Does a Passing Data-Quality Test Establish? A Critical Survey of Validation Oracles in Data Pipelines",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "data-quality",
+      "validation"
+    ]
+  },
+  "3127b020adb594293567ea92f341a745abcf3139": {
+    "url": "https://arxiv.org/abs/2612.28028",
+    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "serving",
+      "test-time-compute"
+    ]
+  },
+  "df2596a9e4ecd4576895b747a69c8b0742c53881": {
+    "url": "https://arxiv.org/abs/2612.27420",
+    "title": "VLM-Guided Cross-Encoders for Scalable Search Relevance",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "search-relevance",
+      "distillation",
+      "llm-labeling"
+    ]
+  },
+  "1a9925bea9f978b903a35a4fc66acd924232b1ea": {
+    "url": "https://arxiv.org/abs/2612.28814",
+    "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "recommendation",
+      "llm-profile",
+      "faithfulness"
+    ]
+  },
+  "17daa6ed39c34579bbd38a1bfb656d9d57d308a1": {
+    "url": "https://arxiv.org/abs/2612.26949",
+    "title": "Robust Cross-Validation for Regression under Covariate Perturbations",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "cross-validation",
+      "robustness"
+    ]
+  },
+  "a3468004db5dc60ebdcd0f5688a134719f3787ac": {
+    "url": "https://arxiv.org/abs/2612.25481",
+    "title": "Robust and safe prediction-assisted inference for Cox regression with right-censored data",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "survival",
+      "ppi",
+      "semi-supervised"
+    ]
+  },
+  "231b6d1518c68bdada8e61184ab57f5990e03145": {
+    "url": "https://arxiv.org/abs/2612.28905",
+    "title": "Variance estimation with multi-way clustering and many regressors",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "standard-errors",
+      "clustering",
+      "panel"
+    ]
+  },
+  "197e95c8a31b394c81a88bc33b0b759a19d0f55f": {
+    "url": "https://arxiv.org/abs/2612.26917",
+    "title": "Sample size calculation for Bayesian clinical trials borrowing historical controls",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "bayesian",
+      "experiment-design",
+      "historical-data"
+    ]
+  },
+  "5c4e12bb4129afd2f69d2e2525e1c8e9ede96889": {
+    "url": "https://arxiv.org/abs/2612.26653",
+    "title": "Exact Learning of Time Series Graphs via Integer Programming",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "causal-discovery",
+      "time-series",
+      "granger"
+    ]
+  },
+  "83a18380394bb96c5dfc37835423c19691479c18": {
+    "url": "https://arxiv.org/abs/2612.28976",
+    "title": "DeFT: Learning Dynamic Deviations with Template Guidance for Traffic Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "template",
+      "decomposition"
+    ]
+  },
+  "bade089c498245dcfd5d0a61fb2e479868c94756": {
+    "url": "https://arxiv.org/abs/2612.27840",
+    "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-22",
+    "tags": [
+      "tsfm",
+      "graph",
+      "adapter"
+    ]
+  },
+  "611d83fa91d2fb1a6c9a2f056a019f42a79e0a31": {
+    "url": "https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/",
+    "title": "Inverse Problem Identifiability",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "68e4716db9261a252e306adda922a976b995bc62": {
+    "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+    "title": "Amazon Research Awards",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "48a46762ac31e938f262d1de41cd3be094b1fb96": {
+    "url": "https://arxiv.org/abs/2612.29445",
+    "title": "OctoPhys",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "363e2c2b7149d8c1a17a0a665a26878888126e02": {
+    "url": "https://arxiv.org/abs/2612.29360",
+    "title": "ICL depth pruning",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "9372f5d1fcca9c02f00a3fff44e405dcd76e4eb8": {
+    "url": "https://arxiv.org/abs/2612.17885",
+    "title": "DashWorld",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "6a716ec07deec8ec65d2f59f72ba42c9f87184a9": {
+    "url": "https://arxiv.org/abs/2612.28528",
+    "title": "A2-JEPA",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "a6553c8b4dfd1f9b024cb7559ca7cfe041f3e5ed": {
+    "url": "https://arxiv.org/abs/2612.29446",
+    "title": "Grounded curriculum LMM",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "d02aaa282ba0a59a26305cd3b91fc9b9dab46761": {
+    "url": "https://arxiv.org/abs/2612.23807",
+    "title": "Probability of Mediated Shift",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "675901920bd21c61c5a1f5819596d6524882a76e": {
+    "url": "https://arxiv.org/abs/2612.27143",
+    "title": "Exchangeable causal priors",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "d0176ae007b6afb655c050fa83ac607ecbf7e277": {
+    "url": "https://arxiv.org/abs/2612.24644",
+    "title": "Confounding and the Giffen Paradox",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "f7727e1d95264c5fbc9c31ab575d01ca4227d60c": {
+    "url": "https://arxiv.org/abs/2612.25522",
+    "title": "RMST design",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "b400480da1540fe8e4c98293b077382c9ef07a11": {
+    "url": "https://arxiv.org/abs/2612.27956",
+    "title": "InCox",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "a2d1a873a1892627f84e610f0bc109795389697d": {
+    "url": "https://arxiv.org/abs/2612.26644",
+    "title": "PhaseJEPA",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "b3b4da1e272276cf993798bb284b4a94ce46ef25": {
+    "url": "https://arxiv.org/abs/2612.23917",
+    "title": "IG-FM",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "594b36e2de83d4bedaa781161cc590bece5b0b45": {
+    "url": "https://arxiv.org/abs/2612.29196",
+    "title": "EpiSTAGE-Net",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "22b75ed297dcb7e473ff470008ea3af423559e42": {
+    "url": "https://arxiv.org/abs/2612.26749",
+    "title": "Crash anomaly detection",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "6069fd69d7bed046e2498dd354170725b381ada3": {
+    "url": "https://arxiv.org/abs/2612.27764",
+    "title": "Causal Health Agent",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "f2298d1518fc8cbf770ea10d242ec47a3347b994": {
+    "url": "https://arxiv.org/abs/2612.28977",
+    "title": "LVLM change localization",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "9874e338b97a607f7d56e68f025fd336926b836a": {
+    "url": "https://arxiv.org/abs/2612.29139",
+    "title": "Permutation spec tests sign-flip",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "d33739232a6b4f37848087dc79186851683574e7": {
+    "url": "https://arxiv.org/abs/2612.27632",
+    "title": "Virtual population bounds",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "f3de966c1d5dd7761f0995aaa81c586dcc50eae7": {
+    "url": "https://arxiv.org/abs/2612.29175",
+    "title": "Vine copula temperature postprocessing",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "36ae1c05b3f4452da17477c0d1f365cd9dbac8a7": {
+    "url": "https://arxiv.org/abs/2612.26661",
+    "title": "E-processes merging p-values",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "33c91ceb01f83d522aaf8ad689df255852aad168": {
+    "url": "https://arxiv.org/abs/2612.27748",
+    "title": "Brain volume conformal",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "fc112f15632e8740dd4337e491d963e057058e44": {
+    "url": "https://arxiv.org/abs/2612.29045",
+    "title": "Microplate batch effects",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "83640f77e67d9b137bdc153fe44489dafb7a18a4": {
+    "url": "https://arxiv.org/abs/2612.26890",
+    "title": "Conformal VPR",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
+  },
+  "5d8c0d46382670ecdab4f1915423aa6d01a89f2b": {
+    "url": "https://arxiv.org/abs/2612.28760",
+    "title": "LLM advertising monetization",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-22",
+    "tags": []
   }
 }
