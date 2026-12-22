@@ -112411,5 +112411,591 @@
     "source_tier": null,
     "first_seen": "2026-12-22",
     "tags": []
+  },
+  "83d30b4ca2c003acd88ce4464a3c17bf145b507e": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "llm-eval",
+      "human-alignment"
+    ]
+  },
+  "f3f3be545e9648fe8e4adcfc6b64684ba89e3d85": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "etl",
+      "migration",
+      "agent"
+    ]
+  },
+  "6c6bf9729b708b2e8a18ddfd88cd1543a9c5204c": {
+    "url": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "frontier-model",
+      "forecasting"
+    ]
+  },
+  "2c046e66b4e3b71aa3d3c098c9417ab0a560e75b": {
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "title": "Meta's Muse Glimmer 1.5",
+    "category": "llm-foundation-model",
+    "source_tier": 2,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "open-weight",
+      "local"
+    ]
+  },
+  "89e4234c90d9ba09b7a09cf08d07f52443849d83": {
+    "url": "https://arxiv.org/abs/2612.29533",
+    "title": "Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "leakage",
+      "pipeline",
+      "formal"
+    ]
+  },
+  "eb6524d3742d58e6fc5b328938c0feea2693daaf": {
+    "url": "https://arxiv.org/abs/2612.30628",
+    "title": "From Deterministic Routing to Agentic Systems: Operational Trade-offs in a Voicebot",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "voicebot",
+      "ab-test",
+      "contact-center"
+    ]
+  },
+  "c25f5c33b5ae1cbdf7c931f0eeb08c3efc1b024b": {
+    "url": "https://thinkingmachines.ai/news/tinkerbench/",
+    "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+    "category": "ai-agent",
+    "source_tier": 2,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "fine-tuning",
+      "benchmark"
+    ]
+  },
+  "df963671d80fa43cb351127562ec7ce022d107e0": {
+    "url": "https://arxiv.org/abs/2612.30146",
+    "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "recsys",
+      "evaluation",
+      "agent-research"
+    ]
+  },
+  "9830ec99ce3bfbeac0a9a06b7ca082e04f9e72df": {
+    "url": "https://arxiv.org/abs/2612.30145",
+    "title": "NuFormer 2.0: The next generation of finance foundation models",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "customer-sequence",
+      "foundation-model",
+      "credit-risk"
+    ]
+  },
+  "e0859d04dd4f4a830f050df39ba3521c94677620": {
+    "url": "https://arxiv.org/abs/2612.30572",
+    "title": "Learning with Small Data by Transferring Marginal Effects from Large Data",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "small-data",
+      "transfer",
+      "constraints"
+    ]
+  },
+  "24e95a0b55623e27d263c462cfa01f0d1d4687b1": {
+    "url": "https://arxiv.org/abs/2612.30997",
+    "title": "iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "network-interference",
+      "pfn",
+      "spillover"
+    ]
+  },
+  "461867a901063993d3998ffbefe6c291dad3f757": {
+    "url": "https://arxiv.org/abs/2612.31299",
+    "title": "Sensitivity Analysis for Treatment Effect Varieties with Application to Difference-in-Differences",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "sensitivity-analysis",
+      "did",
+      "dml"
+    ]
+  },
+  "073c3da07bdfdc7c28cf83404c22fa1b0cb92edf": {
+    "url": "https://arxiv.org/abs/2612.30833",
+    "title": "From Correlation to Causation in Educational Data Analysis: What Each Step Can and Cannot Tell Us",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "dml",
+      "tutorial",
+      "reporting"
+    ]
+  },
+  "068efb0cbf154ca70f164f8647fbf98c56b0f70a": {
+    "url": "https://arxiv.org/abs/2612.30439",
+    "title": "TinyCycle: Time-Series Forecasting in 30 Parameters with Closed-Form Fitting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "lightweight",
+      "baseline",
+      "periodicity"
+    ]
+  },
+  "4098bedc114b8c4f984184b2364c19460878335b": {
+    "url": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+    "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+    "category": "time-series-forecasting",
+    "source_tier": 3,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "hierarchical",
+      "reconciliation"
+    ]
+  },
+  "c497c09e390e7b66f5b73e03f55f97c1e8e6770e": {
+    "url": "https://arxiv.org/abs/2612.29960",
+    "title": "SpadeTS: Stable Pattern-Guided Delay Estimation for Multivariate Time Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-23",
+    "tags": [
+      "lag",
+      "multivariate"
+    ]
+  },
+  "dd8070af335a11f804d3a5c08b4018cbebc786a7": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "title": "Claude models on AWS (12-21)",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "fd5314a234c7d942eee637623191827d96e6bfbf": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+    "title": "EFAv5",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "161319e6b534ba7a23b8cd6c1027d39cf1fe1fb2": {
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "title": "GPT-Ada physics",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "f63c4d8b71c53fa676cfc20c2a6bca90324ef12b": {
+    "url": "https://openai.com/index/next-generation-game-development",
+    "title": "Next generation of game development",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "1c9692f31592071891a4b9fffa570728da91e533": {
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia GPT-6.3",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "996a2b0ffaad8494a0f1f19f34ed061177cab3a1": {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "GPT-6.2 Cyber",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "27987d8078b7832f0ef57fd75f404fc4942b5922": {
+    "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
+    "title": "Netflix Ads Entity Graph",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "a1a890e0b687450fdaebf28d6b5efbdd3db5ff55": {
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "title": "LFM3 DFlash2",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d7185ea5b9e127b455694f6724198ee1101b969d": {
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "Microduck agentic control",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "fb9ba942e81c1ff6bd54a96a42358c271209a986": {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "title": "Gemini Helium",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "83bac3aea20dcd5fc26065eb7afa93d73488fa71": {
+    "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+    "title": "Nemotron Cascade-3",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "a219fa2fe888461a1ffe36ccff39bf5d66073a12": {
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "Mistral 5 Architecture Notes",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "db4dc6975940360d8eb938ac9b53bdded5313d78": {
+    "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+    "title": "SDLC loop for agents",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "2a8327019bf9a3785b080900291e957908f27c83": {
+    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+    "title": "Ahead of AI to Go podcast",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "2bc4f3e01458476402700a332d30cf909d129fc9": {
+    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+    "title": "Is It Still Worth Learning to Code",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d2eebd652eb2fbc74ea6e474c8c973f8c1fcb7cd": {
+    "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+    "title": "Meta PQC migration",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "493e03c062df5d1d5eb7a43a4713385f736fbc9c": {
+    "url": "https://arxiv.org/abs/2612.18102",
+    "title": "CyberPlayground",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "c2d0adf6c726b3d6ceea61063b4eb1d1a9220138": {
+    "url": "https://arxiv.org/abs/2612.32326",
+    "title": "MiaodaBench",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "0c31ac91734c79d97f95594583dfaf2a0ba45da1": {
+    "url": "https://arxiv.org/abs/2612.32252",
+    "title": "Riemann-8K",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "4476aa3c0c1e94b1ac5e70deb719ce873e77d946": {
+    "url": "https://arxiv.org/abs/2612.25624",
+    "title": "SpaghettiCodeBench",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "1c90fd1d060e8b3a626751cac76a066227909a48": {
+    "url": "https://arxiv.org/abs/2612.19105",
+    "title": "OEABench",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "438d03b6e8cbc3f487669175d8f0bc8797494d87": {
+    "url": "https://arxiv.org/abs/2612.31529",
+    "title": "StateFlow",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "4303528325c8a43cafeb151d253dd6eb434e7c27": {
+    "url": "https://arxiv.org/abs/2612.33569",
+    "title": "Embodied Studio",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d8ae8c6f2e33a7d26900e2cbf5064a0258fd9483": {
+    "url": "https://arxiv.org/abs/2612.33053",
+    "title": "Rubric-guided harness evolution",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "328f929b25b330c3a32175d048218438a88acdeb": {
+    "url": "https://arxiv.org/abs/2612.29981",
+    "title": "EfficientESC",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "4bb37bd6da1a286e0816313f8d1471ad13bdc0a6": {
+    "url": "https://arxiv.org/abs/2612.31006",
+    "title": "Clustering SEs repeated-measures survey",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "6fb247a7dbb56726776bed75ce66a94f45188779": {
+    "url": "https://arxiv.org/abs/2612.30289",
+    "title": "Omnibus survival tests",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "68e1a279d9399d5f8c50ccbdf94078e130d082d1": {
+    "url": "https://arxiv.org/abs/2612.30838",
+    "title": "Nordic deadbands DiD",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d181abab0df15bf43c0119c0efc00db8fbdb6212": {
+    "url": "https://arxiv.org/abs/2612.31030",
+    "title": "Syxplain",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "9dd231f6cafcbbb604310e8f58ad3ed115e3ab57": {
+    "url": "https://arxiv.org/abs/2612.29969",
+    "title": "MuDS-SCA",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d0d3efeeeb5dd975311d5c53da16e8577f65b64f": {
+    "url": "https://arxiv.org/abs/2612.30716",
+    "title": "Wastewater inflow forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "b78e8e15dfb6cd10a476f6e3023d02fbc4dc8663": {
+    "url": "https://arxiv.org/abs/2612.30136",
+    "title": "MiMS masked pretraining",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "97eaba10212355cc629ce5aa74a6fbdf9ea0955c": {
+    "url": "https://arxiv.org/abs/2612.29763",
+    "title": "Rec.MTR electricity",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "7c5f24f5ffb3fadc94eb0d235e4019bce707f273": {
+    "url": "https://arxiv.org/abs/2612.30525",
+    "title": "R2-Transfer",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "a6532c5b868e1f261987b18eaae4adad7b31a54f": {
+    "url": "https://arxiv.org/abs/2612.31122",
+    "title": "External knowledge anomaly detection",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "278e2a62d662808858519db14ced2317c945da1d": {
+    "url": "https://arxiv.org/abs/2612.30929",
+    "title": "Role-GAD",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d764b9e1e8e99fccfd54f749b8cbb097acb454a2": {
+    "url": "https://arxiv.org/abs/2612.29456",
+    "title": "Adaptive status scoring releases",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "3ae6c9198e65a95cc526c6cf46de642a1a0b6bca": {
+    "url": "https://arxiv.org/abs/2612.30363",
+    "title": "EAGLE MPC graph AD",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "04a41204576535dc41062c959430311e9364804b": {
+    "url": "https://arxiv.org/abs/2612.31356",
+    "title": "Optimal Sequential Calibration",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "6de8caf84ec532b9ce65f205d6dcb65b6060dbbc": {
+    "url": "https://arxiv.org/abs/2612.30058",
+    "title": "Reflected Fenchel-Young conformal",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "f72804deb3dcaf710077599c596fd109988368dd": {
+    "url": "https://arxiv.org/abs/2612.29107",
+    "title": "Dual KB-VQA confidence",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "3c4c74166128019981e19c9513c8f8221e83d249": {
+    "url": "https://arxiv.org/abs/2612.29251",
+    "title": "Hierarchical Bayesian calibration",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "93c5b59aa302cd2d34b36f48b1a3ea270d668cea": {
+    "url": "https://arxiv.org/abs/2612.30909",
+    "title": "SPA explainable rec",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "a812d83192e37df682a73dd5b4d15aa1f1879e8a": {
+    "url": "https://arxiv.org/abs/2612.29947",
+    "title": "DML-BM proteomics",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "15dbd35de40f7d454b9965078f0b95f091a3c9bd": {
+    "url": "https://arxiv.org/abs/2612.28526",
+    "title": "VARDE backdoor detection",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "10c0b4d894f89d4f79cf9509cd972fe6bba46053": {
+    "url": "https://arxiv.org/abs/2612.30959",
+    "title": "Conformal Preference Weighting DPO",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "893eb9a437b3a1794b756efb13ae1711e1e41999": {
+    "url": "https://arxiv.org/abs/2612.29581",
+    "title": "Consilient persona induction",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "d9d2c831f16cb10193dd7cdf6a60865f60aae846": {
+    "url": "https://arxiv.org/abs/2612.29837",
+    "title": "LLM4Bid",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "86bb77de79b163af79c5b2fb2b75cd0dc9b00f1f": {
+    "url": "https://arxiv.org/abs/2612.27439",
+    "title": "STOP multi-task rec",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
+  },
+  "f789244ec6b31b71e662d0d897f74b0bd87dcd81": {
+    "url": "https://arxiv.org/abs/2612.29693",
+    "title": "CRISP generative retrieval",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-23",
+    "tags": []
   }
 }
