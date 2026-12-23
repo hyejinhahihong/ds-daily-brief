@@ -112997,5 +112997,624 @@
     "source_tier": null,
     "first_seen": "2026-12-23",
     "tags": []
+  },
+  "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0": {
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "agent-security",
+      "prompt-injection"
+    ]
+  },
+  "8426a1b67f6dce7d0258e1b5fe31fdf796963919": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "agentic-rl",
+      "production-traces",
+      "open-weight"
+    ]
+  },
+  "42986ca7bf65b98559acd62218e5f5976323af26": {
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "topic-modeling",
+      "llm",
+      "privacy"
+    ]
+  },
+  "b7ba8f403d588ebec5d7fd91c9bf4ad0c5144640": {
+    "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+    "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "retrieval",
+      "rl",
+      "search"
+    ]
+  },
+  "ef059b55ee80806900c424500907a79beb6ce111": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+    "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "text-to-sql",
+      "semantic-cache"
+    ]
+  },
+  "5119b8c3a0c408510a94b34dbe522b424591a917": {
+    "url": "https://arxiv.org/abs/2612.33828",
+    "title": "When Historical Labels Are Still Pending: Auditing Search-Onset Prediction at Feed Impressions",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "leakage",
+      "label-timing",
+      "evaluation"
+    ]
+  },
+  "4600b918ad266d3e4e3a6eee500669bbdf8419d1": {
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+    "category": "llm-foundation-model",
+    "source_tier": 2,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "model-release",
+      "coding"
+    ]
+  },
+  "cbf4bdeb4754175d2589644acb59905c35946a36": {
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "title": "Kimi K3.2 Flash",
+    "category": "llm-foundation-model",
+    "source_tier": 2,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "small-model",
+      "long-context"
+    ]
+  },
+  "495222c307e5e68c9620da936a20e9cf4873146c": {
+    "url": "https://arxiv.org/abs/2612.31884",
+    "title": "Don't Let the Agent Peek: A Plan-Locked Statistical Guard for LLM Agents That Decide A/B Tests",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "ab-testing",
+      "agent-guardrail",
+      "statistics"
+    ]
+  },
+  "005bea1fa5ee14a16e433ff50a81b8e666b32aa4": {
+    "url": "https://arxiv.org/abs/2612.34571",
+    "title": "XPFN: Learning Zero-Shot Tabular Prediction and Explanation from Prior-Sampled Response Functions",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "tabular-fm",
+      "shap",
+      "xai"
+    ]
+  },
+  "a70940a589fb3b9ecee61c8fad28ad78af6dfc1c": {
+    "url": "https://arxiv.org/abs/2612.31665",
+    "title": "When Does Fine-Tuning Help Tabular Foundation Models?",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "tabular-fm",
+      "fine-tuning",
+      "benchmark"
+    ]
+  },
+  "bd11dabca0a0f42738aed39eced4ac0b67564cd3": {
+    "url": "https://arxiv.org/abs/2612.32445",
+    "title": "Decision-TabPFN: Ordering Perishables under Unknown Demand Cycles",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "decision-making",
+      "inventory",
+      "tabpfn"
+    ]
+  },
+  "c8d36fb224270cdb1d6f0ae39a8691005ca09044": {
+    "url": "https://arxiv.org/abs/2612.35511",
+    "title": "Denoised IPW: Efficient Covariate Adjustment for Rank-Weighted Average Treatment Effects in Randomized Experiments",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "uplift",
+      "qini",
+      "variance-reduction"
+    ]
+  },
+  "891902607f0816ffe74667c3ee1d4bdaccc03336": {
+    "url": "https://arxiv.org/abs/2612.31780",
+    "title": "What Staggered Difference-in-Differences Summaries Estimate: Aggregation, Binning, and Composition",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "did",
+      "event-study",
+      "reporting"
+    ]
+  },
+  "1f53a3a0b69da9bc34df6ab604139f75658c7709": {
+    "url": "https://arxiv.org/abs/2612.34302",
+    "title": "Retrieving Historical Forecast Errors for Time Series Anomaly Detection",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "anomaly-detection",
+      "forecast-error"
+    ]
+  },
+  "ef5900470471ecc459f48757c4b98f4060be3bf1": {
+    "url": "https://arxiv.org/abs/2612.33984",
+    "title": "When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-24",
+    "tags": [
+      "multimodal",
+      "text",
+      "forecasting"
+    ]
+  },
+  "ea938a8a6c71a6a1f9925b032f1322a53d2dfef1": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+    "title": "Nice One Arabic search",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "d1de6f71c32c5bac64e72d91959e3d9e06daf2f9": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+    "title": "Dogwood policies",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "c0efd3bb69fc754a35e0e3afb043f781698860b8": {
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "title": "OpenAI safety cases",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff": {
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "ChatGPT for Financial Services",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "47c8b3394061b9a3d5ea401b2c35f50a9309a16e": {
+    "url": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "28d968d7b7b008c06ca7a23da717a787f52f92ef": {
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "OpenAI Canada office",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "34ea1fa977bb2bb6540745e2a489c88c347fe3e2": {
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "title": "Claude constitution v2",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "c972c2b39b5f4b48f07c001a1e81def34e836a61": {
+    "url": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+    "title": "Spark 4.3 features",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "5e1ab327f18e1abcc30c7f23f1b1e56d962fd1cb": {
+    "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+    "title": "LangGraph human approval",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "7ab584e134b211938a9f97f8b4cfe072f78b2819": {
+    "url": "https://arxiv.org/abs/2612.12272",
+    "title": "Demystifying Thinking With Images",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "922a650b0eb7fc907a5b97f23fb74e3b4bc81ad6": {
+    "url": "https://arxiv.org/abs/2612.31363",
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "daaf89ce509ce8d97d32badb2fa311004720dfff": {
+    "url": "https://arxiv.org/abs/2612.10994",
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "a41d089ee05504d2a15be983e7fe985328a373e9": {
+    "url": "https://arxiv.org/abs/2612.19990",
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "abe97a93e4b2b0b813a3ba7a23fe98013d8203cd": {
+    "url": "https://arxiv.org/abs/2612.28863",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reac",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "72ccbe884607b381b56fe7f2b73ab9ee18b61022": {
+    "url": "https://arxiv.org/abs/2612.29491",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora f",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "02e15761ebf1f62e98d8da41247955c64d493aaa": {
+    "url": "https://arxiv.org/abs/2612.31262",
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boar",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "06510cd28ff4ea3e47071856e2530da8f6e84c54": {
+    "url": "https://arxiv.org/abs/2612.32477",
+    "title": "Augmented Truncated Policy Gradients for Quickback Experiments",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "6133d7c480e4f77f26472933e7db910bb08efc2d": {
+    "url": "https://arxiv.org/abs/2612.34063",
+    "title": "Causal inference for ship speed-fuel elasticity: Engine rpm as an instrumental v",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "9ff7e2c8e86488e16e3ef8c48cd3615ca16627d8": {
+    "url": "https://arxiv.org/abs/2612.32890",
+    "title": "Post-Deployment Causal Monitoring of Healthcare AI",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "8576b8622e117e5f5f329f8630edd69e49b45201": {
+    "url": "https://arxiv.org/abs/2612.31778",
+    "title": "Any-One Robust Treatment Effect Estimation with Higher-Order Neyman Orthogonalit",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "d70e3c26aa3e4466ecc98ad01aaf476b55f08327": {
+    "url": "https://arxiv.org/abs/2612.33128",
+    "title": "Conditional Quantile Treatment Effects: Feasible Model Averaging under Model Unc",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "7c63fdcb05e85f92bb2920b3b746dd7e19f33e8d": {
+    "url": "https://arxiv.org/abs/2612.34077",
+    "title": "Randomization Tests That Condition on High-Dimensional Covariate Balance",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "903109d12c607934a886d7719515760a22600003": {
+    "url": "https://arxiv.org/abs/2612.32306",
+    "title": "What Passage-Level Judges Cannot See: Outcome Signals for Corpus-Level Questions",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "c800dd6891be2cd0d357697db1af2d75ba2a30b9": {
+    "url": "https://arxiv.org/abs/2612.32516",
+    "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Pe",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "24e1762e8a471f7c4cc9afeb332ed094c4da17df": {
+    "url": "https://arxiv.org/abs/2612.34049",
+    "title": "Triple Differences in Political Science: Effect Modification, Causal Moderation,",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "8053950b63fd940b06fc638f79c76e4f4e165145": {
+    "url": "https://arxiv.org/abs/2612.32154",
+    "title": "Changes-in-Changes with a Continuous Treatment",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "2e6c4eb3b448f98bcb01373ffee33a127ac2551b": {
+    "url": "https://arxiv.org/abs/2612.32963",
+    "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordinati",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "9fcda7bbb4d1f0f7b5c09110f87758c143300fdb": {
+    "url": "https://arxiv.org/abs/2612.35368",
+    "title": "Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolu",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "2d4bf9ba88870f6ca4d85cedf17ef4c853dba56c": {
+    "url": "https://arxiv.org/abs/2612.34981",
+    "title": "CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "c0f369ab66927faf6421b1fed1f7c601eeb5d6c5": {
+    "url": "https://arxiv.org/abs/2612.32405",
+    "title": "Asymmetric Gradient Boosting for Carbon Forecasting and Deadline-Aware Green-Win",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "da09fab0513e45dead53292e437e6d6bde783b60": {
+    "url": "https://arxiv.org/abs/2612.32253",
+    "title": "The Road to Merge: Factors and Early Predictors of Acceptance for Agent-Authored",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "6ae21f8b026912ef26df044ff6051ef187170372": {
+    "url": "https://arxiv.org/abs/2612.30588",
+    "title": "Per-minute Model Predictive Control for Implicit Balancing with Battery Energy S",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "2f5ac4022bb3f4a9eea3806e2f632c08e7bfa004": {
+    "url": "https://arxiv.org/abs/2612.34053",
+    "title": "Unlocking Prefix Sharing in Time Series Foundation Models",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "cf281b7b50d62cdb7d006b425ad4a4c089a78eac": {
+    "url": "https://arxiv.org/abs/2612.34208",
+    "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous V",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "d7bcbca97ac6d7804f1ccc55dc46538bbd812363": {
+    "url": "https://arxiv.org/abs/2612.33863",
+    "title": "NEIN-TSF: Not Every Irregularity Is Noise in Time-Series Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "bb5c1c7991ff3b9e30cee60485dbe6cf3143eae1": {
+    "url": "https://arxiv.org/abs/2612.34733",
+    "title": "Pricing the Feedback: When Decision-Focused Learning Retrains on Its Own Decisio",
+    "category": "time-series-forecasting",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "a5b1e1289e44948ff78e1b089f94ce2c7bf80597": {
+    "url": "https://arxiv.org/abs/2612.31805",
+    "title": "FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Senso",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "4cdd9af67444288716db58ac013da2c46e35269c": {
+    "url": "https://arxiv.org/abs/2612.30484",
+    "title": "Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastruc",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "dbab7455143090594284d180e07fd5a89693193d": {
+    "url": "https://arxiv.org/abs/2612.34867",
+    "title": "How Can We Refine Corrupted Graphs without Erasing Anomalies? Intervention-Guide",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "99810f806995cf83d6f3f07cee9bb8f235ef368f": {
+    "url": "https://arxiv.org/abs/2612.32085",
+    "title": "Calibration-Enhancing Penalization for logistic regression: existence, uniquenes",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "f433abe36a40d08b81e03210a587927ffb84b9ef": {
+    "url": "https://arxiv.org/abs/2612.32137",
+    "title": "Uncertainty and Granularity: How Supervision Shapes Model Calibration",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "6aecfac83fb2cd68b1aa26506b9fb9a3d28ea829": {
+    "url": "https://arxiv.org/abs/2612.31541",
+    "title": "Image-Dependent Calibration Maps for Compound Segmentation Losses",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "a12d6260fbf0e5f9baf28652b2ec6c08a50dc574": {
+    "url": "https://arxiv.org/abs/2612.34865",
+    "title": "When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "ce9153738b844ee8cee3ecd3264a87d8cd1a2a15": {
+    "url": "https://arxiv.org/abs/2612.31686",
+    "title": "Hidden sub-type failures in conformal intrusion detection: Sub-type-max conforma",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "57df37f3c121f1baf77f6008014358a72f50212e": {
+    "url": "https://arxiv.org/abs/2612.33482",
+    "title": "Score-Stratified Risk Control for Large Language Models under Distribution Shift",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "a27b3ea26faed361d6896f0f809a24e54359a6c1": {
+    "url": "https://arxiv.org/abs/2612.31553",
+    "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Gu",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "f7853738eebb15b1f9cfa222d699f1265e6d30ab": {
+    "url": "https://arxiv.org/abs/2612.34657",
+    "title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffo",
+    "category": "predictive-modeling",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "4df1b73fa6bf4f8bdfc54ad14ad1855ef6d49a69": {
+    "url": "https://arxiv.org/abs/2612.34300",
+    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommender",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "36dfb29d890abb4266928a923e44ece1fdaf6845": {
+    "url": "https://arxiv.org/abs/2612.35385",
+    "title": "Exploiting Complementary Item Information for Generative Recommendation",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "3d06e04230463f968db71175f71fdad2cb49ee15": {
+    "url": "https://arxiv.org/abs/2612.33328",
+    "title": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "4168426401ae1bd96b7ee5ac90cfd447fdfddb13": {
+    "url": "https://arxiv.org/abs/2612.34801",
+    "title": "Everyone Learns, No One Experiments: Free-Riding in Collaborative Data Acquisiti",
+    "category": "causal-inference",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "25dab4c960a841bf899c96a14ab145490a1ec1a5": {
+    "url": "https://arxiv.org/abs/2612.31943",
+    "title": "Scaling Sequential Recommendation to Large Catalogs via Importance-Resampled Neg",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "ae47860dffca3a90284e139e730db24ef5722ae7": {
+    "url": "https://arxiv.org/abs/2612.34193",
+    "title": "DualSpec: Joint Spectral Inversion and Distillation for LLM-enhanced Sequential ",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
+  },
+  "4f7c3b089653792bfbfbd9f5679a1f8a2cfbb4e9": {
+    "url": "https://arxiv.org/abs/2612.35210",
+    "title": "From Sessions to Tokens: Pathwise Credit Assignment for Long-Term User Engagemen",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-24",
+    "tags": []
   }
 }
