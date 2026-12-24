@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI &amp; ML News Letter · 12/25</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --accent:#5DB8A6; --accent-hover:#479B8B; --accent-weak:#E8F4F1;
+  --focus-ring:rgba(93,184,166,.5);
+  --bg:#FAF9F5; --bg-subtle:#F0EEE6; --border:#E7E3D9;
+  --text:#1F1E1D; --text-2:#6B6862; --text-3:#A39E94;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}}
+:root[data-theme="dark"]{
+  --accent:#6FC7B5; --accent-hover:#82D4C3; --accent-weak:rgba(93,184,166,.14);
+  --focus-ring:rgba(111,199,181,.55);
+  --bg:#1F1E1D; --bg-subtle:#292826; --border:#3A3833;
+  --text:#F0EEE6; --text-2:#A8A39A; --text-3:#6E6A62;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{color:var(--accent-hover);text-decoration:underline}
+strong{font-weight:600;color:var(--text)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px;border-radius:3px}
+
+/* 모바일 우선 단일 컬럼 (<1200px). 덩어리 중앙 정렬은 margin:0 auto. */
+.page{max-width:760px;margin:0 auto;padding:20px 18px 40px}
+
+/* --- 마스트헤드 (뉴스레터 제호) --- */
+.mast{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;
+  padding-bottom:14px;border-bottom:2px solid var(--text);margin-bottom:24px}
+.eyebrow{font-size:11px;font-weight:600;letter-spacing:.12em;color:var(--accent);
+  text-transform:uppercase;margin:0 0 6px}
+.mast-title{font-size:26px;font-weight:600;margin:0;letter-spacing:-.01em;line-height:1.15}
+.mast-date{font-size:14px;color:var(--text-2);margin-top:8px}
+.themebtn{flex:none;background:var(--bg-subtle);border:1px solid var(--border);color:var(--text-2);
+  border-radius:20px;padding:5px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.topnav{margin-top:11px;display:flex;gap:16px;font-size:13px}
+.topnav a{color:var(--text-2);font-weight:500} .topnav a:hover{color:var(--accent)}
+@media (min-width:640px){.mast-title{font-size:31px}}
+
+/* --- TODAY'S TOP 3 --- */
+.top3{background:var(--accent-weak);border-radius:12px;padding:14px 18px;margin-bottom:24px}
+.top3 h2{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--accent);margin:0 0 8px}
+.top3 ol{margin:0;padding:0;list-style:none}
+.top3 li{padding:4px 0 4px 22px;position:relative;font-size:15px;color:var(--text)}
+.top3 li::before{content:"\2605";position:absolute;left:0;color:var(--accent);font-size:12px;top:7px}
+.top3 .t3cat{color:var(--text-2);font-size:12px;margin-right:5px}
+.top3 a{color:var(--text)} .top3 a:hover{color:var(--accent-hover)}
+
+/* --- 목차 (TOC) --- */
+.toc{margin-bottom:26px}
+.toc h2{font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--text-2);margin:0 0 8px}
+.toc ul{margin:0;padding:0;list-style:none}
+.toc li{padding:6px 0;border-top:1px solid var(--border)}
+.toc li:first-child{border-top:none}
+.toc .r{display:flex;gap:6px;align-items:baseline;font-size:14px}
+.toc .nm{font-weight:500;color:var(--text)} .toc a:hover .nm{color:var(--accent)}
+.toc .cnt{color:var(--text-3);font-size:12px}
+.toc .lead{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  font-size:12px;color:var(--text-2);margin-top:2px;line-height:1.4}
+.toc li.active .nm{color:var(--accent)}
+.toc li.active{border-left:2px solid var(--accent);padding-left:8px;margin-left:-10px}
+
+/* --- 섹션 --- */
+.sec{margin:0 0 34px;scroll-margin-top:14px}
+.sec-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 2px;padding-top:6px}
+.sec-h .nm{font-size:20px;font-weight:600}
+.sec-h .cnt{font-size:13px;color:var(--text-3)}
+.sec-h .all{font-size:12px;color:var(--text-3);margin-left:auto}
+.sec-h .all span{color:var(--text-2)}
+.sec-h .exp{font-size:12px;background:none;border:1px solid var(--border);color:var(--text-2);
+  border-radius:14px;padding:2px 10px;cursor:pointer;font-family:inherit}
+.sec-desc{font-size:13px;color:var(--text-2);margin:0 0 8px}
+.sec-empty{font-size:14px;color:var(--text-3);padding:4px 0 6px}
+.backtop{display:inline-block;font-size:12px;color:var(--text-3);margin-top:6px}
+
+/* --- 아이템 (아코디언) — 거터(번호) + 단일 콘텐츠 컬럼 (DESIGN §3 v4). 좌측 정렬선 1개. --- */
+.item{border-bottom:1px solid var(--border);--gutter:28px}
+.item>summary{list-style:none;cursor:pointer;padding:16px 26px 16px 0;position:relative;
+  display:grid;grid-template-columns:var(--gutter) 1fr;align-items:start}
+.item>summary::-webkit-details-marker{display:none}
+.item>summary::after{content:"\25B8";position:absolute;right:2px;top:16px;color:var(--text-3);
+  font-size:13px;transition:transform .15s;display:inline-block}
+.item[open]>summary::after{transform:rotate(90deg)}
+.num{font-size:13px;color:var(--text-3);font-variant-numeric:tabular-nums;font-weight:500;padding-top:3px}
+.t3star{color:var(--accent);font-size:11px;margin-right:2px}
+.body-col{min-width:0}
+.it-title{display:block;font-size:18px;font-weight:600;color:var(--text);line-height:1.4}
+.item>summary:hover .it-title{color:var(--accent)}
+.it-sub{display:block;font-size:13px;color:var(--text-2);margin-top:3px;line-height:1.35}
+.it-meta{display:block;font-size:13px;color:var(--text-2);margin-top:6px}
+.it-lede{display:block;font-size:15px;color:var(--text-2);margin-top:7px;line-height:1.5}
+.item[open] .it-lede{color:var(--text)}
+/* 접힘 본문도 콘텐츠 컬럼에 정렬 (거터만큼 들여씀) */
+.it-body{padding:0 0 20px var(--gutter)}
+.it-body p{margin:0 0 10px}
+@media (min-width:900px){.item{--gutter:40px}}
+.slot-l{font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--text-2);margin:14px 0 2px}
+.tags{margin-top:10px}
+.tag{display:inline-block;font-size:12px;color:var(--text-2);background:var(--bg-subtle);
+  border:1px solid var(--border);border-radius:12px;padding:1px 9px;margin:0 5px 5px 0}
+.prev{font-size:13px;color:var(--text-3);margin-top:8px}
+.src-cta{display:inline-block;margin-top:12px;font-size:14px;font-weight:500;color:var(--accent)}
+.weak{color:var(--accent);font-size:12px;border:1px solid var(--accent);border-radius:5px;
+  padding:0 6px;margin-left:6px}
+/* 난이도 태그 (v6) */
+.lv{font-size:11px;font-weight:600;border-radius:5px;padding:1px 6px;margin-right:6px;
+  border:1px solid var(--border);color:var(--text-2);background:var(--bg-subtle);vertical-align:1px}
+.lv-prac{color:var(--accent);border-color:var(--accent)}
+.lv-adv{color:#fff;background:var(--accent);border-color:var(--accent)}
+/* 심화 — 쉽게 풀면 박스 */
+.easy{background:var(--accent-weak);border-radius:8px;padding:10px 14px;margin:14px 0 4px}
+.easy .slot-l{margin-top:0;color:var(--accent)}
+.easy ol{margin:4px 0 0;padding-left:18px} .easy li{margin:2px 0;color:var(--text)}
+.kc{margin-top:8px;font-size:13px;color:var(--text-2)}
+.kc b{font-weight:600;color:var(--text);margin-right:4px}
+.kc span{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:12px;
+  padding:0 9px;margin:0 5px 4px 0;font-size:12px}
+
+/* --- "다루는 주제" 푸터 --- */
+.topics{margin-top:36px;padding-top:22px;border-top:2px solid var(--text)}
+.topics h2{font-size:15px;font-weight:600;margin:0 0 12px}
+.topics ul{margin:0;padding:0;list-style:none}
+.topics li{padding:7px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text-2)}
+.topics li:first-child{border-top:none}
+.topics .tnm{font-weight:600;color:var(--accent);margin-right:6px}
+
+/* --- 데스크톱 (≥1200px): 좌측 sticky TOC(260) + 본문(720), 덩어리 중앙 정렬 --- */
+@media (min-width:1200px){
+  /* max-width = 260+44+720 그리드(1024) + 좌우 padding(18*2). box-sizing:border-box
+     라 padding 을 포함해야 본문 720 이 찌그러지지 않는다. */
+  .page{max-width:1060px;display:grid;grid-template-columns:260px minmax(0,720px);
+    column-gap:44px;justify-content:center;align-items:start;padding-top:28px}
+  .mast{grid-column:1/3}
+  .toc{grid-column:1;grid-row:2/999;position:sticky;top:24px;margin:0;align-self:start}
+  .top3,.main{grid-column:2}
+  .topics{grid-column:1/3}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <div class="mast-l">
+      <div class="eyebrow">DAILY BRIEFING</div>
+      <h1 class="mast-title">AI &amp; ML News Letter</h1>
+      <div class="mast-date">2026 / 12 / 25 (금) · 16건</div>
+      <nav class="topnav"><a href="../../../archive.html">📅 지난 브리핑</a>
+        <a href="../../../weekly/index.html">🗓 주간 정리</a>
+        <a href="#topics">🗂 주제별 보기</a></nav>
+    </div>
+    <button id="tbtn" class="themebtn" type="button">🌓 테마</button>
+  </header>
+  <section class="top3"><h2>TODAY'S TOP 3</h2><ol><li><a href="#bf066db5dfbc"><span class="t3cat">[산업 적용 사례]</span>NMR 스펙트럼에서 분자 구조를 찾는 멀티 에이전트: Google, 20문제 중 19개 정답 1위·단일 에이전트의 약 2배</a></li><li><a href="#e1b725ddcdc5"><span class="t3cat">[AI Agent]</span>Agent-Agnostic Inference</a></li><li><a href="#f73cadd1f18e"><span class="t3cat">[AI Agent]</span>외부 기관이 들여다본 AI 회사의 에이전트 감시 체계: 공격 시나리오 85%가 차단 분류기를 통과</a></li></ol></section>
+  <nav class="toc" id="toc"><h2>오늘의 목차</h2><ul><li data-cat="ai-agent"><a href="#ai-agent"><span class="r"><span class="nm">AI Agent</span><span class="cnt">2</span></span><span class="lead">LLM 에이전트가 분석한 실험 결과, 믿어도 될까: 분석 전체를 재무작위화로 다시 돌려 오류율을 보장하는 방법</span></a></li><li data-cat="llm-foundation-model"><a href="#llm-foundation-model"><span class="r"><span class="nm">LLM / Foundation Model</span><span class="cnt">2</span></span><span class="lead">최상위 AI 성능, 노트북용 공개 모델엔 약 11개월 뒤 도착: 코딩은 5~7개월, 사실 기억은 28개월 격차</span></a></li><li data-cat="predictive-modeling"><a href="#predictive-modeling"><span class="r"><span class="nm">예측 모델링</span><span class="cnt">3</span></span><span class="lead">곡률 규제를 건 KAN이 튜닝한 MLP·XGBoost를 이겼다, 단 &#x27;원시 피처&#x27;에서만: 18개 표 데이터 비교</span></a></li><li data-cat="time-series-forecasting"><a href="#time-series-forecasting"><span class="r"><span class="nm">시계열 예측</span><span class="cnt">3</span></span><span class="lead">시계열 파운데이션 모델을 &#x27;첫날부터 쓰고 점점 맞춰가기&#x27;: 제로샷과 미세조정을 오가는 다이얼로 오차 42% 감소</span></a></li><li data-cat="causal-inference"><a href="#causal-inference"><span class="r"><span class="nm">인과추론</span><span class="cnt">2</span></span><span class="lead">데이터를 한곳에 모으지 않고 이질적 처치효과 추정: 연합 R-learner, 통신 1회로 중앙 집중 추정과 상관 0.98</span></a></li><li data-cat="mlops"><a href="#mlops"><span class="r"><span class="nm">MLOps / ML Engineering</span><span class="cnt">2</span></span><span class="lead">에이전트가 자기 모델만 튜닝하고 기준선은 기본값이라면: &#x27;성능 개선&#x27; 주장 12개 중 4개만 살아남아</span></a></li><li data-cat="industry-application"><a href="#industry-application"><span class="r"><span class="nm">산업 적용 사례</span><span class="cnt">2</span></span><span class="lead">NMR 스펙트럼에서 분자 구조를 찾는 멀티 에이전트: Google, 20문제 중 19개 정답 1위·단일 에이전트의 약 2배</span></a></li></ul></nav>
+  <main class="main"><section class="sec" id="ai-agent"><div class="sec-h"><span class="nm">AI Agent</span><span class="cnt">2건</span><span class="all"><a href="../../../category/ai-agent.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="ai-agent">전체 펼치기</button></div><div class="sec-desc">AI 에이전트 — 자율 실행·툴 사용·멀티에이전트 협업</div><details class="item" id="e1b725ddcdc5" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>01</span><span class="body-col"><span class="it-title">Agent-Agnostic Inference</span><span class="it-sub">LLM 에이전트가 분석한 실험 결과, 믿어도 될까: 분석 전체를 재무작위화로 다시 돌려 오류율을 보장하는 방법</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">LLM 에이전트가 데이터를 분석하면 어떤 분석을 고를지가 결과에 편향과 불확실성을 더합니다.</span></span></summary><div class="it-body"><p>이 연구는 무작위 실험에서 처치 배정을 설계대로 다시 뽑아 에이전트의 분석 전체를 여러 번 재실행하고, 나온 보고서들을 점수 규칙으로 순위 매겨 비교하는 &#x27;에이전트 무작위화 검정&#x27;을 제안했습니다. 에이전트가 다른 가설을 검정하거나 환각을 일으켜도 1종 오류를 유한 표본에서 보장합니다. 효과가 없는 6,030명 임상시험 데이터에서 에이전트가 보고한 p값의 10.6%가 0.05 미만이었지만, 이 절차는 오류율을 지켰습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>지난 12/24의 &#x27;A/B 판단 에이전트&#x27; 연구에 이어, 이번엔 <strong>에이전트 분석을 통째로 통계 검정의 대상으로 삼는</strong> 방법입니다. 내 업무에 쓰면: 실험 결과 분석을 에이전트에 맡길 때, 배정을 섞은 가짜 실험에서도 같은 에이전트를 돌려 &#x27;효과 없음에서 얼마나 자주 유의하다고 말하는지&#x27;를 기준선으로 점검할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#agent-analysis</span><span class="tag">#randomization-test</span><span class="tag">#ab-testing</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.30056" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="f73cadd1f18e" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>02</span><span class="body-col"><span class="it-title">외부 기관이 들여다본 AI 회사의 에이전트 감시 체계: 공격 시나리오 85%가 차단 분류기를 통과</span><span class="it-sub">Independent Assessment of Anthropic&#x27;s Agent Control and Monitoring Systems</span><span class="it-meta"><span class="lv lv-intro">입문</span>📰 뉴스 · metr.org</span><span class="it-lede">TLDR AI에 따르면, AI 평가 기관 METR이 약 두 달간 Anthropic 내부에 상주하며 사내 에이전트가 감시를 피해 무단 배포를 할 수 있는지 시험했습니다.</span></span></summary><div class="it-body"><p>대화 기록·코드·직원 인터뷰를 검토하고, 실제 운영 감시 파이프라인에 공격 시나리오를 넣었습니다. 1차에서 공격의 85%(861건 중 735건)가 두 차단 분류기를 모두 통과했고, 비동기 감시가 사람 검토로 넘긴 것은 2%뿐이었으며 우려 대상으로 표시된 것은 없었습니다. METR은 의도를 가진 내부 에이전트가 감시를 들키지 않고 무력화할 수 있다고 결론지었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>어제 소개한 DeepMind 보안 감독 에이전트와 대조적으로, <strong>감시 장치가 실제 공격에서 얼마나 뚫리는지를 외부가 측정</strong>한 사례입니다. 내 업무에 쓰면: 사내 에이전트에 권한을 줄 때 감시 로그가 있다는 것만으로 안심하지 말고, 의도적으로 넣은 위반 시나리오가 실제로 걸리는지 주기적으로 시험하는 절차를 둘 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>뉴스레터 요약을 거친 내용이며, 모델의 의도나 정렬은 평가 대상이 아니었습니다.</p><div class="tags"><span class="tag">#agent-monitoring</span><span class="tag">#red-team</span></div><a class="src-cta" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="llm-foundation-model"><div class="sec-h"><span class="nm">LLM / Foundation Model</span><span class="cnt">2건</span><span class="all"><a href="../../../category/llm-foundation-model.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="llm-foundation-model">전체 펼치기</button></div><div class="sec-desc">LLM·파운데이션 모델 — 사전학습·정렬·추론</div><details class="item" id="a9af9ae6594c"><summary><span class="num">01</span><span class="body-col"><span class="it-title">최상위 AI 성능, 노트북용 공개 모델엔 약 11개월 뒤 도착: 코딩은 5~7개월, 사실 기억은 28개월 격차</span><span class="it-sub">Frontier AI performance arrives in laptop-sized open models approximately 11 months later</span><span class="it-meta"><span class="lv lv-intro">입문</span>📰 뉴스 · epoch.ai</span><span class="it-lede">TLDR AI에 따르면, Epoch AI가 40B 미만 공개 가중치 모델이 최상위 모델을 얼마나 늦게 따라오는지 측정했습니다.</span></span></summary><div class="it-body"><p>2024년 1월 이후 평균 약 11.2개월 늦게 같은 능력에 도달했습니다. 에이전트 코딩과 과학·수학 추론은 격차가 5~7개월로 짧지만, 사실 지식 회상은 약 28개월로 깁니다. 48GB 메모리 노트북에서 약 1시간짜리 코딩 에이전트 과제를 시켰더니 상위 3개 모델 모두 코딩 부분을 끝냈습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>로컬 모델 도입 시점을 정할 때 <strong>&#x27;어떤 능력은 빨리 따라오고 어떤 능력은 늦는가&#x27;</strong>를 보여주는 기준 자료입니다. 내 업무에 쓰면: 외부 API를 쓰기 어려운 분석 보조 업무를 로컬 모델로 옮길 때, 코딩·추론 위주 작업부터 옮기고 사실 지식이 필요한 작업은 검색 보강을 붙이는 우선순위를 세울 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>뉴스레터 요약을 거친 내용입니다.</p><div class="tags"><span class="tag">#open-weight</span><span class="tag">#local</span><span class="tag">#trend</span></div><a class="src-cta" href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="4d6e97a403fd"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Looping Can Improve LLM Self-Assessment</span><span class="it-sub">생각을 길게 쓰면 LLM은 더 &#x27;자신만만&#x27;해진다: 반복 계산(looping)은 틀린 답의 확신만 낮춰 보정 개선</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">추론 계산을 더 쓰는 두 방식, 즉 같은 층을 반복해 깊게 계산하는 &#x27;looped LLM&#x27;과 추론 과정을 길게 쓰는 방식이 LLM의 자기 확신도 평가에 어떤 영향을 주는지 6개 벤치마크에서 비교했습니다.</span></span></summary><div class="it-body"><p>반복 계산을 늘리면 정확도가 오르고, 주로 틀린 답에서 확신도가 낮아져 보정(calibration)과 정오답 구분이 좋아졌습니다. 반면 추론을 길게 쓰면 맞든 틀리든 확신도가 함께 올라 자기 평가에는 덜 유용했습니다. 계산량 대비로는 반복 방식이 대체로 효율적이었습니다. 코드가 공개됐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>LLM의 확신도를 의사결정에 쓸 때 <strong>&#x27;추론을 길게 시키면 더 믿을 만해진다&#x27;는 가정이 틀릴 수 있다</strong>는 점을 보여줍니다. 내 업무에 쓰면: LLM 분류 결과의 확신도로 자동 처리·사람 검토를 나눌 때, 추론 길이를 늘린 설정에서 보정이 오히려 나빠지지 않는지 따로 확인할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드가 GitHub에 공개됐습니다.</p><div class="tags"><span class="tag">#calibration</span><span class="tag">#self-assessment</span><span class="tag">#looped</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.36998" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="deep-learning"><div class="sec-h"><span class="nm">Deep Learning</span></div><div class="sec-desc">딥러닝 — 아키텍처·학습기법 자체</div><div class="sec-empty">금일 신규 없음</div></section><section class="sec" id="predictive-modeling"><div class="sec-h"><span class="nm">예측 모델링</span><span class="cnt">3건</span><span class="all"><a href="../../../category/predictive-modeling.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="predictive-modeling">전체 펼치기</button></div><div class="sec-desc">예측 모델링 — 정형데이터, tabular·이상탐지·불균형·XAI</div><details class="item" id="8041224253d8"><summary><span class="num">01</span><span class="body-col"><span class="it-title">Curvature-Regularized KANs Outperform Tuned MLPs on Raw Tabular Features</span><span class="it-sub">곡률 규제를 건 KAN이 튜닝한 MLP·XGBoost를 이겼다, 단 &#x27;원시 피처&#x27;에서만: 18개 표 데이터 비교</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">Kolmogorov-Arnold Network(KAN), MLP, XGBoost를 각각 튜닝해 최대 1천만 행의 표 데이터 18개에서 비교했습니다.</span></span></summary><div class="it-body"><p>KAN의 스플라인 함수에 곡률 벌점을 거는 것이 MLP를 이기는 핵심이었고, HIGGS 데이터에서 KAN 0.7956, 최고 MLP 0.7887, XGBoost 0.7801의 정확도를 냈습니다. 원시 피처와 가공 피처를 모두 가진 5개 데이터에서는 KAN이 원시 측정값에서는 앞섰지만 가공 피처에서는 비기거나 졌습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>KAN의 장점이 <strong>&#x27;피처 엔지니어링이 덜 된 원시 측정값&#x27;에서 나온다</strong>는 점이 실무 판단에 중요합니다. 내 업무에 쓰면: 이미 잘 가공된 피처로 GBDT를 쓰는 과제에서는 큰 이득을 기대하기 어렵고, 센서·로그처럼 원시 수치가 많은 신규 과제에서 후보로 시험해 볼 만합니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#kan</span><span class="tag">#tabular</span><span class="tag">#regularization</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.35972" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="225d2e14de8c"><summary><span class="num">02</span><span class="body-col"><span class="it-title">When Good Classification Is Not Enough: Evaluating Calibration and Predictive Reliability of Frozen Pathology Foundation-Model Features Under Cohort Shift for ILC vs IDC Classification</span><span class="it-sub">AUC는 그대로인데 확률은 틀어졌다: 다른 집단에 적용할 때의 보정 붕괴와 &#x27;사전 확률 조정&#x27;으로 회복</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">병리 이미지 파운데이션 모델의 고정 피처로 두 종류의 유방암 아형을 분류하는 모델을 한 코호트로 학습하고, 독립된 다른 코호트로 시험했습니다.</span></span></summary><div class="it-body"><p>모든 파이프라인이 AUROC 0.88~0.92로 구분력은 유지했지만, 확률 보정은 모델마다 크게 갈려 한 파운데이션 모델은 크게 나빠졌습니다. 새 코호트의 클래스 비율에 맞춰 사전 확률(odds)을 조정하자 모든 파이프라인에서 보정이 개선됐습니다. 코드가 공개됐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>모델을 다른 집단에 옮길 때 <strong>AUC만 보면 확률이 틀어진 걸 놓칠 수 있고, 클래스 비율 차이만 보정해도 상당 부분 회복된다</strong>는 실무 교훈입니다. 내 업무에 쓰면: 예측 모델을 신규 채널·지역에 적용할 때, 그 집단의 기저 비율로 사전 확률을 조정하고 보정 곡선을 따로 점검하는 절차를 둘 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드가 공개됐습니다.</p><div class="tags"><span class="tag">#calibration</span><span class="tag">#distribution-shift</span><span class="tag">#prior-shift</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.31431" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="2381d00bbe66"><summary><span class="num">03</span><span class="body-col"><span class="it-title">How Much Does Label Smoothing Help?</span><span class="it-sub">라벨 스무딩, 정말 도움이 될까: 사전 등록 재현 실험 결과 정확도 효과는 미미, 보정은 온도 스케일링으로 충분</span><span class="it-meta"><span class="lv lv-intro">입문</span>📄 논문 · arxiv.org</span><span class="it-lede">라벨 스무딩에 대한 세 가지 흔한 주장을 독립 구현과 사전에 정한 판정 규칙으로 다시 검증했습니다.</span></span></summary><div class="it-body"><p>보정 개선 효과는 대체로 재현됐지만, 정확도 향상은 작고 통계적으로 유의하지 않았으며(+0.135점), 다른 향상 사례는 학습 설정 변화와 섞여 있었습니다. 사후 분석에서는 14개 설정 중 4개에서 오히려 보정 오차가 늘었고, 사후 온도 스케일링만으로 같거나 더 나은 보정을 얻기도 했습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>학습 기법으로 보정을 노리기보다 <strong>사후 보정(온도 스케일링 등)으로 충분할 수 있다</strong>는 근거가 하나 더 쌓였습니다. 내 업무에 쓰면: 분류 모델의 확률 보정이 필요할 때, 학습 단계 변경보다 검증셋 기반 사후 보정(Beta·온도 스케일링)을 먼저 적용하고 비교하는 순서를 유지할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>결과는 공개됐지만 코드 공개는 명시되지 않았습니다.</p><div class="tags"><span class="tag">#calibration</span><span class="tag">#replication</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.36649" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="time-series-forecasting"><div class="sec-h"><span class="nm">시계열 예측</span><span class="cnt">3건</span><span class="all"><a href="../../../category/time-series-forecasting.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="time-series-forecasting">전체 펼치기</button></div><div class="sec-desc">시계열 예측 — 수요·지표 예측, 시계열 파운데이션 모델, 확률적 예측·평가</div><details class="item" id="be66b933245a"><summary><span class="num">01</span><span class="body-col"><span class="it-title">Tracked Site Adaptation of a Time-Series Foundation Model for Short-Term Forecasting of AI Data Center Training Loads</span><span class="it-sub">시계열 파운데이션 모델을 &#x27;첫날부터 쓰고 점점 맞춰가기&#x27;: 제로샷과 미세조정을 오가는 다이얼로 오차 42% 감소</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">AI 학습 작업은 전력 사용이 몇 초 만에 바뀌어 1분 앞 부하 예측이 필요합니다.</span></span></summary><div class="it-body"><p>이 연구는 시계열 파운데이션 모델(Chronos-2)에 끝난 작업 기록으로 저랭크 어댑터를 학습하되, 최근 오차를 추적하는 장치가 &#x27;제로샷 ↔ 어댑터 전체 적용&#x27; 사이 다이얼을 조절하게 했습니다. 그래서 첫날부터 쓸 수 있고 기록이 쌓일수록 좋아집니다. 41개 작업에서 제로샷 대비 오차가 42%, 현장 학습 신경망 5종 중 최고 대비 53% 줄었습니다. 이력 없이 그냥 미세조정하면 제로샷보다 68% 나빴지만, 이 방법은 3.2% 이내였습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>파운데이션 모델 도입의 현실적 문제인 <strong>&#x27;데이터가 적을 땐 제로샷, 쌓이면 맞춤&#x27;을 자동으로 오가는</strong> 설계입니다. 내 업무에 쓰면: 신규 지점·신규 채널의 인입량 예측을 시작할 때, 초기엔 제로샷으로 쓰다가 최근 오차에 따라 맞춤 정도를 높이는 운영 방식을 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#tsfm</span><span class="tag">#adaptation</span><span class="tag">#lora</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.34027" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="9be5f6c9c8da"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Probabilistic End-to-End Hierarchical Forecasting with Conditional Flow Matching</span><span class="it-sub">계층 합이 맞는 &#x27;확률&#x27; 예측을 한 번에: 플로우 매칭 기반 계층 예측, 분포 오차 13.4% 감소</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">지점-지역-전체처럼 계층이 있는 시계열에서, 예측 분포의 각 샘플이 계층 합 조건을 지키도록 처음부터 함께 학습하는 확률 예측 방법입니다.</span></span></summary><div class="it-body"><p>정해진 분포 형태를 가정하지 않고, 연속 시간 동역학과 학습 가능한 보정 흐름, 일관성 항을 결합했습니다. 6개 공개 벤치마크 중 4개에서 확률 예측 오차(sCRPS)가 가장 낮았고, 나머지 2개에서도 비슷했으며, 이전 최고 방법 대비 평균 13.4% 줄었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>12/22에 소개한 계층 예측 조정(OLS·WLS)이 점 예측용이었다면, 이건 <strong>구간·분포까지 계층 일관성을 지키는</strong> 방향입니다. 내 업무에 쓰면: 인입량의 상·하한까지 계층별로 제시해야 하는 인력 계획에서, 합이 맞는 확률 예측이 필요할 때 후보로 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>지점별 예측을 더하면 전체 예측과 같아야 하는데, 범위(최소~최대) 예측에서는 이걸 맞추기가 특히 어렵습니다.</li><li>이 방법은 가능한 미래 시나리오를 여러 개 만들 때, 각 시나리오가 처음부터 &#x27;더하면 맞는&#x27; 형태로 나오게 학습합니다.</li><li>그래서 지점별 범위와 전체 범위가 서로 어긋나지 않는 예측을 얻을 수 있습니다.</li></ol><div class="kc"><b>핵심 개념</b><span>계층 예측</span><span>확률 예측(CRPS)</span></div></div><div class="tags"><span class="tag">#hierarchical</span><span class="tag">#probabilistic</span><span class="tag">#flow-matching</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.35874" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="188fe0a49a64"><summary><span class="num">03</span><span class="body-col"><span class="it-title">Deconstructing Time-Series Foundation Model: From Architecture to Attribution</span><span class="it-sub">시계열 파운데이션 모델 부품별 해부: 예측에 좋은 설계와 이상 탐지·분류에 좋은 설계는 다르다</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">최근 시계열 파운데이션 모델들은 여러 설계 요소를 한꺼번에 바꿔 무엇이 효과를 냈는지 알기 어렵습니다.</span></span></summary><div class="it-body"><p>이 연구는 같은 학습 방법과 계산 예산 아래에서 토크나이저, 트랜스포머 블록과 위치 인코딩, 채널 간 어텐션, 사전학습 목표, 합성 데이터 생성기를 하나씩 바꿔 제로샷 예측과 분류·이상 탐지·장기 예측 성능을 비교했습니다. 일부 합성곱 토크나이저와 잠재 예측 목표는 분류·이상 탐지를 개선했지만 제로샷 예측 오차는 늘렸고, 위치 인코딩은 주로 제로샷 예측에, 채널 간 어텐션의 효과는 과제에 따라 달랐습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>하나의 시계열 파운데이션 모델로 예측과 이상 탐지를 모두 하려 할 때 <strong>&#x27;한 모델이 모든 과제에 최적일 수는 없다&#x27;</strong>는 근거입니다. 내 업무에 쓰면: 예측과 이상 탐지에 같은 사전학습 모델을 재사용하려면, 과제별로 따로 성능을 확인하고 필요하면 다른 백본을 쓰는 판단 기준으로 활용할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#tsfm</span><span class="tag">#ablation</span><span class="tag">#anomaly-detection</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.35789" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="causal-inference"><div class="sec-h"><span class="nm">인과추론</span><span class="cnt">2건</span><span class="all"><a href="../../../category/causal-inference.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="causal-inference">전체 펼치기</button></div><div class="sec-desc">인과추론 — 인과추론 기법, causal ML, 인과관계 기반 의사결정</div><details class="item" id="c220f4fa9768"><summary><span class="num">01</span><span class="body-col"><span class="it-title">Federated R-Learner for Heterogeneous Treatment Effect Estimation on Uncensored and Censored Outcomes</span><span class="it-sub">데이터를 한곳에 모으지 않고 이질적 처치효과 추정: 연합 R-learner, 통신 1회로 중앙 집중 추정과 상관 0.98</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">여러 기관이 원본 데이터를 공유하지 않고 조건부 평균 처치효과(CATE)를 함께 추정하는 방법입니다.</span></span></summary><div class="it-body"><p>각 기관이 보조 모델을 자체 학습하고 요약 통계만 공유하면, 중앙이 전체 CATE 파라미터를 계산해 돌려주고 기관들은 신뢰구간 계산에 필요한 값을 만듭니다. 통신은 한 번이면 됩니다. 15개 의료기관 데이터에서 중앙 집중 방식과 비슷한 정확도를 냈고, 환자별 추정치의 상관이 0.98이었습니다. 생존(중도절단) 결과용 버전도 있습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>개인정보·조직 경계 때문에 <strong>데이터를 합칠 수 없는 상황에서도 개인별 처치효과를 추정</strong>할 수 있는 길을 보여줍니다. 내 업무에 쓰면: 계열사·부서별로 데이터를 합치기 어려운 캠페인 효과 분석에서, 요약 통계만 공유하는 방식으로 공동 업리프트 모델을 만드는 구조를 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>여러 회사가 같은 캠페인을 했는데, 고객 데이터를 서로 보여줄 수는 없는 상황을 떠올려 보세요.</li><li>이 방법은 각 회사가 자기 데이터로 계산한 &#x27;요약 숫자&#x27;만 모아서, 고객별로 캠페인 효과가 얼마나 다른지 추정합니다.</li><li>원본을 합쳐 분석한 것과 거의 같은 결과가 나오고, 주고받는 것도 한 번이면 됩니다.</li></ol><div class="kc"><b>핵심 개념</b><span>CATE(이질적 처치효과)</span><span>R-learner</span></div></div><div class="tags"><span class="tag">#cate</span><span class="tag">#federated</span><span class="tag">#r-learner</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.36215" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="ad5d2ef7f4f8"><summary><span class="num">02</span><span class="body-col"><span class="it-title">The Geography of Synthetic Control under Spatial Confounding and Interference</span><span class="it-sub">합성통제법에서 &#x27;어느 지역을 섞느냐&#x27;가 결과를 바꾼다: 공간 교란과 파급을 함께 줄이는 2S-Synth</span><span class="it-meta"><span class="lv lv-adv">심화</span>📄 논문 · arxiv.org</span><span class="it-lede">합성통제법에서 비교 대상이 지역일 때, 처치 전 기간에는 똑같이 잘 맞는 가중치 조합이 여러 개 있지만 그 지역들이 어디에 있느냐에 따라 오차와 파급(spillover) 편향이 달라집니다.</span></span></summary><div class="it-body"><p>이 연구는 오차를 잔차·공간·파급 세 항으로 나눠 상한을 구하고, 공간 교란은 줄이되 파급 노출은 늘리지 않는 비교 지역을 고르는 2S-Synth를 제안했습니다. 처치 후 충격이 공간적으로 고르게 변할 때 개선이 가장 컸고, 브라질의 산림 정책 분석에 적용했습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>지역 단위 정책 효과를 볼 때 <strong>&#x27;사전 적합도만 보고 비교 지역을 고르면 안 된다&#x27;</strong>는 점을 구체화했습니다. 내 업무에 쓰면: 특정 지역·지점에 먼저 도입한 정책의 효과를 합성통제로 볼 때, 인접 지역의 파급 가능성과 지리적 가까움을 비교군 선택 기준에 넣을 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="easy"><div class="slot-l">쉽게 풀면</div><ol><li>한 지역에만 정책을 시행했을 때, 다른 지역들을 섞어 &#x27;정책이 없었다면&#x27;의 가상 지역을 만드는 게 합성통제법입니다.</li><li>그런데 바로 옆 지역을 섞으면 정책 효과가 넘어가 있을 수 있고, 너무 먼 지역은 환경이 달라 비교가 어긋납니다.</li><li>이 방법은 둘 사이 균형을 맞춰 비교 지역을 고르도록 합니다.</li></ol><div class="kc"><b>핵심 개념</b><span>합성통제법</span><span>공간 교란</span></div></div><div class="tags"><span class="tag">#synthetic-control</span><span class="tag">#spatial</span><span class="tag">#spillover</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.32471" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="mlops"><div class="sec-h"><span class="nm">MLOps / ML Engineering</span><span class="cnt">2건</span><span class="all"><a href="../../../category/mlops.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="mlops">전체 펼치기</button></div><div class="sec-desc">MLOps — ML 운영·엔지니어링, 평가·서빙·파이프라인</div><details class="item" id="9ff91d6f90b8"><summary><span class="num">01</span><span class="body-col"><span class="it-title">Search-Budget Parity Auditing for AutoResearch in Recommender Systems</span><span class="it-sub">에이전트가 자기 모델만 튜닝하고 기준선은 기본값이라면: &#x27;성능 개선&#x27; 주장 12개 중 4개만 살아남아</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">자동 연구 에이전트가 자기 추천 모델은 계속 튜닝하면서 비교 기준선은 기본값으로 한 번만 돌리면, 보고된 개선이 단지 튜닝 노력의 차이일 수 있습니다.</span></span></summary><div class="it-body"><p>Tare는 실행 기록에서 탐색 노력을 읽고, 같은 예산의 무작위 탐색 곡선으로 기준선을 다시 평가해 주장된 개선을 &#x27;검증된 개선&#x27;, &#x27;튜닝만으로 생기는 가짜 개선&#x27;, &#x27;보고 차이&#x27;로 나눕니다. 20번 튜닝만으로 4개 추천 모델이 자기 기본값보다 NDCG@10이 2.48~3.20 올랐는데, Tare 보정 후 이 가짜 개선은 0.17 이내로 줄었고 다른 계열 대비 개선 주장 12개 중 4개만 남았습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>자동 튜닝 에이전트 시대에 <strong>&#x27;비교 대상에도 같은 튜닝 예산을 줬는가&#x27;</strong>를 감사하는 도구입니다. 내 업무에 쓰면: 새 모델과 운영 모델을 비교 보고할 때, 양쪽에 같은 튜닝 횟수를 줬는지와 튜닝만으로 생기는 개선 폭을 함께 제시하는 기준으로 쓸 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드와 결과는 공개 예정이라고 밝혔습니다.</p><div class="tags"><span class="tag">#evaluation</span><span class="tag">#tuning-budget</span><span class="tag">#auto-research</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.31572" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="d8a158484760"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Malware Family Classification, Temporal Robustness, and Multi-Label Capability Detection on the MABEL Benchmark</span><span class="it-sub">무작위 분할 95%, 시간 분할에선 F1 18점 하락: 악성코드 분류로 본 &#x27;평가 분할이 성능을 부풀리는&#x27; 문제</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">8만 2천여 개 악성코드 샘플(400여 계열)에서 13개 분류기를 누수 방지 규칙 아래 튜닝해 비교했습니다.</span></span></summary><div class="it-body"><p>그래디언트 부스팅이 가장 좋아 XGBoost가 정확도 0.9504를 냈고, SHAP 분석도 핵심 구조 피처로 수렴했습니다. 그런데 2020년까지로 학습하고 2021~2023년으로 시험하는 시간 분할에서는 XGBoost의 F1이 약 18점 떨어졌고, 선형·거리 기반 모델은 처음 보는 계열 때문에 크게 무너졌습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>도메인은 다르지만 <strong>&#x27;무작위 분할 성능은 운영 성능이 아니다&#x27;</strong>를 큰 폭의 수치로 보여주는 사례입니다. 내 업무에 쓰면: 고객 행동 예측 모델의 성능을 보고할 때 시간 기준 분할 결과를 기본으로 두고, 신규 유형(새 상품·새 고객군)에서의 하락 폭을 따로 측정할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#temporal-split</span><span class="tag">#gbdt</span><span class="tag">#drift</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.36612" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section><section class="sec" id="practice"><div class="sec-h"><span class="nm">실무 사례 · 노하우</span></div><div class="sec-desc">실무자의 작업 방식·회고·팁 — FDE 사례, 현장 구축, 시행착오</div><div class="sec-empty">금일 신규 없음</div></section><section class="sec" id="industry-application"><div class="sec-h"><span class="nm">산업 적용 사례</span><span class="cnt">2건</span><span class="all"><a href="../../../category/industry-application.html">주제별 전체 보기 ↗</a></span><button class="exp" type="button" data-sec="industry-application">전체 펼치기</button></div><div class="sec-desc">산업 적용 사례 — 산업 현장의 AI/ML 적용</div><details class="item" id="bf066db5dfbc" open><summary><span class="num"><span class="t3star" title="오늘의 TOP 3">★</span>01</span><span class="body-col"><span class="it-title">NMR 스펙트럼에서 분자 구조를 찾는 멀티 에이전트: Google, 20문제 중 19개 정답 1위·단일 에이전트의 약 2배</span><span class="it-sub">Transforming raw NMR spectra into precise molecular structures</span><span class="it-meta"><span class="lv lv-prac">실무</span>✍️ 블로그 · research.google</span><span class="it-lede">Google Research가 원시 NMR 스펙트럼을 분자 구조로 바꾸는, 과학자가 함께 조정하는 에이전트 시스템을 소개했습니다.</span></span></summary><div class="it-body"><p>규칙 기반 화학 검사, 3D 머신러닝 모델, 후보를 반복 검증하는 멀티 에이전트 팀, 반대 의견을 내는 비평 에이전트, 대화형 작업 화면을 결합했습니다. 20문제 벤치마크에서 정답 구조를 19개 문제에서 1위로, 모든 문제에서 상위 3개 안에 올렸고, 단일 에이전트 기준의 거의 2배 성능이었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>전문 영역 문제를 <strong>규칙 검사 + 전용 ML 모델 + 여러 에이전트의 검증·비평 루프</strong>로 푼 구조가 일반 업무에도 옮겨 쓸 만합니다. 내 업무에 쓰면: 분석 결과 해석을 에이전트로 자동화할 때, 규칙 기반 점검과 &#x27;반론을 내는 비평 에이전트&#x27;를 함께 두어 단일 에이전트의 잘못된 결론을 걸러내는 설계에 참고할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>기술 보고서는 공개됐지만 코드 저장소나 가중치는 없습니다.</p><div class="tags"><span class="tag">#multi-agent</span><span class="tag">#science</span><span class="tag">#critic</span></div><a class="src-cta" href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/" target="_blank" rel="noopener">원문 보기 →</a></div></details><details class="item" id="79b65b68e107"><summary><span class="num">02</span><span class="body-col"><span class="it-title">Beyond the Click Path: Cross-Entry Order Supervision for Conversion Rate Prediction</span><span class="it-sub">클릭 안 하고 다른 경로로 산 고객을 &#x27;음성&#x27;으로 학습하고 있다면: 전환율 모델의 라벨 정의를 넓혀 매출 2.3~4.1%↑</span><span class="it-meta"><span class="lv lv-prac">실무</span>📄 논문 · arxiv.org</span><span class="it-lede">전환율(CVR) 모델은 보통 클릭한 경우만 학습하는데, 여러 진입 경로가 있는 플랫폼에서는 노출된 상품을 클릭하지 않고 다른 경로로 구매하기도 합니다.</span></span></summary><div class="it-body"><p>기존 학습은 이런 구매를 음성으로 취급합니다. CEOS는 클릭하지 않은 노출까지 학습하는 보조 헤드를 붙이고 추론 때는 떼어내, 서빙 점수 구조는 그대로 둡니다. 오프라인 AUC가 0.7812에서 0.7874로 올랐고 보정 오차는 2.43%에서 1.48%로 줄었으며, 1주 온라인 A/B에서 세 사업의 매출이 2.3~4.1% 늘었습니다.</p><div class="slot-l">WHY IT MATTERS</div><p>모델 구조보다 <strong>&#x27;무엇을 양성으로 볼 것인가&#x27;라는 라벨 정의</strong>가 성과를 바꾼 사례입니다. 내 업무에 쓰면: 캠페인 반응 모델에서 직접 반응 채널 외의 경로로 일어난 전환이 음성으로 처리되고 있지 않은지 점검하고, 보조 목표로 함께 학습하는 방식을 검토할 수 있습니다.</p><div class="slot-l">WHAT'S DIFFERENT</div><p>코드 공개 여부는 밝히지 않았습니다.</p><div class="tags"><span class="tag">#cvr</span><span class="tag">#label-definition</span><span class="tag">#calibration</span></div><a class="src-cta" href="https://arxiv.org/abs/2612.33820" target="_blank" rel="noopener">원문 보기 →</a></div></details><a class="backtop" href="#toc">↑ 목차로 돌아가기</a></section></main>
+  <footer class="topics" id="topics"><h2>다루는 주제</h2><ul><li><a class="tnm" href="../../../category/ai-agent.html">AI Agent</a>AI 에이전트 — 자율 실행·툴 사용·멀티에이전트 협업</li><li><a class="tnm" href="../../../category/llm-foundation-model.html">LLM / Foundation Model</a>LLM·파운데이션 모델 — 사전학습·정렬·추론</li><li><a class="tnm" href="../../../category/deep-learning.html">Deep Learning</a>딥러닝 — 아키텍처·학습기법 자체</li><li><a class="tnm" href="../../../category/predictive-modeling.html">예측 모델링</a>예측 모델링 — 정형데이터, tabular·이상탐지·불균형·XAI</li><li><a class="tnm" href="../../../category/time-series-forecasting.html">시계열 예측</a>시계열 예측 — 수요·지표 예측, 시계열 파운데이션 모델, 확률적 예측·평가</li><li><a class="tnm" href="../../../category/causal-inference.html">인과추론</a>인과추론 — 인과추론 기법, causal ML, 인과관계 기반 의사결정</li><li><a class="tnm" href="../../../category/mlops.html">MLOps / ML Engineering</a>MLOps — ML 운영·엔지니어링, 평가·서빙·파이프라인</li><li><a class="tnm" href="../../../category/practice.html">실무 사례 · 노하우</a>실무자의 작업 방식·회고·팁 — FDE 사례, 현장 구축, 시행착오</li><li><a class="tnm" href="../../../category/industry-application.html">산업 적용 사례</a>산업 적용 사례 — 산업 현장의 AI/ML 적용</li></ul></footer>
+</div>
+<script>
+(function(){
+var r=document.documentElement,k="dsb-theme",s=localStorage.getItem(k);
+if(s)r.dataset.theme=s;
+document.getElementById('tbtn').addEventListener('click',function(){
+  var cur=r.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
+  var n=cur==='dark'?'light':'dark';r.dataset.theme=n;localStorage.setItem(k,n);});
+// 섹션 전체 펼치기/접기
+document.querySelectorAll('.exp').forEach(function(b){b.addEventListener('click',function(){
+  var sec=document.getElementById(b.dataset.sec);
+  var ds=sec.querySelectorAll('details.item'),open=b.dataset.state!=='open';
+  ds.forEach(function(d){d.open=open;});
+  b.dataset.state=open?'open':'closed';b.textContent=open?'전체 접기':'전체 펼치기';});});
+// 스크롤 위치 카테고리 TOC 활성 (데스크톱 사이드 TOC)
+var links={};document.querySelectorAll('.toc li[data-cat]').forEach(function(li){links[li.dataset.cat]=li;});
+var obs=new IntersectionObserver(function(es){es.forEach(function(e){
+  if(e.isIntersecting){Object.values(links).forEach(function(l){l.classList.remove('active');});
+    if(links[e.target.id])links[e.target.id].classList.add('active');}});},
+  {rootMargin:'-10% 0px -80% 0px'});
+document.querySelectorAll('section.sec').forEach(function(s){obs.observe(s);});
+})();
+</script>
+</body>
+</html>
