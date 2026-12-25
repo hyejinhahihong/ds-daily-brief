@@ -114070,5 +114070,468 @@
     "source_tier": null,
     "first_seen": "2026-12-25",
     "tags": []
+  },
+  "387e9364dd0db1c04603143d385ce8da8d81ffea": {
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "agent-guardrail",
+      "policy"
+    ]
+  },
+  "9e111100457f435e5882ac8e57291359e639556b": {
+    "url": "https://arxiv.org/abs/2612.38114",
+    "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "uplift",
+      "dose-response",
+      "optimization"
+    ]
+  },
+  "6423d69bef3cc5ac967e6043c26961aee192483d": {
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "title": "Taming Reward Seeking in Inkling 2",
+    "category": "ai-agent",
+    "source_tier": 2,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "reward-hacking",
+      "agent-safety",
+      "benchmark"
+    ]
+  },
+  "de2dcb8cb32ab86d0e4aeed76ad9eba04fb8b617": {
+    "url": "https://arxiv.org/abs/2612.33675",
+    "title": "When a Network Intrusion Detector Calibrates Its Threshold on Its Own Non-Alerts",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "monitoring",
+      "threshold",
+      "feedback-loop"
+    ]
+  },
+  "52c26ce0f4baca90f19b83a0e9d9f0f1cde3edb7": {
+    "url": "https://arxiv.org/abs/2612.38057",
+    "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "xai",
+      "reproducibility",
+      "model-update"
+    ]
+  },
+  "566120e2c01526004f54f9a08d3aabbb957d1cb3": {
+    "url": "https://arxiv.org/abs/2612.37843",
+    "title": "RevLLM: Training LLMs as Judges for Web-Scale Search Relevance",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "llm-judge",
+      "relevance",
+      "curriculum"
+    ]
+  },
+  "02209ff4855b6245b8acf0b07263f6d526df28bd": {
+    "url": "https://arxiv.org/abs/2612.32186",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "category": "llm-foundation-model",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "hybrid-llm",
+      "long-context",
+      "inference"
+    ]
+  },
+  "cba4e36a9439637946b37130304715726dd17aeb": {
+    "url": "https://arxiv.org/abs/2612.39027",
+    "title": "SimGuard: Context-Aware Anomaly Filtering via Similarity-Guided Error Detection",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "anomaly-detection",
+      "false-positive",
+      "tabpfn"
+    ]
+  },
+  "e70eb4ba8384c6ed0fb0a727d29bbb70fb25420f": {
+    "url": "https://arxiv.org/abs/2612.39656",
+    "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "calibration",
+      "leave-one-out",
+      "ridge"
+    ]
+  },
+  "ae20d24edbef035f2cb651651d4b1f907b3765f6": {
+    "url": "https://arxiv.org/abs/2612.37605",
+    "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "label-noise",
+      "human-in-the-loop",
+      "data-curation"
+    ]
+  },
+  "e06d85039ae9891276c216dba17e877993586622": {
+    "url": "https://arxiv.org/abs/2612.32544",
+    "title": "Beyond the Best Available Cause: Calibrated Verification and Triage under Hypothesis-Space Inadequacy",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "root-cause-analysis",
+      "calibration",
+      "llm-reasoning"
+    ]
+  },
+  "bfe1d1b28469c195baffbe3180011c2b3e6a53d0": {
+    "url": "https://arxiv.org/abs/2612.39181",
+    "title": "Accounting for nuisance parameter uncertainty in two-stage, doubly robust, and double machine learning estimation",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "dml",
+      "variance",
+      "inference"
+    ]
+  },
+  "4a629b604c72bed497f4979324cc2eefa39b029d": {
+    "url": "https://arxiv.org/abs/2612.37766",
+    "title": "Do learned ICU treatment policies improve on a uniform rule? An evaluation of 21 analyses in two databases",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "policy-learning",
+      "personalization",
+      "aipw"
+    ]
+  },
+  "79451b6ba3321fcb7c6a7d004847669a4c309269": {
+    "url": "https://arxiv.org/abs/2612.38617",
+    "title": "Conformal Prediction for Multivariate Time Series Forecasting Under Heterogeneous Distribution Shifts",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "conformal",
+      "distribution-shift",
+      "multivariate"
+    ]
+  },
+  "2ce9064323b7eeb6d620f4c6c5c440fd98c7ca59": {
+    "url": "https://arxiv.org/abs/2612.38200",
+    "title": "Causal Zero-Shot State Estimation for Irregular Multivariate Time Series",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "irregular-sampling",
+      "leakage",
+      "zero-shot"
+    ]
+  },
+  "f3ac2dcb908c1eab10b971cc97702437023d4aa4": {
+    "url": "https://arxiv.org/abs/2612.38862",
+    "title": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-26",
+    "tags": [
+      "conformal",
+      "baseline",
+      "periodicity"
+    ]
+  },
+  "f51d0fa9ce9261d1ce502a17b74e1b0d6a01804d": {
+    "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+    "title": "OCR 39 engines",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "7d8a99635adddd8f0668e07fd4dd2f26ef617445": {
+    "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+    "title": "MuJoCo five seeds",
+    "category": "practice",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "d7485f63ced742884047e02395a5fc0ea702d6f5": {
+    "url": "https://deploymentsafety.openai.com/sound",
+    "title": "Sound System Card",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "db8881b34fa576978a1ed29d5d686a8e0406ddf5": {
+    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+    "title": "Cohere Aleph Alpha",
+    "category": "industry-application",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "0e846abb95f276a144d06408a9574eb4a3883b68": {
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+    "title": "OpenAI code review agent",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "a3ec553640a604b023888fb08ae5e81632837aaf": {
+    "url": "https://github.com/deepseek-ai/3FS",
+    "title": "DeepSeek 3FS",
+    "category": "mlops",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "968e2711056e701c48c1631ae74123b1a04a52aa": {
+    "url": "https://arxiv.org/abs/2612.31967",
+    "title": "paper 2612.31967",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "92e53bea3724d570ee87858b705b5540df9b8331": {
+    "url": "https://arxiv.org/abs/2612.39353",
+    "title": "paper 2612.39353",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "1814f240d8c3d66df6613e700ef62b3359d78b9b": {
+    "url": "https://arxiv.org/abs/2612.39578",
+    "title": "paper 2612.39578",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "4e9ac3b87a0423c6cf4614fe1bb952cc0764e3a7": {
+    "url": "https://arxiv.org/abs/2612.41368",
+    "title": "paper 2612.41368",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "89063081766c56e9cb252171c4571feea3be3a72": {
+    "url": "https://arxiv.org/abs/2612.38897",
+    "title": "paper 2612.38897",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "f74b1e1641e94e9067d309ca9cfdbc6ae3359b68": {
+    "url": "https://arxiv.org/abs/2612.41454",
+    "title": "paper 2612.41454",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "3449ccec8bc5a2c5a50fa0e7a5e146bf13874346": {
+    "url": "https://arxiv.org/abs/2612.41441",
+    "title": "paper 2612.41441",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "6d70a8d1e5d9ef532d0084ab65687d9920e6bd4c": {
+    "url": "https://arxiv.org/abs/2612.37937",
+    "title": "paper 2612.37937",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "63ee255b613f3c0777430134b21699636cb8b526": {
+    "url": "https://arxiv.org/abs/2612.37967",
+    "title": "paper 2612.37967",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "3f7d97ed513bccda2501c449882545fe55685fac": {
+    "url": "https://arxiv.org/abs/2612.39640",
+    "title": "paper 2612.39640",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "da0926de28c0f2c1753bf9a09080740f5399fb6e": {
+    "url": "https://arxiv.org/abs/2612.38350",
+    "title": "paper 2612.38350",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "15e2481eee1f817f837f9bff89e575f392a121d9": {
+    "url": "https://arxiv.org/abs/2612.39233",
+    "title": "paper 2612.39233",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "d6c9c475a7f2f65c2a46b4452735955671baeb90": {
+    "url": "https://arxiv.org/abs/2612.38850",
+    "title": "paper 2612.38850",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "859d3e0a18a3e77f35f08288e2145377b25d2088": {
+    "url": "https://arxiv.org/abs/2612.37770",
+    "title": "paper 2612.37770",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "d04ec5ba0379d016cff839a0b633b843cbddf1f0": {
+    "url": "https://arxiv.org/abs/2612.36059",
+    "title": "paper 2612.36059",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "e2cd5ca88ba8f949e02ef3be0ddd505cc810bf5f": {
+    "url": "https://arxiv.org/abs/2612.38429",
+    "title": "paper 2612.38429",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "ec9216ef8b9c3397d77f5831807a0f812b27b006": {
+    "url": "https://arxiv.org/abs/2612.32268",
+    "title": "paper 2612.32268",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "490e37b7b2335db332fec03f2fc308ab8a8f8c26": {
+    "url": "https://arxiv.org/abs/2612.39054",
+    "title": "paper 2612.39054",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "cca51dad6192b3a9fdbca707342f6750b4098b59": {
+    "url": "https://arxiv.org/abs/2612.38626",
+    "title": "paper 2612.38626",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "66b7e39f1770d904ee2ccd0e69d9e6f1da820d9e": {
+    "url": "https://arxiv.org/abs/2612.39083",
+    "title": "paper 2612.39083",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "fb4b2d52ac175bbc80f3627fb9fc660b42ffc73c": {
+    "url": "https://arxiv.org/abs/2612.37981",
+    "title": "paper 2612.37981",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "d5dddeabf2d8aa6331580c882075675166626902": {
+    "url": "https://arxiv.org/abs/2612.39067",
+    "title": "paper 2612.39067",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "0fa8f405aaef60eadfb937a13f8a131b1936fcc3": {
+    "url": "https://arxiv.org/abs/2612.35104",
+    "title": "paper 2612.35104",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "38773093452c0f646727cf6116b4c255992fac23": {
+    "url": "https://arxiv.org/abs/2612.35836",
+    "title": "paper 2612.35836",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "fd012370fad91ffea2f2dee74cd3c9c19a5cdb46": {
+    "url": "https://arxiv.org/abs/2612.36146",
+    "title": "paper 2612.36146",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "2f6633d44c8c15ab6abdb49cdabb5b18c449d2c6": {
+    "url": "https://arxiv.org/abs/2612.38365",
+    "title": "paper 2612.38365",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "0b0a9fe29a7917a4d854c3c643beebe31de9db2c": {
+    "url": "https://arxiv.org/abs/2612.34130",
+    "title": "paper 2612.34130",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
+  },
+  "e67d7ea831a64de9e0c2d0fc92e7038bceec67f9": {
+    "url": "https://arxiv.org/abs/2612.39344",
+    "title": "paper 2612.39344",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-26",
+    "tags": []
   }
 }
