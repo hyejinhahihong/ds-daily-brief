@@ -114756,5 +114756,237 @@
     "source_tier": null,
     "first_seen": "2026-12-27",
     "tags": []
+  },
+  "d77e0a42b1be645d88559eb57157fc92cc33cbb1": {
+    "url": "https://arxiv.org/abs/2612.41291",
+    "title": "paper 2612.41291",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "b9d01f8e96b6036af7190d5387f86aa047557556": {
+    "url": "https://arxiv.org/abs/2612.41443",
+    "title": "paper 2612.41443",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "b68e38d59dea6d502349c2debc4fb3ee1766bc75": {
+    "url": "https://arxiv.org/abs/2612.41450",
+    "title": "paper 2612.41450",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "fca35c8fb238aa8eb2d11cca2eae64dbf5861945": {
+    "url": "https://arxiv.org/abs/2612.40964",
+    "title": "paper 2612.40964",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "9bc9aed38241f3dfc325f0779db585deee854e05": {
+    "url": "https://arxiv.org/abs/2612.39846",
+    "title": "paper 2612.39846",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "8c9ce31a506385fa558e5447a09de1c79a0b2bc4": {
+    "url": "https://arxiv.org/abs/2612.41057",
+    "title": "paper 2612.41057",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "f547ff23a583e54808613ee7ac74df31180d9122": {
+    "url": "https://arxiv.org/abs/2612.32047",
+    "title": "paper 2612.32047",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "0b6f779ebe78b259b7806e7e28774d6ac01852da": {
+    "url": "https://arxiv.org/abs/2612.36205",
+    "title": "paper 2612.36205",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "ef294b2cd6961557e3b3478e071a8b1043dce93c": {
+    "url": "https://arxiv.org/abs/2612.33408",
+    "title": "paper 2612.33408",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "145e4eec174209b025af57e0c82558dda7168fe8": {
+    "url": "https://arxiv.org/abs/2612.37594",
+    "title": "paper 2612.37594",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "bf6556161533a8bdb8550b434d511fdf063936bd": {
+    "url": "https://arxiv.org/abs/2612.35935",
+    "title": "paper 2612.35935",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "2187be271638a5a148b1a5af1557d224c1ea9bed": {
+    "url": "https://arxiv.org/abs/2612.39928",
+    "title": "paper 2612.39928",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "7a3023fd41e7115dd1593b0f2fe43485ef1a21c4": {
+    "url": "https://arxiv.org/abs/2612.39945",
+    "title": "paper 2612.39945",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "8a2cc39179af8a4c109a4c8bc12b5d63373cafd1": {
+    "url": "https://arxiv.org/abs/2612.40413",
+    "title": "paper 2612.40413",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "f237027e26258dfc35efd6386ae016a7979e4c1c": {
+    "url": "https://arxiv.org/abs/2612.35709",
+    "title": "paper 2612.35709",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "890c372c3b8a8731667dc099d8c25401b9d49044": {
+    "url": "https://arxiv.org/abs/2612.32872",
+    "title": "paper 2612.32872",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "c363e2fbfce9b82164f5288c74275f138e596742": {
+    "url": "https://arxiv.org/abs/2612.40551",
+    "title": "paper 2612.40551",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "3a6ac2084d35b9104f506fa82033e942fb5b2e3a": {
+    "url": "https://arxiv.org/abs/2612.41219",
+    "title": "paper 2612.41219",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "a1d1dbf2e271fdc88c30667b237a2bfe41827329": {
+    "url": "https://arxiv.org/abs/2612.36502",
+    "title": "paper 2612.36502",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "d653744b4798da3aeafb45c6b52a6ef316338fbb": {
+    "url": "https://arxiv.org/abs/2612.38501",
+    "title": "paper 2612.38501",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "faab3eb7963bb49dd5113754b2f302b4182a4d3f": {
+    "url": "https://arxiv.org/abs/2612.33043",
+    "title": "paper 2612.33043",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "17fc96c442a1fc06672eef8cacecd7832b930848": {
+    "url": "https://arxiv.org/abs/2612.40461",
+    "title": "paper 2612.40461",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "daf6531e5722ac01804ecb8fc243a3f60ca1a791": {
+    "url": "https://arxiv.org/abs/2612.41079",
+    "title": "paper 2612.41079",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "ff6f38d28e1d8e431b70e572ed98c94a15ea4aad": {
+    "url": "https://arxiv.org/abs/2612.33341",
+    "title": "paper 2612.33341",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "32591a2d94147a6ee702c621e739edf87aaa8729": {
+    "url": "https://arxiv.org/abs/2612.41038",
+    "title": "paper 2612.41038",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "c999819c4007dfc9f1d0ae6aade0ae83bfa44c2a": {
+    "url": "https://arxiv.org/abs/2612.41137",
+    "title": "paper 2612.41137",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "ce9f2a9c7d727df14297c1ad23d3ab0bff7c9c20": {
+    "url": "https://arxiv.org/abs/2612.37739",
+    "title": "paper 2612.37739",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "433788f10d87d5db16455c894f1e690851771533": {
+    "url": "https://arxiv.org/abs/2612.34367",
+    "title": "paper 2612.34367",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "c413be6f0e4223f3644b4dace7f2b07f60f86be7": {
+    "url": "https://arxiv.org/abs/2612.36042",
+    "title": "paper 2612.36042",
+    "category": "deep-learning",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": []
   }
 }
