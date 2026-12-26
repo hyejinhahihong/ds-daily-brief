@@ -114533,5 +114533,228 @@
     "source_tier": null,
     "first_seen": "2026-12-26",
     "tags": []
+  },
+  "6f4bb562abca02301f3a9e3384151fc3e6bed674": {
+    "url": "https://arxiv.org/abs/2612.40401",
+    "title": "Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "decision-focused",
+      "tsfm",
+      "calibration"
+    ]
+  },
+  "a364b5b7c6f6fd4cd4d62af881228a42619dce48": {
+    "url": "https://arxiv.org/abs/2612.40854",
+    "title": "Handling Numeric Attribute Noise in Tables with a Corruption Prior",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "data-quality",
+      "tabular-fm",
+      "pfn"
+    ]
+  },
+  "2a3549f4ef8905b72342639a10a9043aa7250500": {
+    "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+    "title": "How current models misbehave",
+    "category": "ai-agent",
+    "source_tier": 2,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "agent-safety",
+      "evaluation",
+      "honesty"
+    ]
+  },
+  "de0eb9869e83e76c1a5cd9cb49716ba6b65962b4": {
+    "url": "https://arxiv.org/abs/2612.40453",
+    "title": "Titrate: Evaluating LLM agents with fewer executions",
+    "category": "ai-agent",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "agent-evaluation",
+      "adaptive-sampling",
+      "conformal"
+    ]
+  },
+  "2b362ec4f7110b649c3d0751167739ee9034f44c": {
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "title": "Tencent's Hy4.1 flash",
+    "category": "llm-foundation-model",
+    "source_tier": 2,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "open-weight",
+      "moe",
+      "long-context"
+    ]
+  },
+  "f5f75c2b5850fa8fd99c1fb582a141a7cad90024": {
+    "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+    "title": "Pangram 4.2",
+    "category": "llm-foundation-model",
+    "source_tier": 2,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "ai-text-detection",
+      "false-positive"
+    ]
+  },
+  "119005ca23823f87a9ac6f7cfe64d1f7459b2673": {
+    "url": "https://arxiv.org/abs/2612.37991",
+    "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "active-learning",
+      "labeling-cost",
+      "stopping-rule"
+    ]
+  },
+  "728fb3232a2021b20214c8fece43ac503c27943f": {
+    "url": "https://arxiv.org/abs/2612.38777",
+    "title": "Badgers: Generating Bad Data from Causal Graphs to Test Data-Driven Software",
+    "category": "mlops",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "robustness-testing",
+      "data-quality",
+      "causal-graph"
+    ]
+  },
+  "344a43ed282406f4cee42555246079f0ea2e5899": {
+    "url": "https://arxiv.org/abs/2612.40698",
+    "title": "The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "ranking",
+      "model-editing",
+      "search"
+    ]
+  },
+  "0dbdbe04e223085b359c7561ab99c9edbb5bee1e": {
+    "url": "https://arxiv.org/abs/2612.39876",
+    "title": "TENANT: Tenant-specific Evolution of Nomenclature for Accurate Network Triggering in Agentic Enterprise Search",
+    "category": "industry-application",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "intent-detection",
+      "enterprise-search",
+      "bandit"
+    ]
+  },
+  "d8c367efe566d3b6644d0789277f49989b9a55fe": {
+    "url": "https://arxiv.org/abs/2612.40481",
+    "title": "Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "operational-evaluation",
+      "capacity",
+      "uncertainty"
+    ]
+  },
+  "e5e94e8203bf6a7fd6a04502fa01600fcf1c47ea": {
+    "url": "https://arxiv.org/abs/2612.40043",
+    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+    "category": "predictive-modeling",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "multimodal-tabular",
+      "leakage",
+      "ensemble"
+    ]
+  },
+  "6d39b18fde6068159daf5a9cfde25ca34b9de15c": {
+    "url": "https://arxiv.org/abs/2612.41200",
+    "title": "Text-assisted conformal causal inference for randomized trials with missing outcomes",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "ite",
+      "conformal",
+      "missing-outcomes"
+    ]
+  },
+  "88d8c1c5a976142f516ef556bde882f364fbd27b": {
+    "url": "https://arxiv.org/abs/2612.36834",
+    "title": "Bootstrap-Free Inference for Clone-Censor-Weight Analyses",
+    "category": "causal-inference",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "target-trial",
+      "variance",
+      "influence-function"
+    ]
+  },
+  "0462a88d6f994d85a58738d08e4a25cde6b3dda8": {
+    "url": "https://arxiv.org/abs/2612.40863",
+    "title": "CISE: Time Series Anomaly Detection as Constrained Initial State Estimation",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "anomaly-detection",
+      "closed-form",
+      "cpu"
+    ]
+  },
+  "78c8c2f0c1f4ce5cea73fca0c55ac3fb60c2b6c1": {
+    "url": "https://arxiv.org/abs/2612.40352",
+    "title": "Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting",
+    "category": "time-series-forecasting",
+    "source_tier": 1,
+    "first_seen": "2026-12-27",
+    "tags": [
+      "gbdt",
+      "spatiotemporal",
+      "kernel-smoothing"
+    ]
+  },
+  "92da2d76db3fd8c89cd39c6f6d3a092d52342a9e": {
+    "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+    "title": "YouTube Shorts agent",
+    "category": "ai-agent",
+    "source_tier": null,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "df7398b2a0f6576ba6f28e18f9c41516021ea4f3": {
+    "url": "https://threadreaderapp.com/thread/2136222634945790377.html",
+    "title": "Grok 4.8 looped thread",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "9986ad00b3f8fcecf05b2f078cd48470bc6d2645": {
+    "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+    "title": "Claude Conjectures interview",
+    "category": "llm-foundation-model",
+    "source_tier": null,
+    "first_seen": "2026-12-27",
+    "tags": []
+  },
+  "a983adb9dd25d7c8480a03e0fb9b8fa35f67fb61": {
+    "url": "https://arxiv.org/abs/2612.[REDACTED-PAN]",
+    "title": "paper 2612.[REDACTED-PAN]",
+    "category": "deep-learning",
+    "source_tier": null,
+    "first_seen": "2026-12-27",
+    "tags": []
   }
 }
