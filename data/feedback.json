@@ -12,7 +12,7 @@
     "practice": 1.0,
     "industry-application": 1.0
   },
-  "updated_at": "2026-12-29T07:03:33.509994+09:00",
+  "updated_at": "2026-12-30T06:48:26.928636+09:00",
   "messages": {
     "2026-12-14": {
       "main_ts": "1797249187.725629",
@@ -288,6 +288,24 @@
         "1798495389.183209": "llm-foundation-model",
         "1798495395.193839": "practice",
         "1798495401.858589": "predictive-modeling"
+      }
+    },
+    "2026-12-30": {
+      "main_ts": "1798580886.603289",
+      "categories": [
+        "ai-agent",
+        "causal-inference",
+        "industry-application",
+        "llm-foundation-model",
+        "mlops",
+        "practice",
+        "predictive-modeling",
+        "time-series-forecasting"
+      ],
+      "items": {
+        "1798580891.440049": "mlops",
+        "1798580895.691369": "llm-foundation-model",
+        "1798580899.927329": "causal-inference"
       }
     }
   }
