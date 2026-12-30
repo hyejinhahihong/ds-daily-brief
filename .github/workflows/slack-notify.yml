@@ -1,7 +1,7 @@
 name: slack-notify
 
 # 매일 발행 커밋(data/published/**)이 main 에 올라오면 ds-news 봇이 슬랙 DM으로 알린다.
-# 저장소 변수 DS_NEWS_SLACK_ENABLED 가 'true' 일 때만 자동 실행된다 (전환 전에는 꺼 둠).
+# 12/31 06:30 실행부터 자동 발송 (사용자 확인 12/30). 같은 날짜 기록이 있으면 다시 보내지 않는다.
 # 수동 실행(workflow_dispatch)은 기본이 시험 발송이며 feedback.json 에 기록하지 않는다.
 on:
   push:
@@ -27,13 +27,15 @@ concurrency:
 
 jobs:
   notify:
-    if: github.event_name == 'workflow_dispatch' || vars.DS_NEWS_SLACK_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
       TZ: Asia/Seoul
     steps:
+      # 실행이 겹쳐도 앞 실행이 남긴 feedback.json 기록을 보도록 항상 최신 main 을 받는다.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Send ds-news DM
         env:
