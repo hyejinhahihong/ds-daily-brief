@@ -19,8 +19,7 @@
 1. api.slack.com/apps → ds-news → OAuth & Permissions → Bot Token Scopes에 `chat:write`가 있는지 확인. 없으면 추가하고 Reinstall.
 2. 같은 화면의 Bot User OAuth Token(xoxb-로 시작)을 복사. 채팅에는 붙여 넣지 않습니다.
 3. GitHub 저장소 Settings → Secrets and variables → Actions → Secrets → New repository secret
-   - `DS_NEWS_SLACK_BOT_TOKEN`: 2의 토큰
-   - `DS_NEWS_SLACK_CHANNEL`: 봇과의 DM 채널 ID
+   - `DS_NEWS_SLACK_BOT_TOKEN`: 2의 토큰 (보낼 DM 채널은 워크플로 설정값으로 들어 있음)
 4. 등록했다고 알려 주면: 이 브랜치를 main에 합치고(자동 실행은 꺼진 상태) 수동 시험 발송을 실행.
 5. 시험 발송 확인: 휴대폰·PC에 ds-news 알림이 실제로 떴는지, 댓글 3개가 알림을 추가로 울렸는지 알려 주기.
    (봇 DM의 본문은 알림이 뜹니다. 댓글은 스레드를 팔로우 중이 아니면 보통 따로 울리지 않지만 설정에 따라 다를 수 있습니다.

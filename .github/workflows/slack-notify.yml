@@ -38,7 +38,8 @@ jobs:
       - name: Send ds-news DM
         env:
           SLACK_BOT_TOKEN: ${{ secrets.DS_NEWS_SLACK_BOT_TOKEN }}
-          SLACK_CHANNEL: ${{ secrets.DS_NEWS_SLACK_CHANNEL }}
+          # 사용자와 ds-news 봇의 DM 채널. 토큰 없이는 쓸 수 없는 값이라 설정에 그대로 둔다 (사용자 승인 12/30).
+          SLACK_CHANNEL: D0C1B175PEV
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
           INPUT_DATE: ${{ inputs.date }}
           INPUT_TEST: ${{ inputs.test }}
