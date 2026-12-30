@@ -99,8 +99,10 @@ def main() -> None:
         return
 
     token, channel = os.environ.get("SLACK_BOT_TOKEN", ""), os.environ.get("SLACK_CHANNEL", "")
-    if not token or not channel:
-        raise SystemExit("Secret DS_NEWS_SLACK_BOT_TOKEN / DS_NEWS_SLACK_CHANNEL 이 등록되지 않았습니다")
+    if not token:
+        raise SystemExit("Secret DS_NEWS_SLACK_BOT_TOKEN 이 비어 있습니다")
+    if not channel:
+        raise SystemExit("보낼 DM 채널(DS_NEWS_SLACK_CHANNEL)이 비어 있습니다")
     main_ts = post(token, channel, main_text)
     items = {post(token, channel, t, thread_ts=main_ts): cat for t, cat in replies}
     print(f"[notify] {key} 알림 발송 완료 (댓글 {len(items)}개){' · 시험' if test else ''}")
