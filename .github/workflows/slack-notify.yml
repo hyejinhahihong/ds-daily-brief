@@ -1,0 +1,55 @@
+name: slack-notify
+
+# 매일 발행 커밋(data/published/**)이 main 에 올라오면 ds-news 봇이 슬랙 DM으로 알린다.
+# 저장소 변수 DS_NEWS_SLACK_ENABLED 가 'true' 일 때만 자동 실행된다 (전환 전에는 꺼 둠).
+# 수동 실행(workflow_dispatch)은 기본이 시험 발송이며 feedback.json 에 기록하지 않는다.
+on:
+  push:
+    branches: [main]
+    paths: ['data/published/**']
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'YYYY-MM-DD (비우면 오늘 KST)'
+        required: false
+        default: ''
+      test:
+        description: '시험 발송 (feedback.json 기록 안 함)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: slack-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: github.event_name == 'workflow_dispatch' || vars.DS_NEWS_SLACK_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Send ds-news DM
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.DS_NEWS_SLACK_BOT_TOKEN }}
+          SLACK_CHANNEL: ${{ secrets.DS_NEWS_SLACK_CHANNEL }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_TEST: ${{ inputs.test }}
+        run: python3 -m src.slack_notify
+
+      - name: Commit feedback record
+        if: ${{ !inputs.test }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/feedback.json
+          if git diff --cached --quiet; then echo "기록 변경 없음"; exit 0; fi
+          git commit -m "chore(feedback): $(date +%Y-%m-%d) 메시지 기록"
+          git push || (git pull --rebase && git push)
