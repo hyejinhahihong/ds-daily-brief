@@ -307,6 +307,25 @@
         "1798580895.691369": "llm-foundation-model",
         "1798580899.927329": "causal-inference"
       }
+    },
+    "2026-12-31": {
+      "main_ts": "1798667556.094559",
+      "via": "ds-news",
+      "categories": [
+        "ai-agent",
+        "causal-inference",
+        "industry-application",
+        "llm-foundation-model",
+        "mlops",
+        "practice",
+        "predictive-modeling",
+        "time-series-forecasting"
+      ],
+      "items": {
+        "1798667556.222219": "practice",
+        "1798667556.354819": "causal-inference",
+        "1798667556.482149": "predictive-modeling"
+      }
     }
   }
 }
